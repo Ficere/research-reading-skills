@@ -1,0 +1,141 @@
+{
+  "case_id": "SAMPLE-DEMO-001",
+  "paper_id": "synthetic-demo-2026",
+  "material_version": "v1",
+  "schema_version": 1,
+  "skill": "evidence-linked-paper-qa/1.0",
+  "answers": [
+    {
+      "question_id": "Q1",
+      "question": "该研究制备了哪些 Zn 掺杂样品？光催化降解测试的基本条件是什么？",
+      "answer": "制备了名义 Zn 含量 1、3、5 at% 的 Zn 掺杂 TiO2 样品（溶胶-凝胶法，以异丙醇钛和硝酸锌为原料，450 °C 空气中煅烧 2 h）。光催化测试条件：50 mg 催化剂加入 100 mL 10 mg/L 亚甲基蓝（MB）溶液，pH 6.5、25 °C，300 W 氙灯配 420 nm 截止滤光片，每 15 min 取样、共 60 min，UV-vis 分析。",
+      "conditions": [
+        "样品为名义掺杂量 1/3/5 at%",
+        "溶胶-凝胶法 + 450 °C、2 h、空气中煅烧",
+        "50 mg 催化剂 / 100 mL 10 mg/L MB / pH 6.5 / 25 °C",
+        "300 W 氙灯 + 420 nm 截止滤光片，60 min"
+      ],
+      "status": "answered",
+      "claims": [
+        {
+          "claim_id": "Q1-C1",
+          "text": "制备了 Zn 名义含量 1、3、5 at% 的 Zn 掺杂 TiO2 样品，采用溶胶-凝胶法并在 450 °C 空气中煅烧 2 h。",
+          "kind": "reported",
+          "evidence": [
+            {
+              "paragraph_id": "P2",
+              "quote": "Zn-doped TiO2 samples with nominal Zn contents of 1, 3 and 5 at% were prepared by a sol-gel route"
+            }
+          ]
+        },
+        {
+          "claim_id": "Q1-C2",
+          "text": "光催化测试使用 50 mg 催化剂与 100 mL 10 mg/L MB 溶液，pH 6.5、25 °C，300 W 氙灯加 420 nm 截止滤光片，60 min 内每 15 min 取样。",
+          "kind": "reported",
+          "evidence": [
+            {
+              "paragraph_id": "P3",
+              "quote": "Photocatalytic tests used 50 mg of catalyst in 100 mL of 10 mg/L MB solution at pH 6.5 and 25 °C under a 300 W xenon lamp with a 420 nm cut-off filter."
+            },
+            {
+              "paragraph_id": "P3",
+              "quote": "Aliquots were taken every 15 min for 60 min and analysed by UV-vis spectroscopy."
+            }
+          ]
+        }
+      ],
+      "unanswered_parts": []
+    },
+    {
+      "question_id": "Q2",
+      "question": "3 at% Zn 掺杂样品在 60 min 时的 MB 降解率是多少？与未掺杂 TiO2 相比提高多少？作者对此的解释是什么？",
+      "answer": "3 at% Zn 样品在 60 min 时的 MB 降解率为 92.5%，未掺杂 TiO2 为 61.2%，差值 31.3 个百分点（92.5 − 61.2 = 31.3，为本回答根据两值计算）。作者把活性提升归因于电子-空穴复合速率降低，但论文明确说明未采集时间分辨光致发光或瞬态吸收数据来证实这一解释。",
+      "conditions": [
+        "可见光照射 60 min",
+        "50 mg 催化剂 / 100 mL 10 mg/L MB / pH 6.5 / 25 °C",
+        "比较对象为同系列未掺杂 TiO2（61.2%）"
+      ],
+      "status": "answered",
+      "claims": [
+        {
+          "claim_id": "Q2-C1",
+          "text": "3 at% Zn 样品的 60 min MB 降解率为 92.5%，未掺杂 TiO2 为 61.2%。",
+          "kind": "reported",
+          "evidence": [
+            {
+              "paragraph_id": "P4",
+              "quote": "undoped TiO2 61.2%, 1 at% Zn 78.4%, 3 at% Zn 92.5% and 5 at% Zn 85.1%"
+            }
+          ]
+        },
+        {
+          "claim_id": "Q2-C2",
+          "text": "3 at% Zn 相对未掺杂 TiO2 提高 31.3 个百分点（由两数值相减得到）。",
+          "kind": "inferred",
+          "evidence": [
+            {
+              "paragraph_id": "P4",
+              "quote": "undoped TiO2 61.2%, 1 at% Zn 78.4%, 3 at% Zn 92.5% and 5 at% Zn 85.1%"
+            }
+          ],
+          "rationale": "92.5 − 61.2 = 31.3，两个数值均来自 P4 的 Table 1 文字。"
+        },
+        {
+          "claim_id": "Q2-C3",
+          "text": "作者将活性提升归因于电子-空穴复合速率降低，并说明未做时间分辨光致发光/瞬态吸收来验证该解释。",
+          "kind": "reported",
+          "evidence": [
+            {
+              "paragraph_id": "P5",
+              "quote": "We attribute the improved activity to a reduced electron-hole recombination rate, although no time-resolved photoluminescence or transient absorption data were collected to confirm this explanation."
+            }
+          ]
+        }
+      ],
+      "unanswered_parts": []
+    },
+    {
+      "question_id": "Q3",
+      "question": "该材料的光催化稳定性如何？论文报告了哪些循环次数与循环后活性数据？",
+      "answer": "无法从给定材料确定稳定性。论文只说明长期稳定性测试正在进行、将在后续研究中报告，未给出循环次数、循环后活性或任何稳定性数据；因此不能判断该材料可重复使用性。后续可查看本文后续研究或补充材料中的循环实验（尚未确认其是否存在）。",
+      "conditions": [],
+      "status": "insufficient_evidence",
+      "claims": [
+        {
+          "claim_id": "Q3-C1",
+          "text": "结论段写明长期稳定性测试正在进行，结果将在后续研究中报告。",
+          "kind": "reported",
+          "evidence": [
+            {
+              "paragraph_id": "P6",
+              "quote": "Long-term stability tests are ongoing and will be reported in a follow-up study."
+            }
+          ]
+        }
+      ],
+      "unanswered_parts": [
+        {
+          "part": "循环次数与循环后活性数据",
+          "reason": "材料未报告任何循环次数或循环后活性数据；仅提到稳定性测试进行中。"
+        },
+        {
+          "part": "稳定性结论",
+          "reason": "在缺乏循环数据的情况下无法评估可重复使用性。"
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "read_sections": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7"
+    ],
+    "unread_sections": [],
+    "notes": "Synthetic example; all 7 paragraphs read. P7 is a reference entry and carries no answer content."
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "case_id": "SAMPLE-DEMO-001",
+  "paper_id": "synthetic-demo-2026",
+  "material_version": "v1",
+  "note": "SYNTHETIC EXAMPLE created by the skill author to demonstrate the I/O contract. It is NOT a real paper and NOT one of the organiser's hidden cases.",
+  "paper_title": "Synthetic example: Zn-doped TiO2 for photocatalytic methylene blue degradation",
+  "task": "Answer each Chinese question from the supplied paragraphs only, with paragraph-level evidence.",
+  "paragraphs": [
+    {
+      "paragraph_id": "P1",
+      "section": "Abstract",
+      "kind": "abstract",
+      "text": "In this synthetic example we describe Zn-doped TiO2 photocatalysts for the degradation of methylene blue (MB) under visible light. Doping was expected to suppress charge recombination, but the mechanism was not measured in this work."
+    },
+    {
+      "paragraph_id": "P2",
+      "section": "2.1 Synthesis",
+      "kind": "body",
+      "text": "Zn-doped TiO2 samples with nominal Zn contents of 1, 3 and 5 at% were prepared by a sol-gel route using titanium isopropoxide and zinc nitrate, followed by calcination at 450 °C for 2 h in air."
+    },
+    {
+      "paragraph_id": "P3",
+      "section": "2.3 Photocatalytic tests",
+      "kind": "body",
+      "text": "Photocatalytic tests used 50 mg of catalyst in 100 mL of 10 mg/L MB solution at pH 6.5 and 25 °C under a 300 W xenon lamp with a 420 nm cut-off filter. Aliquots were taken every 15 min for 60 min and analysed by UV-vis spectroscopy."
+    },
+    {
+      "paragraph_id": "P4",
+      "section": "3.1 Degradation performance",
+      "kind": "table_text",
+      "text": "Table 1 lists the MB degradation efficiency after 60 min of visible-light irradiation: undoped TiO2 61.2%, 1 at% Zn 78.4%, 3 at% Zn 92.5% and 5 at% Zn 85.1%. The 3 at% Zn sample therefore gave the highest efficiency in this series."
+    },
+    {
+      "paragraph_id": "P5",
+      "section": "3.2 Discussion",
+      "kind": "body",
+      "text": "We attribute the improved activity to a reduced electron-hole recombination rate, although no time-resolved photoluminescence or transient absorption data were collected to confirm this explanation."
+    },
+    {
+      "paragraph_id": "P6",
+      "section": "4. Conclusion",
+      "kind": "body",
+      "text": "Zn doping at 3 at% improved the MB degradation efficiency from 61.2% to 92.5% in 60 min. Long-term stability tests are ongoing and will be reported in a follow-up study."
+    },
+    {
+      "paragraph_id": "P7",
+      "section": "References",
+      "kind": "reference",
+      "text": "1. Example, A. Synthetic reference on doped titanium dioxide photocatalysis. J. Fict. 2026, 1, 1-10."
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "Q1",
+      "text": "该研究制备了哪些 Zn 掺杂样品？光催化降解测试的基本条件是什么？",
+      "sub_parts": ["制备的样品及制备方法", "测试条件（催化剂用量、溶液、光源、时长）"]
+    },
+    {
+      "question_id": "Q2",
+      "text": "3 at% Zn 掺杂样品在 60 min 时的 MB 降解率是多少？与未掺杂 TiO2 相比提高多少？作者对此的解释是什么？",
+      "sub_parts": ["60 min 降解率", "与未掺杂的差值", "作者解释及其证据状态"]
+    },
+    {
+      "question_id": "Q3",
+      "text": "该材料的光催化稳定性如何？论文报告了哪些循环次数与循环后活性数据？",
+      "sub_parts": ["循环次数与循环后活性数据", "稳定性结论"]
+    }
+  ]
+}
