@@ -1,0 +1,155 @@
+{
+  "skill": "methods-stats-review/1.0",
+  "status": "completed",
+  "findings": [
+    {
+      "finding_id": "F1",
+      "facet": "statistical_methods",
+      "type": "statistical_error",
+      "severity": "major",
+      "status": "confirmed",
+      "confidence": "high",
+      "location": {"section": "Abstract", "paragraph_id": "P1"},
+      "quote": "the intervention significantly improved recovery at 30 days (p = 0.06)",
+      "issue": "摘要用 \"significantly improved\" 描述结果，但同一句给出的 p = 0.06 高于常规 0.05 显著性水平（且正文/表格报告 p = 0.006，另见 F6）；该表述把未达显著的结果写成显著。",
+      "basis": "显著性结论必须与预先设定的 α 及实际 p 值一致；摘要不得比结果更肯定。p = 0.06 > 0.05 时不能写 statistically significant（且与 0.006 自相矛盾）。",
+      "revision": "将摘要改为“did not statistically significantly improve … (p = 0.06)”并按实际分析结果统一 p 值；若确实为 p = 0.006，则改为“significantly improved (p = 0.006)”并说明检验方法与校正。"
+    },
+    {
+      "finding_id": "F2",
+      "facet": "research_design",
+      "type": "methodology_error",
+      "severity": "major",
+      "status": "confirmed",
+      "confidence": "high",
+      "location": {"section": "2.2 Allocation", "paragraph_id": "P3"},
+      "quote": "Participants were allocated alternately to the intervention or control group according to the order of admission.",
+      "issue": "分配方式是按入院顺序交替，而不是随机序列；这属于准随机（quasi-random）分配，可被预测从而引入选择偏倚，与摘要所称 randomized trial 不符。",
+      "basis": "RCT 要求不可预测的随机分配序列并隐藏分配；按入院顺序交替可被实施者预测，破坏随机化与分配隐藏（CONSORT 条目 8–10）。",
+      "revision": "说明实际分配序列如何生成、是否使用区组/分层随机与分配隐藏（中央随机、密封不透明信封）；若无法补充，应将设计改称 quasi-randomized 并相应降低因果推断强度。"
+    },
+    {
+      "finding_id": "F3",
+      "facet": "research_design",
+      "type": "methodology_error",
+      "severity": "major",
+      "status": "confirmed",
+      "confidence": "high",
+      "location": {"section": "2.3–2.4", "paragraph_id": "P4"},
+      "quote": "Outcome assessors were not masked to group assignment.",
+      "issue": "主要终点是“由主治医师判定的退热与血氧恢复”，而同一医师知道分组（未设盲）；对含主观成分的终点，未盲法评估会引入检出偏倚，可能高估干预效果。",
+      "basis": "主观/需判定的结局应由对分组不知情的评估者判定（或使用客观、盲法可判定的标准）；未盲的开放标签设计需至少对终点判定者设盲并说明（CONSORT 条目 11a）。",
+      "revision": "由不知分组的独立评估者或按客观规则（体温/血氧阈值、电子病历算法）判定主要终点；若不可行，明确标注为开放标签、结局判定未设盲，并在局限性中量化可能的方向与幅度。"
+    },
+    {
+      "finding_id": "F4",
+      "facet": "sample_size_power",
+      "type": "evidence_gap",
+      "severity": "major",
+      "status": "confirmed",
+      "confidence": "high",
+      "location": {"section": "2.5 Sample size", "paragraph_id": "P6"},
+      "quote": "",
+      "issue": "样本量仅按研究期间可入组人数确定，没有报告任何效能/样本量计算（效应量假设、α、把握度、脱落率）；因此无法判断阴性或阴性边缘结果是否因效能不足，也无法判断 60 例是否足以检出摘要暗示的效应。",
+      "basis": "样本量估算需报告依据的效应量、显著性水平、把握度与失访补偿；仅按可得样本量入组且未说明探测效能，限制对阴性结果与效应量的解释（CONSORT 条目 7a）。",
+      "revision": "在 Methods 补充样本量计算：目标效应量及其来源、双侧 α、把握度（如 80%）、预计脱落率与最终入组数；若样本量为便利样本，明确说明为 convenience sample 并报告其可检出的最小效应量/实际效能。",
+      "needed_evidence": "样本量/效能计算（效应量、α、power、脱落率）或事后实际效能与最小可检出效应量",
+      "absent_evidence": {
+        "searched": "P2–P6 (Methods) 与 P7–P8 (Results)；stats_scan tag=power 无命中",
+        "note": "Methods 仅给出“60 例（每组 30 例），基于期间可入组人数”；全文未出现 power calculation / sample size calculation / 效应量假设。"
+      }
+    },
+    {
+      "finding_id": "F5",
+      "facet": "results_reporting",
+      "type": "fact_error",
+      "severity": "major",
+      "status": "confirmed",
+      "confidence": "high",
+      "location": {"section": "3.1 / Table 2", "paragraph_id": "P7", "table": "Table 2"},
+      "quote": "21 of 28 intervention patients (75.0%) had recovered",
+      "issue": "正文报告干预组 21/28（75.0%），表 2 报告 21/30（70.0%）：分子相同但分母不同，干预组样本量与百分比在正文/表格间不一致（且与计划每组 30 例不符）。",
+      "basis": "同一结局的样本量、分子/分母与百分比在摘要、正文、表格间必须一致；分母不一致会改变百分比与检验结果的可信度（CONSORT/STROBE 报告一致性要求）。",
+      "revision": "核对原始数据后统一干预组分母（21/30 或 21/28）并在正文、表 2 与摘要同步修正百分比与样本量；若 2 例失访/排除，需在流程图说明其归属与处理方式（如 ITT/available-case）。"
+    },
+    {
+      "finding_id": "F6",
+      "facet": "fact_check",
+      "type": "fact_error",
+      "severity": "major",
+      "status": "confirmed",
+      "confidence": "high",
+      "location": {"section": "Abstract vs 3.1", "paragraph_id": "P1"},
+      "quote": "significantly improved recovery at 30 days (p = 0.06)",
+      "issue": "摘要报告 p = 0.06，而正文（P7）与表 2（P8）均报告 p = 0.006，相差一个数量级；至少一处错误，且摘要的 p 值与其“significantly”表述相互矛盾。",
+      "basis": "同一假设检验的 p 值在摘要、正文与表格中必须一致；不一致使读者无法判断结果是否显著。",
+      "revision": "以最终统计输出为准统一全文 p 值（附检验方法、统计量与自由度）；若做了多重比较或不同检验，分别说明各自 p 值。"
+    },
+    {
+      "finding_id": "F7",
+      "facet": "argument_chain",
+      "type": "argument_gap",
+      "severity": "major",
+      "status": "confirmed",
+      "confidence": "high",
+      "location": {"section": "4. Discussion", "paragraph_id": "P9"},
+      "quote": "We conclude that chest physiotherapy is effective for all patients with pneumonia and should become standard care.",
+      "issue": "结论从单中心、60 例、准随机、未盲法评估、仅成人 18–75 岁且无长期随访的样本，外推到“所有肺炎患者”并建议成为标准治疗，超出设计、样本与外推边界。",
+      "basis": "结论范围必须与设计、人群、样本量与偏倚控制相称；准随机/未盲/小样本研究不能支持“所有患者”和“标准治疗”级别的普适性/政策建议。",
+      "revision": "将结论限定为“在该单中心成人（18–75 岁）肺炎住院患者中，提示可能改善 30 天恢复，但因分配非随机、终点未盲、样本量有限，需多中心随机盲法试验验证”；把 standard care 建议移出结论或改为待验证假设。"
+    },
+    {
+      "finding_id": "F8",
+      "facet": "results_reporting",
+      "type": "suggestion",
+      "severity": "minor",
+      "status": "confirmed",
+      "confidence": "medium",
+      "location": {"section": "3.1 Primary outcome", "paragraph_id": "P7"},
+      "quote": "p = 0.006, 95% CI for risk difference 8.5% to 47.5%",
+      "issue": "报告了 p 值与风险差的 95% CI，但未说明所用检验（如卡方/Fisher/分层）、统计量与自由度，也未说明 CI 对应的置信水平/双侧单侧以及是否与 p 值同源。",
+      "basis": "结果报告应给出效应量+CI、精确 p 值、检验统计量与自由度，并说明检验与 CI 的一致性（CONSORT 条目 12a/17a）。",
+      "revision": "补充检验名称、统计量与自由度（如 χ² = …, df = 1）、CI 的构造方法（双侧 95%）；确保 p 与 CI 同源。"
+    },
+    {
+      "finding_id": "F9",
+      "facet": "research_design",
+      "type": "to_verify",
+      "severity": "minor",
+      "status": "to_verify",
+      "confidence": "medium",
+      "location": {"section": "Methods/Results", "paragraph_id": "P7"},
+      "quote": "",
+      "issue": "未见受试者流程（筛选、排除、失访/脱落）或分析集说明：正文干预组 21/28 与计划 30 例差 2 例，无法确认是否发生失访/排除以及是否影响两组可比性与偏倚。",
+      "basis": "受试者流程与失访处理（CONSORT 条目 13a/13b）是判断失访偏倚与 ITT 分析的关键；缺失时无法确认结果稳健性。",
+      "revision": "补充 CONSORT 流程图（筛查/随机/失访/分析人数）并说明各分析集（ITT/PP）及 2 例差异的处理。",
+      "needed_evidence": "CONSORT 流程图与各分析集人数；2 例干预组受试者的去向与处理",
+      "absent_evidence": {
+        "searched": "P1–P9 全文；stats_scan tag=missing / design 无失访/流程图记录",
+        "note": "全文未描述筛选/失访/排除人数或流程，仅在 P7 出现 28 例分母。"
+      }
+    }
+  ],
+  "summary": {
+    "overall": "issues",
+    "checked_facets": ["research_design", "variable_definition", "statistical_methods", "sample_size_power", "results_reporting", "fact_check", "argument_chain"],
+    "not_checked": ["citation_support", "academic_norm"],
+    "notes": "变量定义（P5 主要终点、P2 入排标准）本身清晰，未发现变量口径错误；引用支持与学术规范未在本合成样例中检查。所有问题均来自给定段落，未发现的问题不强行列出。"
+  },
+  "coverage": {
+    "read_sections": ["P1 Abstract", "P2–P6 Methods", "P7–P8 Results/Table 2", "P9 Discussion"],
+    "unread_sections": ["无（合成样例共 9 段，全部阅读）"],
+    "notes": "合成示例；无图、无补充材料、无参考文献列表。"
+  },
+  "revision_list": [
+    {"finding_id": "F1", "priority": "high", "revision": "统一并改正摘要显著性表述与 p 值"},
+    {"finding_id": "F6", "priority": "high", "revision": "统一摘要/正文/表格 p 值（0.06 vs 0.006）"},
+    {"finding_id": "F5", "priority": "high", "revision": "核对并统一干预组分母 21/28 vs 21/30"},
+    {"finding_id": "F2", "priority": "high", "revision": "说明随机序列生成/分配隐藏，或改称准随机并降级结论"},
+    {"finding_id": "F3", "priority": "high", "revision": "终点判定者设盲或改用客观判定规则"},
+    {"finding_id": "F4", "priority": "high", "revision": "补充样本量/效能计算（效应量、α、power、脱落率）"},
+    {"finding_id": "F7", "priority": "high", "revision": "收窄结论外推范围，移除“所有患者/标准治疗”表述"},
+    {"finding_id": "F9", "priority": "medium", "revision": "补充 CONSORT 流程图与失访/分析集说明"},
+    {"finding_id": "F8", "priority": "low", "revision": "补充检验统计量、自由度与 CI 方法"}
+  ]
+}

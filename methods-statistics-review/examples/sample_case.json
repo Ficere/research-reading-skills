@@ -1,0 +1,75 @@
+{
+  "case_id": "SAMPLE-REVIEW-001",
+  "paper_id": "synthetic-review-2026",
+  "material_version": "v1",
+  "note": "SYNTHETIC EXAMPLE written by the skill author to demonstrate the I/O contract. It is NOT a real manuscript and NOT one of the organiser's hidden cases.",
+  "paper_title": "Synthetic example: chest physiotherapy for community-acquired pneumonia (fictional trial)",
+  "task": "Audit the manuscript for research-design, variable-definition, statistical-method, sample-size/power and results-reporting problems. Return a typed, severity-graded findings list with manuscript locations, verbatim evidence, and concrete revisions; mark what cannot be confirmed as to_verify.",
+  "output_contract": {
+    "required_fields": ["case_id", "status", "findings", "summary", "coverage", "revision_list"],
+    "findings_fields": ["finding_id", "facet", "type", "severity", "location", "quote", "issue", "basis", "revision"],
+    "notes": "revision_list: [{finding_id, priority, revision}] sorted by priority"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "P1",
+      "section": "Abstract",
+      "kind": "abstract",
+      "text": "In this synthetic randomized trial of 60 patients, the intervention significantly improved recovery at 30 days (p = 0.06). We conclude that the intervention should be offered to all patients with pneumonia."
+    },
+    {
+      "paragraph_id": "P2",
+      "section": "2.1 Participants",
+      "kind": "body",
+      "text": "Adult patients admitted with community-acquired pneumonia were eligible if they were aged 18-75 years and able to give written informed consent."
+    },
+    {
+      "paragraph_id": "P3",
+      "section": "2.2 Allocation",
+      "kind": "body",
+      "text": "Participants were allocated alternately to the intervention or control group according to the order of admission."
+    },
+    {
+      "paragraph_id": "P4",
+      "section": "2.3 Intervention and blinding",
+      "kind": "body",
+      "text": "The intervention consisted of 5 days of chest physiotherapy; the control group received usual care. Outcome assessors were not masked to group assignment."
+    },
+    {
+      "paragraph_id": "P5",
+      "section": "2.4 Outcome",
+      "kind": "body",
+      "text": "The primary outcome was recovery at 30 days, defined as the resolution of fever and return to baseline oxygen saturation, assessed by the treating physician."
+    },
+    {
+      "paragraph_id": "P6",
+      "section": "2.5 Sample size",
+      "kind": "body",
+      "text": "We planned to include 60 patients (30 per group), based on the number of eligible admissions during the study period."
+    },
+    {
+      "paragraph_id": "P7",
+      "section": "3.1 Primary outcome",
+      "kind": "body",
+      "text": "By day 30, 21 of 28 intervention patients (75.0%) had recovered, compared with 12 of 30 control patients (40.0%) (p = 0.006, 95% CI for risk difference 8.5% to 47.5%)."
+    },
+    {
+      "paragraph_id": "P8",
+      "section": "Table 2",
+      "kind": "table_text",
+      "text": "Table 2. Recovery at 30 days: Intervention 21/30 (70.0%); Control 12/30 (40.0%); p = 0.006; risk difference 30.0 percentage points."
+    },
+    {
+      "paragraph_id": "P9",
+      "section": "4. Discussion",
+      "kind": "body",
+      "text": "We conclude that chest physiotherapy is effective for all patients with pneumonia and should become standard care."
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "Q1",
+      "text": "对该稿件完成方法与统计审查，按检查面给出带位置、类型、严重度和修改建议的问题清单；区分事实错误、证据不足、规范问题与建议；无法确认的标待复核。"
+    }
+  ]
+}
