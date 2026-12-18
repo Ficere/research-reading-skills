@@ -1,0 +1,36 @@
+{
+  "_comment": "SYNTHETIC TEMPLATE — copy to /app/work/cleaning_config.json and adapt to the actual input columns/rules. Not a hidden case.",
+  "format": "long",
+  "row_id_column": "row_id",
+  "source_id_column": "source_id",
+  "metric_column": "metric",
+  "value_column": "raw_value",
+  "unit_column": "unit",
+  "statistic_column": "statistic",
+  "comparator_column": "comparator",
+  "condition_columns": ["condition", "timepoint", "dose", "arm"],
+  "locator_columns": ["locator", "quote", "page", "table", "row"],
+  "canonical_names": {
+    "body_weight_change": "body_weight_change",
+    "weight change": "body_weight_change",
+    "glucose": "glucose",
+    "biomarker": "biomarker",
+    "temperature": "temperature",
+    "cell viability": "viability",
+    "response": "response"
+  },
+  "fields": [
+    {"canonical": "body_weight_change", "type": "number", "target_unit": "kg",
+     "bounds": {"min": -100, "max": 100}},
+    {"canonical": "glucose", "type": "number", "target_unit": "mmol/L"},
+    {"canonical": "biomarker", "type": "number", "target_unit": "ng/mL"},
+    {"canonical": "temperature", "type": "number", "target_unit": "°C"},
+    {"canonical": "viability", "type": "number", "target_unit": "%"},
+    {"canonical": "response", "type": "category", "allowed_values": ["CR", "PR", "SD", "PD"],
+     "synonyms": {"complete response": "CR", "partial response": "PR",
+                  "stable disease": "SD", "progressive disease": "PD"}}
+  ],
+  "conflict_key": ["field", "condition"],
+  "affine_temperature": true,
+  "normalize_unit_aliases": true
+}
