@@ -1,0 +1,31 @@
+Title: Oxygen gradients and microbial activity in synthetic sediment cores
+
+# Abstract
+
+We measured oxygen penetration depth and sulfate reduction rates in 12 synthetic sediment cores incubated at 15 °C. Oxygen penetrated 3.2 ± 0.4 mm in cores with low organic carbon and 1.1 ± 0.2 mm in cores with high organic carbon.
+
+# 1. Introduction
+
+Whether organic carbon loading controls oxygen penetration in freshwater sediments is debated. Here we ask whether high organic carbon reduces oxygen penetration depth and increases sulfate reduction.
+
+# 2. Methods
+
+Sediment cores (n = 6 per treatment) were collected from a synthetic teaching site and incubated for 14 days at 15 °C. Oxygen profiles were measured with a microelectrode at 0.1 mm steps. Sulfate reduction was quantified with a radiotracer assay. Differences were tested with a two-sided t-test.
+
+# 3. Results
+
+Oxygen penetrated 3.2 ± 0.4 mm in low-organic-carbon cores and 1.1 ± 0.2 mm in high-organic-carbon cores (p = 0.003). Sulfate reduction was 2.4-fold higher in high-organic-carbon cores (0.48 versus 0.20 µmol cm⁻³ d⁻¹).
+
+# 4. Discussion
+
+The shorter oxygen penetration in high-organic-carbon cores is consistent with higher oxygen consumption, but this experiment cannot separate respiration from chemical oxygen demand. The radiotracer assay measures sulfate reduction, not total carbon mineralization.
+
+# 5. Limitations
+
+Only one incubation temperature (15 °C) and one sediment source were used, so temperature and site effects remain untested. The microelectrode profiles were measured once per core, and no replicate cores were measured for the t-test at the level of individual profiles.
+
+# 6. Conclusion
+
+High organic carbon was associated with reduced oxygen penetration and increased sulfate reduction, but the single-temperature design does not establish temperature dependence.
+
+1

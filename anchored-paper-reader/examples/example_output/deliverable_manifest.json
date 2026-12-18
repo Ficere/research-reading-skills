@@ -1,0 +1,41 @@
+{
+  "case_id": "SYN-READ-01",
+  "files": {
+    "annotations.json": {
+      "bytes": 1482,
+      "sha256": "f719e4d47a5bbe63426d64b0d4a65f60a57f73c33dea673d02cdd477a2ec53c9"
+    },
+    "change_log.json": {
+      "bytes": 3054,
+      "sha256": "31d4b3a053d9bd1ad5274d5ec8c9c4f686dcf4670cc93bcea9dc08ba433bd76d"
+    },
+    "doc_index.json": {
+      "bytes": 7185,
+      "sha256": "d23ef163136b19e2a3e526fbddc0f19f84d6f76ff872ba57a486416b481bdf4b"
+    },
+    "evidence_map.json": {
+      "bytes": 9694,
+      "sha256": "e731fe88c5c0627df5aa9b43b81e98982df73a8ba912794f6ed02b52256b6091"
+    },
+    "preserved_facts.json": {
+      "bytes": 671,
+      "sha256": "09d2ff13086778406791f606dbe9c66c129447ec21faa7943eeac872d1ed0111"
+    },
+    "qa.json": {
+      "bytes": 6159,
+      "sha256": "2dd35fa7f9a1966f651782aa9ea8ebf8cb7fba763b5fb086124ed55c25b967b4"
+    },
+    "reading_record.json": {
+      "bytes": 20722,
+      "sha256": "814ba051214de8b836dfc0838fbd836ea1fef4bb820b2b8391587f68e96a16f0"
+    },
+    "reading_record.md": {
+      "bytes": 5375,
+      "sha256": "9fa99c4e23b56244eca22f06f2880e6bba71de0d10730c1747b1d8cbd1aff5a8"
+    },
+    "uncertainties.json": {
+      "bytes": 623,
+      "sha256": "e8e7f21460637da589299bada173d09337d19f65dcaea0f5de0c2b5db02cd354"
+    }
+  }
+}

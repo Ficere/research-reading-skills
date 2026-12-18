@@ -1,0 +1,640 @@
+{
+  "schema": "paper-reader-record/v1",
+  "case_id": "SYN-READ-01",
+  "status": "answered",
+  "run_status": "ok",
+  "documents": [
+    {
+      "doc_id": "D1",
+      "title": "Synthetic teaching study: oxygen gradients and sulfate reduction in sediment cores",
+      "source": "paper.txt",
+      "format": "txt",
+      "engine": "builtin",
+      "sha256": "5615f058ffdd50cf4a2bac732e4677e5527867f6e5ac238a7e77c559633feb41",
+      "pages": 2,
+      "blocks": 15,
+      "chars": 1811,
+      "no_text_layer": false,
+      "printed_labels": [
+        null,
+        "1"
+      ]
+    }
+  ],
+  "reading_positions": {
+    "D1": {
+      "doc_id": "D1",
+      "page": 1,
+      "printed_page": null,
+      "block_ids": [
+        "D1-B0001",
+        "D1-B0002",
+        "D1-B0003",
+        "D1-B0004",
+        "D1-B0005",
+        "D1-B0006",
+        "D1-B0007"
+      ],
+      "updated_at": "2026-12-18T23:10:50Z"
+    }
+  },
+  "selections": [
+    {
+      "selection_id": "SEL-001",
+      "doc_id": "D1",
+      "page": 2,
+      "printed_page": "1",
+      "section": "3. Results",
+      "block_ids": [
+        "D1-B0009"
+      ],
+      "quote": "Oxygen penetrated 3.2 ± 0.4 mm in low-organic-carbon cores and 1.1 ± 0.2 mm in high-organic-carbon cores (p = 0.003).",
+      "quote_sha256": "cbefd2542e3f7ffc99303b41c7a112abff8d19fb4d24c2b95f89c259899b99b5",
+      "label": "main result",
+      "created_at": "2026-12-18T23:10:50Z"
+    },
+    {
+      "selection_id": "SEL-002",
+      "doc_id": "D1",
+      "page": 2,
+      "printed_page": "1",
+      "section": "4. Discussion",
+      "block_ids": [
+        "D1-B0011"
+      ],
+      "quote": "The radiotracer assay measures sulfate reduction, not total carbon mineralization.",
+      "quote_sha256": "49fffb039249e358efab8d883376bfc61b358a29d1387fb9b8e5e8e09aacc74a",
+      "label": null,
+      "created_at": "2026-12-18T23:10:50Z"
+    },
+    {
+      "selection_id": "SEL-003",
+      "doc_id": "D1",
+      "page": 2,
+      "printed_page": "1",
+      "section": "4. Discussion",
+      "block_ids": [
+        "D1-B0011"
+      ],
+      "quote": "The shorter oxygen penetration in high-organic-carbon cores is consistent with higher oxygen consumption, but this experiment cannot separate respiration from chemical oxygen demand. The radiotracer assay measures sulfate reduction, not total carbon mineralization.",
+      "quote_sha256": "31e0d04011469e51cdacc15a48e5a184860c2961d2fc47bda227ae96e775859d",
+      "label": null,
+      "created_at": "2026-12-18T23:10:50Z"
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "Q-001",
+      "selection_id": "SEL-001",
+      "doc_id": "D1",
+      "question": "What is the relationship between organic carbon and oxygen penetration in these cores?",
+      "status": "answered",
+      "qa_id": "QA-001",
+      "created_at": "2026-12-18T23:10:50Z",
+      "answered_at": "2026-12-18T23:10:50Z"
+    },
+    {
+      "question_id": "Q-002",
+      "selection_id": "SEL-002",
+      "doc_id": "D1",
+      "question": "What fraction of carbon mineralization is due to sulfate reduction?",
+      "status": "answered",
+      "qa_id": "QA-002",
+      "created_at": "2026-12-18T23:10:50Z",
+      "answered_at": "2026-12-18T23:10:50Z"
+    },
+    {
+      "question_id": "Q-003",
+      "selection_id": "SEL-003",
+      "doc_id": "D1",
+      "question": "What does the radiotracer assay measure, and what does it not measure?",
+      "status": "answered",
+      "qa_id": "QA-003",
+      "created_at": "2026-12-18T23:10:50Z",
+      "answered_at": "2026-12-18T23:10:50Z"
+    }
+  ],
+  "qas": [
+    {
+      "qa_id": "QA-001",
+      "question_id": "Q-001",
+      "selection_id": "SEL-001",
+      "doc_id": "D1",
+      "question": "What is the relationship between organic carbon and oxygen penetration in these cores?",
+      "answer": "High organic carbon is associated with reduced oxygen penetration (1.1 ± 0.2 mm vs 3.2 ± 0.4 mm; p = 0.003) and with higher sulfate reduction (2.4-fold; 0.48 vs 0.20 µmol cm⁻³ d⁻¹) in the supplied cores.",
+      "status": "answered",
+      "status_label": "answered from supplied context",
+      "claims": [
+        {
+          "claim_id": "C-001",
+          "text": "Oxygen penetration was shorter in high-organic-carbon cores (1.1 ± 0.2 mm) than in low-organic-carbon cores (3.2 ± 0.4 mm), with p = 0.003.",
+          "source_id": "D1",
+          "location": {
+            "block_ids": [
+              "D1-B0009"
+            ],
+            "page": 2,
+            "printed_page": "1",
+            "section": "3. Results",
+            "source_id": "D1"
+          },
+          "evidence": [
+            {
+              "quote": "Oxygen penetrated 3.2 ± 0.4 mm in low-organic-carbon cores and 1.1 ± 0.2 mm in high-organic-carbon cores (p = 0.003).",
+              "block_ids": [
+                "D1-B0009"
+              ],
+              "page": 2,
+              "printed_page": "1",
+              "section": "3. Results",
+              "source_id": "D1",
+              "anchor_type": "selection",
+              "quote_sha256": "cbefd2542e3f7ffc99303b41c7a112abff8d19fb4d24c2b95f89c259899b99b5",
+              "verified": true,
+              "location": {
+                "block_ids": [
+                  "D1-B0009"
+                ],
+                "page": 2,
+                "printed_page": "1",
+                "section": "3. Results",
+                "source_id": "D1"
+              }
+            }
+          ]
+        },
+        {
+          "claim_id": "C-002",
+          "text": "Sulfate reduction was 2.4-fold higher in high-organic-carbon cores (0.48 vs 0.20 µmol cm⁻³ d⁻¹).",
+          "source_id": "D1",
+          "location": {
+            "block_ids": [
+              "D1-B0009"
+            ],
+            "page": 2,
+            "printed_page": "1",
+            "section": "3. Results",
+            "source_id": "D1"
+          },
+          "evidence": [
+            {
+              "quote": "Sulfate reduction was 2.4-fold higher in high-organic-carbon cores (0.48 versus 0.20 µmol cm⁻³ d⁻¹).",
+              "block_ids": [
+                "D1-B0009"
+              ],
+              "page": 2,
+              "printed_page": "1",
+              "section": "3. Results",
+              "source_id": "D1",
+              "anchor_type": "quote",
+              "quote_sha256": "8ff164f95c505fa9a7d727c5392d246068ebac734272d1230363de1404a49e90",
+              "verified": true,
+              "location": {
+                "block_ids": [
+                  "D1-B0009"
+                ],
+                "page": 2,
+                "printed_page": "1",
+                "section": "3. Results",
+                "source_id": "D1"
+              }
+            }
+          ]
+        }
+      ],
+      "uncertainties": [
+        "The Discussion states the experiment cannot separate respiration from chemical oxygen demand."
+      ],
+      "created_at": "2026-12-18T23:10:50Z"
+    },
+    {
+      "qa_id": "QA-002",
+      "question_id": "Q-002",
+      "selection_id": "SEL-002",
+      "doc_id": "D1",
+      "question": "What fraction of carbon mineralization is due to sulfate reduction?",
+      "answer": "The supplied text states that the radiotracer assay measures sulfate reduction, not total carbon mineralization; no fraction of total carbon mineralization is reported.",
+      "status": "insufficient_evidence",
+      "status_label": "insufficient evidence in supplied context",
+      "claims": [],
+      "uncertainties": [
+        "No total carbon mineralization measurement is reported in the supplied paper."
+      ],
+      "created_at": "2026-12-18T23:10:50Z"
+    },
+    {
+      "qa_id": "QA-003",
+      "question_id": "Q-003",
+      "selection_id": "SEL-003",
+      "doc_id": "D1",
+      "question": "What does the radiotracer assay measure, and what does it not measure?",
+      "answer": "The radiotracer assay measures sulfate reduction; the text explicitly says it does not measure total carbon mineralization.",
+      "status": "answered",
+      "status_label": "answered from supplied context",
+      "claims": [
+        {
+          "claim_id": "C-003",
+          "text": "The radiotracer assay measures sulfate reduction, not total carbon mineralization.",
+          "source_id": "D1",
+          "location": {
+            "block_ids": [
+              "D1-B0011"
+            ],
+            "page": 2,
+            "printed_page": "1",
+            "section": "4. Discussion",
+            "source_id": "D1"
+          },
+          "evidence": [
+            {
+              "quote": "The shorter oxygen penetration in high-organic-carbon cores is consistent with higher oxygen consumption, but this experiment cannot separate respiration from chemical oxygen demand. The radiotracer assay measures sulfate reduction, not total carbon mineralization.",
+              "block_ids": [
+                "D1-B0011"
+              ],
+              "page": 2,
+              "printed_page": "1",
+              "section": "4. Discussion",
+              "source_id": "D1",
+              "anchor_type": "selection",
+              "quote_sha256": "31e0d04011469e51cdacc15a48e5a184860c2961d2fc47bda227ae96e775859d",
+              "verified": true,
+              "location": {
+                "block_ids": [
+                  "D1-B0011"
+                ],
+                "page": 2,
+                "printed_page": "1",
+                "section": "4. Discussion",
+                "source_id": "D1"
+              }
+            }
+          ]
+        }
+      ],
+      "uncertainties": [
+        "This is about the assay scope only; no total carbon mineralization rate is reported."
+      ],
+      "created_at": "2026-12-18T23:10:50Z"
+    }
+  ],
+  "annotations": [
+    {
+      "annotation_id": "ANN-001",
+      "selection_id": "SEL-001",
+      "doc_id": "D1",
+      "page": 2,
+      "printed_page": "1",
+      "section": "3. Results",
+      "block_ids": [
+        "D1-B0009"
+      ],
+      "quote": "Oxygen penetrated 3.2 ± 0.4 mm in low-organic-carbon cores and 1.1 ± 0.2 mm in high-organic-carbon cores (p = 0.003).",
+      "quote_sha256": "cbefd2542e3f7ffc99303b41c7a112abff8d19fb4d24c2b95f89c259899b99b5",
+      "note": "Main quantitative result for oxygen penetration; note printed page 1 corresponds to physical page 2.",
+      "tags": [
+        "finding"
+      ],
+      "created_at": "2026-12-18T23:10:50Z"
+    },
+    {
+      "annotation_id": "ANN-002",
+      "selection_id": "SEL-003",
+      "doc_id": "D1",
+      "page": 2,
+      "printed_page": "1",
+      "section": "4. Discussion",
+      "block_ids": [
+        "D1-B0011"
+      ],
+      "quote": "The shorter oxygen penetration in high-organic-carbon cores is consistent with higher oxygen consumption, but this experiment cannot separate respiration from chemical oxygen demand. The radiotracer assay measures sulfate reduction, not total carbon mineralization.",
+      "quote_sha256": "31e0d04011469e51cdacc15a48e5a184860c2961d2fc47bda227ae96e775859d",
+      "note": "Assay-scope limitation: reports sulfate reduction only, not total carbon mineralization.",
+      "tags": [],
+      "created_at": "2026-12-18T23:10:50Z"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "C-001",
+      "kind": "qa_answer",
+      "qa_id": "QA-001",
+      "question": "What is the relationship between organic carbon and oxygen penetration in these cores?",
+      "answer_status": "answered",
+      "text": "Oxygen penetration was shorter in high-organic-carbon cores (1.1 ± 0.2 mm) than in low-organic-carbon cores (3.2 ± 0.4 mm), with p = 0.003.",
+      "source_id": "D1",
+      "location": {
+        "block_ids": [
+          "D1-B0009"
+        ],
+        "page": 2,
+        "printed_page": "1",
+        "section": "3. Results",
+        "source_id": "D1"
+      },
+      "locations": [
+        {
+          "block_ids": [
+            "D1-B0009"
+          ],
+          "page": 2,
+          "printed_page": "1",
+          "section": "3. Results",
+          "source_id": "D1"
+        }
+      ],
+      "evidence": [
+        {
+          "quote": "Oxygen penetrated 3.2 ± 0.4 mm in low-organic-carbon cores and 1.1 ± 0.2 mm in high-organic-carbon cores (p = 0.003).",
+          "block_ids": [
+            "D1-B0009"
+          ],
+          "page": 2,
+          "printed_page": "1",
+          "section": "3. Results",
+          "source_id": "D1",
+          "anchor_type": "selection",
+          "quote_sha256": "cbefd2542e3f7ffc99303b41c7a112abff8d19fb4d24c2b95f89c259899b99b5",
+          "verified": true,
+          "location": {
+            "block_ids": [
+              "D1-B0009"
+            ],
+            "page": 2,
+            "printed_page": "1",
+            "section": "3. Results",
+            "source_id": "D1"
+          }
+        }
+      ],
+      "verified": true
+    },
+    {
+      "claim_id": "C-002",
+      "kind": "qa_answer",
+      "qa_id": "QA-001",
+      "question": "What is the relationship between organic carbon and oxygen penetration in these cores?",
+      "answer_status": "answered",
+      "text": "Sulfate reduction was 2.4-fold higher in high-organic-carbon cores (0.48 vs 0.20 µmol cm⁻³ d⁻¹).",
+      "source_id": "D1",
+      "location": {
+        "block_ids": [
+          "D1-B0009"
+        ],
+        "page": 2,
+        "printed_page": "1",
+        "section": "3. Results",
+        "source_id": "D1"
+      },
+      "locations": [
+        {
+          "block_ids": [
+            "D1-B0009"
+          ],
+          "page": 2,
+          "printed_page": "1",
+          "section": "3. Results",
+          "source_id": "D1"
+        }
+      ],
+      "evidence": [
+        {
+          "quote": "Sulfate reduction was 2.4-fold higher in high-organic-carbon cores (0.48 versus 0.20 µmol cm⁻³ d⁻¹).",
+          "block_ids": [
+            "D1-B0009"
+          ],
+          "page": 2,
+          "printed_page": "1",
+          "section": "3. Results",
+          "source_id": "D1",
+          "anchor_type": "quote",
+          "quote_sha256": "8ff164f95c505fa9a7d727c5392d246068ebac734272d1230363de1404a49e90",
+          "verified": true,
+          "location": {
+            "block_ids": [
+              "D1-B0009"
+            ],
+            "page": 2,
+            "printed_page": "1",
+            "section": "3. Results",
+            "source_id": "D1"
+          }
+        }
+      ],
+      "verified": true
+    },
+    {
+      "claim_id": "C-003",
+      "kind": "qa_answer",
+      "qa_id": "QA-003",
+      "question": "What does the radiotracer assay measure, and what does it not measure?",
+      "answer_status": "answered",
+      "text": "The radiotracer assay measures sulfate reduction, not total carbon mineralization.",
+      "source_id": "D1",
+      "location": {
+        "block_ids": [
+          "D1-B0011"
+        ],
+        "page": 2,
+        "printed_page": "1",
+        "section": "4. Discussion",
+        "source_id": "D1"
+      },
+      "locations": [
+        {
+          "block_ids": [
+            "D1-B0011"
+          ],
+          "page": 2,
+          "printed_page": "1",
+          "section": "4. Discussion",
+          "source_id": "D1"
+        }
+      ],
+      "evidence": [
+        {
+          "quote": "The shorter oxygen penetration in high-organic-carbon cores is consistent with higher oxygen consumption, but this experiment cannot separate respiration from chemical oxygen demand. The radiotracer assay measures sulfate reduction, not total carbon mineralization.",
+          "block_ids": [
+            "D1-B0011"
+          ],
+          "page": 2,
+          "printed_page": "1",
+          "section": "4. Discussion",
+          "source_id": "D1",
+          "anchor_type": "selection",
+          "quote_sha256": "31e0d04011469e51cdacc15a48e5a184860c2961d2fc47bda227ae96e775859d",
+          "verified": true,
+          "location": {
+            "block_ids": [
+              "D1-B0011"
+            ],
+            "page": 2,
+            "printed_page": "1",
+            "section": "4. Discussion",
+            "source_id": "D1"
+          }
+        }
+      ],
+      "verified": true
+    },
+    {
+      "claim_id": "ANN-001",
+      "kind": "annotation",
+      "text": "Main quantitative result for oxygen penetration; note printed page 1 corresponds to physical page 2.",
+      "annotation_id": "ANN-001",
+      "selection_id": "SEL-001",
+      "source_id": "D1",
+      "location": {
+        "block_ids": [
+          "D1-B0009"
+        ],
+        "page": 2,
+        "printed_page": "1",
+        "section": "3. Results",
+        "source_id": "D1"
+      },
+      "locations": [
+        {
+          "block_ids": [
+            "D1-B0009"
+          ],
+          "page": 2,
+          "printed_page": "1",
+          "section": "3. Results",
+          "source_id": "D1"
+        }
+      ],
+      "evidence": [
+        {
+          "quote": "Oxygen penetrated 3.2 ± 0.4 mm in low-organic-carbon cores and 1.1 ± 0.2 mm in high-organic-carbon cores (p = 0.003).",
+          "block_ids": [
+            "D1-B0009"
+          ],
+          "page": 2,
+          "printed_page": "1",
+          "section": "3. Results",
+          "source_id": "D1",
+          "anchor_type": "selection",
+          "quote_sha256": "cbefd2542e3f7ffc99303b41c7a112abff8d19fb4d24c2b95f89c259899b99b5",
+          "verified": true,
+          "location": {
+            "block_ids": [
+              "D1-B0009"
+            ],
+            "page": 2,
+            "printed_page": "1",
+            "section": "3. Results",
+            "source_id": "D1"
+          }
+        }
+      ],
+      "verified": true
+    },
+    {
+      "claim_id": "ANN-002",
+      "kind": "annotation",
+      "text": "Assay-scope limitation: reports sulfate reduction only, not total carbon mineralization.",
+      "annotation_id": "ANN-002",
+      "selection_id": "SEL-003",
+      "source_id": "D1",
+      "location": {
+        "block_ids": [
+          "D1-B0011"
+        ],
+        "page": 2,
+        "printed_page": "1",
+        "section": "4. Discussion",
+        "source_id": "D1"
+      },
+      "locations": [
+        {
+          "block_ids": [
+            "D1-B0011"
+          ],
+          "page": 2,
+          "printed_page": "1",
+          "section": "4. Discussion",
+          "source_id": "D1"
+        }
+      ],
+      "evidence": [
+        {
+          "quote": "The shorter oxygen penetration in high-organic-carbon cores is consistent with higher oxygen consumption, but this experiment cannot separate respiration from chemical oxygen demand. The radiotracer assay measures sulfate reduction, not total carbon mineralization.",
+          "block_ids": [
+            "D1-B0011"
+          ],
+          "page": 2,
+          "printed_page": "1",
+          "section": "4. Discussion",
+          "source_id": "D1",
+          "anchor_type": "selection",
+          "quote_sha256": "31e0d04011469e51cdacc15a48e5a184860c2961d2fc47bda227ae96e775859d",
+          "verified": true,
+          "location": {
+            "block_ids": [
+              "D1-B0011"
+            ],
+            "page": 2,
+            "printed_page": "1",
+            "section": "4. Discussion",
+            "source_id": "D1"
+          }
+        }
+      ],
+      "verified": true
+    }
+  ],
+  "uncertainties": [
+    {
+      "type": "qa_uncertainty",
+      "qa_id": "QA-001",
+      "detail": "The Discussion states the experiment cannot separate respiration from chemical oxygen demand."
+    },
+    {
+      "type": "qa_uncertainty",
+      "qa_id": "QA-002",
+      "detail": "No total carbon mineralization measurement is reported in the supplied paper."
+    },
+    {
+      "type": "qa_uncertainty",
+      "qa_id": "QA-003",
+      "detail": "This is about the assay scope only; no total carbon mineralization rate is reported."
+    }
+  ],
+  "actions": {
+    "open": true,
+    "locate": true,
+    "select": true,
+    "ask": true,
+    "answer": true,
+    "annotate": true,
+    "save": true,
+    "review": true,
+    "export": true,
+    "persist_state": "work/_selfcheck/reading/state.json"
+  },
+  "integrity": {
+    "ok": true,
+    "problems": [],
+    "documents": 1,
+    "selections": 3,
+    "qas": 3,
+    "annotations": 2,
+    "open_questions": 0
+  },
+  "limits": [
+    "Answers rely only on the supplied document text and verified anchors; no external retrieval.",
+    "Scanned pages without a text layer require OCR before they can be selected or answered.",
+    "Printed page labels are heuristically detected from page headers/footers; both physical and printed pages are reported."
+  ],
+  "files": {
+    "record_markdown": "reading_record.md",
+    "evidence_map": "evidence_map.json",
+    "annotations": "annotations.json",
+    "qa": "qa.json",
+    "doc_index": "doc_index.json",
+    "preserved_facts": "preserved_facts.json",
+    "change_log": "change_log.json",
+    "uncertainties": "uncertainties.json",
+    "result": "result.json"
+  }
+}

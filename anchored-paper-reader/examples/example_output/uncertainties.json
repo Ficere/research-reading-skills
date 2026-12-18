@@ -1,0 +1,22 @@
+{
+  "case_id": "SYN-READ-01",
+  "status": "answered",
+  "run_status": "ok",
+  "uncertainties": [
+    {
+      "type": "qa_uncertainty",
+      "qa_id": "QA-001",
+      "detail": "The Discussion states the experiment cannot separate respiration from chemical oxygen demand."
+    },
+    {
+      "type": "qa_uncertainty",
+      "qa_id": "QA-002",
+      "detail": "No total carbon mineralization measurement is reported in the supplied paper."
+    },
+    {
+      "type": "qa_uncertainty",
+      "qa_id": "QA-003",
+      "detail": "This is about the assay scope only; no total carbon mineralization rate is reported."
+    }
+  ]
+}

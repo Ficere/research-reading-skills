@@ -1,0 +1,198 @@
+{
+  "schema": "paper-reader-index/v1",
+  "case_id": "SYN-READ-01",
+  "documents": [
+    {
+      "doc_id": "D1",
+      "title": "Synthetic teaching study: oxygen gradients and sulfate reduction in sediment cores",
+      "source": "paper.txt",
+      "sha256": "5615f058ffdd50cf4a2bac732e4677e5527867f6e5ac238a7e77c559633feb41",
+      "format": "txt",
+      "pages": [
+        {
+          "page": 1,
+          "printed_label": null,
+          "block_ids": [
+            "D1-B0001",
+            "D1-B0002",
+            "D1-B0003",
+            "D1-B0004",
+            "D1-B0005",
+            "D1-B0006",
+            "D1-B0007"
+          ],
+          "chars": 852,
+          "page_text_sha256": "155a4b98ad2c0464200ce0694d4c2975ab2fe2eb34565198b0915de2d8b961d8"
+        },
+        {
+          "page": 2,
+          "printed_label": "1",
+          "block_ids": [
+            "D1-B0008",
+            "D1-B0009",
+            "D1-B0010",
+            "D1-B0011",
+            "D1-B0012",
+            "D1-B0013",
+            "D1-B0014",
+            "D1-B0015"
+          ],
+          "chars": 1005,
+          "page_text_sha256": "be0568e920212f0b3e47a2e6d4709106370be214f9ee4c1a8e34c07047a61327"
+        }
+      ],
+      "blocks": [
+        {
+          "block_id": "D1-B0001",
+          "page": 1,
+          "printed_page": null,
+          "section": "",
+          "kind": "paragraph",
+          "chars": 74,
+          "text_sha256": "e8a7637ebb5b480290471a0f3d1149f8c30c136f182835c9d7fa4403afd04fb0",
+          "head": "Title: Oxygen gradients and microbial activity in synthetic sediment cores"
+        },
+        {
+          "block_id": "D1-B0002",
+          "page": 1,
+          "printed_page": null,
+          "section": "Abstract",
+          "kind": "heading",
+          "chars": 8,
+          "text_sha256": "d21b4a64a2d8656a0fdf7ab2e89a49164ac504686cfa2a3d442e87c209286330",
+          "head": "Abstract"
+        },
+        {
+          "block_id": "D1-B0003",
+          "page": 1,
+          "printed_page": null,
+          "section": "Abstract",
+          "kind": "paragraph",
+          "chars": 231,
+          "text_sha256": "22859d3e64443e3d18a1cf4e36a6dd97bd19b508cd0c5f00fc28ba0a45593973",
+          "head": "We measured oxygen penetration depth and sulfate reduction rates in 12 synthetic sediment cores incubated at 15 °C. Oxygen penetrated 3.2 ± 0.4 mm in cores with"
+        },
+        {
+          "block_id": "D1-B0004",
+          "page": 1,
+          "printed_page": null,
+          "section": "1. Introduction",
+          "kind": "heading",
+          "chars": 15,
+          "text_sha256": "6e62ee82e3df2a7dfcaba91e18eab2a77c9c7f7b4a5dceb49528346078b636d2",
+          "head": "1. Introduction"
+        },
+        {
+          "block_id": "D1-B0005",
+          "page": 1,
+          "printed_page": null,
+          "section": "1. Introduction",
+          "kind": "paragraph",
+          "chars": 200,
+          "text_sha256": "1595402ea255ac5187f7b76024e156ae323768922628f5b4cb258c95283e14cd",
+          "head": "Whether organic carbon loading controls oxygen penetration in freshwater sediments is debated. Here we ask whether high organic carbon reduces oxygen penetratio"
+        },
+        {
+          "block_id": "D1-B0006",
+          "page": 1,
+          "printed_page": null,
+          "section": "2. Methods",
+          "kind": "heading",
+          "chars": 10,
+          "text_sha256": "5c5a0cd20bce9dda6128cf7f116d703a2f3a24bf8f32aba52f8dec072435f234",
+          "head": "2. Methods"
+        },
+        {
+          "block_id": "D1-B0007",
+          "page": 1,
+          "printed_page": null,
+          "section": "2. Methods",
+          "kind": "paragraph",
+          "chars": 295,
+          "text_sha256": "18496ccc0c307c0a214dab18f008c2d57c2bad6178fe803ed050350ba3ef00ab",
+          "head": "Sediment cores (n = 6 per treatment) were collected from a synthetic teaching site and incubated for 14 days at 15 °C. Oxygen profiles were measured with a micr"
+        },
+        {
+          "block_id": "D1-B0008",
+          "page": 2,
+          "printed_page": "1",
+          "section": "3. Results",
+          "kind": "heading",
+          "chars": 10,
+          "text_sha256": "c3fea7138f4bb51688359fa370115de73c95fc2601dbf4e5411368aa2da343c0",
+          "head": "3. Results"
+        },
+        {
+          "block_id": "D1-B0009",
+          "page": 2,
+          "printed_page": "1",
+          "section": "3. Results",
+          "kind": "paragraph",
+          "chars": 218,
+          "text_sha256": "f3be9dde9035350d1c6ded776e07236d4a19b530829ec4a93eb82cbdb721e51f",
+          "head": "Oxygen penetrated 3.2 ± 0.4 mm in low-organic-carbon cores and 1.1 ± 0.2 mm in high-organic-carbon cores (p = 0.003). Sulfate reduction was 2.4-fold higher in h"
+        },
+        {
+          "block_id": "D1-B0010",
+          "page": 2,
+          "printed_page": "1",
+          "section": "4. Discussion",
+          "kind": "heading",
+          "chars": 13,
+          "text_sha256": "54c664ce8062f3812d51572c3ccda3547491a3d7290297d6101285c373d7fc49",
+          "head": "4. Discussion"
+        },
+        {
+          "block_id": "D1-B0011",
+          "page": 2,
+          "printed_page": "1",
+          "section": "4. Discussion",
+          "kind": "paragraph",
+          "chars": 265,
+          "text_sha256": "31e0d04011469e51cdacc15a48e5a184860c2961d2fc47bda227ae96e775859d",
+          "head": "The shorter oxygen penetration in high-organic-carbon cores is consistent with higher oxygen consumption, but this experiment cannot separate respiration from c"
+        },
+        {
+          "block_id": "D1-B0012",
+          "page": 2,
+          "printed_page": "1",
+          "section": "5. Limitations",
+          "kind": "heading",
+          "chars": 14,
+          "text_sha256": "8de9e4cc9de525a916820919971c141f76e28db0d0b462d3a5009e27b4801374",
+          "head": "5. Limitations"
+        },
+        {
+          "block_id": "D1-B0013",
+          "page": 2,
+          "printed_page": "1",
+          "section": "5. Limitations",
+          "kind": "paragraph",
+          "chars": 269,
+          "text_sha256": "a387259217d57810980a262d9d05692c69760362b33883d684d4d0f16b810255",
+          "head": "Only one incubation temperature (15 °C) and one sediment source were used, so temperature and site effects remain untested. The microelectrode profiles were mea"
+        },
+        {
+          "block_id": "D1-B0014",
+          "page": 2,
+          "printed_page": "1",
+          "section": "6. Conclusion",
+          "kind": "heading",
+          "chars": 13,
+          "text_sha256": "cf68c09161f4aa5465623da435af2335b521959ffc9b042f257a0553292e230d",
+          "head": "6. Conclusion"
+        },
+        {
+          "block_id": "D1-B0015",
+          "page": 2,
+          "printed_page": "1",
+          "section": "6. Conclusion",
+          "kind": "paragraph",
+          "chars": 176,
+          "text_sha256": "a101ff35613cc9c9e1bd20bc82a1d7ea017e8dfe46512e9a0e3f0beffa36c7fd",
+          "head": "High organic carbon was associated with reduced oxygen penetration and increased sulfate reduction, but the single-temperature design does not establish tempera"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "case_id": "SYN-READ-01",
+  "policy": "Documents are read-only; quotes are stored verbatim with locators and re-verified against the indexed text at export.",
+  "documents": [
+    {
+      "doc_id": "D1",
+      "source": "paper.txt",
+      "sha256": "5615f058ffdd50cf4a2bac732e4677e5527867f6e5ac238a7e77c559633feb41",
+      "pages": 2,
+      "blocks": 15,
+      "chars": 1811,
+      "no_text_layer": false
+    }
+  ],
+  "quote_count": 5,
+  "all_claims_verified": true,
+  "anchor_integrity": {
+    "ok": true,
+    "problems": [],
+    "documents": 1,
+    "selections": 3,
+    "qas": 3,
+    "annotations": 2,
+    "open_questions": 0
+  },
+  "source_text_modified": false
+}

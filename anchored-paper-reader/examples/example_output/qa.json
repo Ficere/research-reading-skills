@@ -1,0 +1,167 @@
+{
+  "case_id": "SYN-READ-01",
+  "qas": [
+    {
+      "qa_id": "QA-001",
+      "question_id": "Q-001",
+      "selection_id": "SEL-001",
+      "doc_id": "D1",
+      "question": "What is the relationship between organic carbon and oxygen penetration in these cores?",
+      "answer": "High organic carbon is associated with reduced oxygen penetration (1.1 ± 0.2 mm vs 3.2 ± 0.4 mm; p = 0.003) and with higher sulfate reduction (2.4-fold; 0.48 vs 0.20 µmol cm⁻³ d⁻¹) in the supplied cores.",
+      "status": "answered",
+      "status_label": "answered from supplied context",
+      "claims": [
+        {
+          "claim_id": "C-001",
+          "text": "Oxygen penetration was shorter in high-organic-carbon cores (1.1 ± 0.2 mm) than in low-organic-carbon cores (3.2 ± 0.4 mm), with p = 0.003.",
+          "source_id": "D1",
+          "location": {
+            "block_ids": [
+              "D1-B0009"
+            ],
+            "page": 2,
+            "printed_page": "1",
+            "section": "3. Results",
+            "source_id": "D1"
+          },
+          "evidence": [
+            {
+              "quote": "Oxygen penetrated 3.2 ± 0.4 mm in low-organic-carbon cores and 1.1 ± 0.2 mm in high-organic-carbon cores (p = 0.003).",
+              "block_ids": [
+                "D1-B0009"
+              ],
+              "page": 2,
+              "printed_page": "1",
+              "section": "3. Results",
+              "source_id": "D1",
+              "anchor_type": "selection",
+              "quote_sha256": "cbefd2542e3f7ffc99303b41c7a112abff8d19fb4d24c2b95f89c259899b99b5",
+              "verified": true,
+              "location": {
+                "block_ids": [
+                  "D1-B0009"
+                ],
+                "page": 2,
+                "printed_page": "1",
+                "section": "3. Results",
+                "source_id": "D1"
+              }
+            }
+          ]
+        },
+        {
+          "claim_id": "C-002",
+          "text": "Sulfate reduction was 2.4-fold higher in high-organic-carbon cores (0.48 vs 0.20 µmol cm⁻³ d⁻¹).",
+          "source_id": "D1",
+          "location": {
+            "block_ids": [
+              "D1-B0009"
+            ],
+            "page": 2,
+            "printed_page": "1",
+            "section": "3. Results",
+            "source_id": "D1"
+          },
+          "evidence": [
+            {
+              "quote": "Sulfate reduction was 2.4-fold higher in high-organic-carbon cores (0.48 versus 0.20 µmol cm⁻³ d⁻¹).",
+              "block_ids": [
+                "D1-B0009"
+              ],
+              "page": 2,
+              "printed_page": "1",
+              "section": "3. Results",
+              "source_id": "D1",
+              "anchor_type": "quote",
+              "quote_sha256": "8ff164f95c505fa9a7d727c5392d246068ebac734272d1230363de1404a49e90",
+              "verified": true,
+              "location": {
+                "block_ids": [
+                  "D1-B0009"
+                ],
+                "page": 2,
+                "printed_page": "1",
+                "section": "3. Results",
+                "source_id": "D1"
+              }
+            }
+          ]
+        }
+      ],
+      "uncertainties": [
+        "The Discussion states the experiment cannot separate respiration from chemical oxygen demand."
+      ],
+      "created_at": "2026-12-18T23:10:50Z"
+    },
+    {
+      "qa_id": "QA-002",
+      "question_id": "Q-002",
+      "selection_id": "SEL-002",
+      "doc_id": "D1",
+      "question": "What fraction of carbon mineralization is due to sulfate reduction?",
+      "answer": "The supplied text states that the radiotracer assay measures sulfate reduction, not total carbon mineralization; no fraction of total carbon mineralization is reported.",
+      "status": "insufficient_evidence",
+      "status_label": "insufficient evidence in supplied context",
+      "claims": [],
+      "uncertainties": [
+        "No total carbon mineralization measurement is reported in the supplied paper."
+      ],
+      "created_at": "2026-12-18T23:10:50Z"
+    },
+    {
+      "qa_id": "QA-003",
+      "question_id": "Q-003",
+      "selection_id": "SEL-003",
+      "doc_id": "D1",
+      "question": "What does the radiotracer assay measure, and what does it not measure?",
+      "answer": "The radiotracer assay measures sulfate reduction; the text explicitly says it does not measure total carbon mineralization.",
+      "status": "answered",
+      "status_label": "answered from supplied context",
+      "claims": [
+        {
+          "claim_id": "C-003",
+          "text": "The radiotracer assay measures sulfate reduction, not total carbon mineralization.",
+          "source_id": "D1",
+          "location": {
+            "block_ids": [
+              "D1-B0011"
+            ],
+            "page": 2,
+            "printed_page": "1",
+            "section": "4. Discussion",
+            "source_id": "D1"
+          },
+          "evidence": [
+            {
+              "quote": "The shorter oxygen penetration in high-organic-carbon cores is consistent with higher oxygen consumption, but this experiment cannot separate respiration from chemical oxygen demand. The radiotracer assay measures sulfate reduction, not total carbon mineralization.",
+              "block_ids": [
+                "D1-B0011"
+              ],
+              "page": 2,
+              "printed_page": "1",
+              "section": "4. Discussion",
+              "source_id": "D1",
+              "anchor_type": "selection",
+              "quote_sha256": "31e0d04011469e51cdacc15a48e5a184860c2961d2fc47bda227ae96e775859d",
+              "verified": true,
+              "location": {
+                "block_ids": [
+                  "D1-B0011"
+                ],
+                "page": 2,
+                "printed_page": "1",
+                "section": "4. Discussion",
+                "source_id": "D1"
+              }
+            }
+          ]
+        }
+      ],
+      "uncertainties": [
+        "This is about the assay scope only; no total carbon mineralization rate is reported."
+      ],
+      "created_at": "2026-12-18T23:10:50Z"
+    }
+  ],
+  "open_questions": []
+}
