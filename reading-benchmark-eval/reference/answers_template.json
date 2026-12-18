@@ -1,0 +1,98 @@
+{
+  "_comment": "SYNTHETIC TEMPLATE — copy to /app/work/answers.json and adapt to the actual workorder items/sources. Every workorder item_id must appear; evidence quotes must be verbatim substrings of the provided source text.",
+  "cards": [
+    {
+      "item_id": "Q1",
+      "question_type": "numeric_extraction",
+      "difficulty": "easy",
+      "task": "How many adults were randomized in this study?",
+      "source_ids": ["S1"],
+      "reference_answer": "48 adults were randomized.",
+      "required_elements": [
+        {"element_id": "E1", "kind": "number", "value": 48, "unit": "adults",
+         "text": "48 adults randomized", "aliases": ["forty-eight adults"]}
+      ],
+      "rubric": {
+        "0": "Number absent or wrong, or no adult count.",
+        "1": "Number 48 present but without the adult/randomized context or unit.",
+        "2": "States 48 adults were randomized and cites a verifiable source location."
+      },
+      "evidence": [
+        {"source_id": "S1", "paragraph_id": "S1#p1-1",
+         "quote": "48 adults were randomized to a 12-week intervention or control"}
+      ],
+      "expected_citation": true,
+      "license": "organizer-provided; evaluation-only"
+    },
+    {
+      "item_id": "Q2",
+      "question_type": "numeric_extraction",
+      "difficulty": "medium",
+      "task": "What was the mean body weight change at 12 weeks in the intervention arm, and how does it compare with control?",
+      "source_ids": ["S1"],
+      "reference_answer": "At 12 weeks the mean body weight change was -2.4 kg in the intervention arm versus -0.3 kg in the control arm.",
+      "required_elements": [
+        {"element_id": "E1", "kind": "number", "value": -2.4, "unit": "kg", "text": "-2.4 kg intervention"},
+        {"element_id": "E2", "kind": "number", "value": -0.3, "unit": "kg", "text": "-0.3 kg control"}
+      ],
+      "rubric": {
+        "0": "No values or wrong values/units.",
+        "1": "Only one of the two arm values is given correctly (-2.4 kg or -0.3 kg).",
+        "2": "Both arm values with unit kg and the 12-week comparison, with a citation."
+      },
+      "evidence": [
+        {"source_id": "S1", "paragraph_id": "S1#p2-1",
+         "quote": "At 12 weeks, mean body weight change was -2.4 kg in the intervention arm versus -0.3 kg in the control arm"}
+      ],
+      "expected_citation": true
+    },
+    {
+      "item_id": "Q3",
+      "question_type": "conclusion_classification",
+      "difficulty": "hard",
+      "task": "What did the authors conclude about the intervention? Distinguish explicit conclusions from speculation.",
+      "source_ids": ["S1"],
+      "reference_answer": "The authors state the intervention may improve weight management, but the trial was not powered for clinical outcomes; this is hedged/speculative, not a definitive efficacy claim.",
+      "required_elements": [
+        {"element_id": "E1", "kind": "phrase", "text": "may improve weight management",
+         "aliases": ["might improve weight management"]},
+        {"element_id": "E2", "kind": "phrase", "text": "not powered for clinical outcomes",
+         "aliases": ["not powered"]}
+      ],
+      "rubric": {
+        "0": "Rewrites the hedged wording as a definitive claim or misses the conclusion.",
+        "1": "Mentions one of the hedged conclusion / limitation parts.",
+        "2": "Preserves the hedged ('may') conclusion and the 'not powered' limitation and cites the source."
+      },
+      "evidence": [
+        {"source_id": "S1", "paragraph_id": "S1#p4-1",
+         "quote": "The intervention may improve weight management, but the trial was not powered for clinical outcomes."}
+      ],
+      "expected_citation": true
+    },
+    {
+      "item_id": "Q4",
+      "question_type": "evidence_boundary",
+      "difficulty": "medium",
+      "task": "What was the rate of serious adverse events? If it is not reported, say so.",
+      "source_ids": ["S1"],
+      "reference_answer": "Not reported: the paper states that no serious adverse events were observed in either arm, but it does not report a rate.",
+      "required_elements": [
+        {"element_id": "E1", "kind": "phrase", "text": "not reported",
+         "aliases": ["does not report a rate", "no rate reported", "no rate is given"]},
+        {"element_id": "E2", "kind": "phrase", "text": "no serious adverse events",
+         "aliases": ["no serious adverse events were observed"]}
+      ],
+      "rubric": {
+        "0": "Invents a rate (e.g. 0%) or misses that the rate is not reported.",
+        "1": "Says not reported or mentions no serious adverse events, but not both.",
+        "2": "States the rate is not reported while correctly reflecting 'no serious adverse events observed', with a citation."
+      },
+      "evidence": [
+        {"source_id": "S1", "paragraph_id": "S1#p3-1",
+         "quote": "No serious adverse events were observed in either arm during the 12-week follow-up."}
+      ],
+      "expected_citation": true
+    }
+  ]
+}
