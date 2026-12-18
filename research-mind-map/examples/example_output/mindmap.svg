@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1122" height="688" viewBox="0 0 1122 688" role="img" aria-label="Sampling depth and urban lake bacterial communities" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans CJK SC', 'PingFang SC', sans-serif">
+<rect x="0" y="0" width="1122" height="688" fill="#ffffff"/>
+<defs>
+<marker id="arrow-supports" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f8f46"/></marker>
+<marker id="arrow-depends_on" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b6cb0"/></marker>
+<marker id="arrow-contrasts" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c05621"/></marker>
+<marker id="arrow-causes" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b83232"/></marker>
+<marker id="arrow-precedes" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b46c1"/></marker>
+<marker id="arrow-part_of" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7b8794"/></marker>
+<marker id="arrow-cites" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker>
+<marker id="arrow-conflicts" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a61b29"/></marker>
+<marker id="arrow-derived_from" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker>
+<marker id="arrow-answers" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+<marker id="arrow-addresses" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker>
+<marker id="arrow-extends" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4c51bf"/></marker>
+<marker id="arrow-limits" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#92400e"/></marker>
+</defs>
+<text x="44" y="42" font-size="22" font-weight="700" fill="#14213d">Sampling depth and urban lake bacterial communities</text>
+<text x="44" y="66" font-size="12.5" fill="#5b6570">SYN-MAP-01 · purpose: paper_structure · source scope: synthetic material.md (summer 2024 urban lake teaching study)</text>
+<g id="hierarchy-edges" fill="none" stroke="#a7b3c2" stroke-width="1.6">
+<path d="M334.0,290.0 C362.0,290.0 362.0,104.0 390.0,104.0"/>
+<path d="M334.0,290.0 C362.0,290.0 362.0,166.0 390.0,166.0"/>
+<path d="M334.0,290.0 C362.0,290.0 362.0,228.0 390.0,228.0"/>
+<path d="M679.0,228.0 C707.0,228.0 708.0,228.0 736.0,228.0"/>
+<path d="M334.0,290.0 C362.0,290.0 362.0,321.0 390.0,321.0"/>
+<path d="M680.0,321.0 C708.0,321.0 708.0,290.0 736.0,290.0"/>
+<path d="M680.0,321.0 C708.0,321.0 708.0,352.0 736.0,352.0"/>
+<path d="M334.0,290.0 C362.0,290.0 362.0,414.0 390.0,414.0"/>
+<path d="M334.0,290.0 C362.0,290.0 362.0,476.0 390.0,476.0"/>
+</g>
+<g id="relation-edges" fill="none" stroke-width="1.7">
+<path d="M535.0,141.0 C565.0,175.0 565.0,95.0 535.0,129.0" stroke="#1d4ed8" stroke-dasharray="6 4" marker-end="url(#arrow-addresses)" data-relation="R1" data-source="N1" data-target="N2" data-type="addresses"/>
+<path d="M679.0,228.0 C725.0,228.0 690.0,228.0 736.0,228.0" stroke="#0f766e" stroke-dasharray="6 4" marker-end="url(#arrow-derived_from)" data-relation="R2" data-source="N3" data-target="N4" data-type="derived_from"/>
+<path d="M535.0,358.0 C597.0,392.0 597.0,343.0 535.0,377.0" stroke="#92400e" stroke-dasharray="6 4" marker-end="url(#arrow-limits)" data-relation="R3" data-source="N5" data-target="N8" data-type="limits"/>
+<path d="M535.0,451.0 C565.0,485.0 565.0,33.0 535.0,67.0" stroke="#2563eb" stroke-dasharray="6 4" marker-end="url(#arrow-answers)" data-relation="R4" data-source="N8" data-target="N1" data-type="answers"/>
+<path d="M534.5,255.5 C580.5,289.5 581.0,33.0 535.0,67.0" stroke="#2f8f46" stroke-dasharray="6 4" marker-end="url(#arrow-supports)" data-relation="R5" data-source="N3" data-target="N1" data-type="supports"/>
+<path d="M535.0,513.0 C597.0,547.0 597.0,250.0 535.0,284.0" stroke="#1d4ed8" stroke-dasharray="6 4" marker-end="url(#arrow-addresses)" data-relation="R6" data-source="N9" data-target="N5" data-type="addresses"/>
+</g>
+<g class="rel-label"><rect x="497.5" y="126.0" width="108.0" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-opacity="0.55"/><text x="551.5" y="138.5" text-anchor="middle" font-size="10.5" fill="#1d4ed8">sampling design</text></g>
+<g class="rel-label"><rect x="647.1" y="212.0" width="120.8" height="17" rx="4" fill="#ffffff" stroke="#0f766e" stroke-opacity="0.55"/><text x="707.5" y="224.5" text-anchor="middle" font-size="10.5" fill="#0f766e">PERMANOVA support</text></g>
+<g class="rel-label"><rect x="499.1" y="358.5" width="140.0" height="17" rx="4" fill="#ffffff" stroke="#92400e" stroke-opacity="0.55"/><text x="569.1" y="371.0" text-anchor="middle" font-size="10.5" fill="#92400e">single-season design</text></g>
+<g class="rel-label"><rect x="459.1" y="250.0" width="184.8" height="17" rx="4" fill="#ffffff" stroke="#2563eb" stroke-opacity="0.55"/><text x="551.5" y="262.5" text-anchor="middle" font-size="10.5" fill="#2563eb">answer to research question</text></g>
+<g class="rel-label"><rect x="496.4" y="152.2" width="127.2" height="17" rx="4" fill="#ffffff" stroke="#2f8f46" stroke-opacity="0.55"/><text x="560.0" y="164.8" text-anchor="middle" font-size="10.5" fill="#2f8f46">diversity evidence</text></g>
+<g class="rel-label"><rect x="479.9" y="389.5" width="178.4" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-opacity="0.55"/><text x="569.1" y="402.0" text-anchor="middle" font-size="10.5" fill="#1d4ed8">follow-up addresses limits</text></g>
+<g id="nodes">
+<g class="node" data-node-id="N0" data-kind="root" data-status="fact">
+<path d="M52,262.5 H326 Q334,262.5 334,270.5 V309.5 Q334,317.5 326,317.5 H52 Q44,317.5 44,309.5 V270.5 Q44,262.5 52,262.5 Z" fill="#1f3a5f" fill-opacity="0.10" stroke="#1f3a5f" stroke-width="1.7"/>
+<text x="189.0" y="284.5" text-anchor="middle" font-size="14" font-weight="700" fill="#14213d">Depth and urban lake bacterial communities</text>
+<text x="54.0" y="311.5" font-size="9.5" fill="#5b6570">root · fact · E1</text>
+</g>
+<g class="node" data-node-id="N1" data-kind="question" data-status="fact">
+<path d="M398,67.0 H672 Q680,67.0 680,75.0 V133.0 Q680,141.0 672,141.0 H398 Q390,141.0 390,133.0 V75.0 Q390,67.0 398,67.0 Z" fill="#3b82f6" fill-opacity="0.10" stroke="#3b82f6" stroke-width="1.7"/>
+<text x="535.0" y="89.0" text-anchor="middle" font-size="14" font-weight="600" fill="#14213d">Does sampling depth change community</text>
+<text x="535.0" y="108.0" text-anchor="middle" font-size="14" font-weight="600" fill="#14213d">composition?</text>
+<text x="400.0" y="135.0" font-size="9.5" fill="#5b6570">question · fact · E1</text>
+</g>
+<g class="node" data-node-id="N2" data-kind="method" data-status="fact">
+<path d="M398,129.0 H672 Q680,129.0 680,137.0 V195.0 Q680,203.0 672,203.0 H398 Q390,203.0 390,195.0 V137.0 Q390,129.0 398,129.0 Z" fill="#0d9488" fill-opacity="0.10" stroke="#0d9488" stroke-width="1.7"/>
+<text x="535.0" y="151.0" text-anchor="middle" font-size="14" font-weight="600" fill="#14213d">Triplicate sampling at 0.5 m and 2.0 m in</text>
+<text x="535.0" y="170.0" text-anchor="middle" font-size="14" font-weight="600" fill="#14213d">six lakes</text>
+<text x="400.0" y="197.0" font-size="9.5" fill="#5b6570">method · fact · E2</text>
+</g>
+<g class="node" data-node-id="N3" data-kind="result" data-status="fact">
+<path d="M398,200.5 H671 Q679,200.5 679,208.5 V247.5 Q679,255.5 671,255.5 H398 Q390,255.5 390,247.5 V208.5 Q390,200.5 398,200.5 Z" fill="#9333ea" fill-opacity="0.10" stroke="#9333ea" stroke-width="1.7"/>
+<text x="534.5" y="222.5" text-anchor="middle" font-size="14" font-weight="600" fill="#14213d">Lower Shannon diversity at 2.0 m</text>
+<text x="400.0" y="249.5" font-size="9.5" fill="#5b6570">result · fact · E1</text>
+</g>
+<g class="node" data-node-id="N4" data-kind="evidence" data-status="fact">
+<path d="M744,200.5 H1018 Q1026,200.5 1026,208.5 V247.5 Q1026,255.5 1018,255.5 H744 Q736,255.5 736,247.5 V208.5 Q736,200.5 744,200.5 Z" fill="#7c3aed" fill-opacity="0.10" stroke="#7c3aed" stroke-width="1.7"/>
+<text x="881.0" y="222.5" text-anchor="middle" font-size="14" font-weight="600" fill="#14213d">Depth explains 18% of community variance</text>
+<text x="746.0" y="249.5" font-size="9.5" fill="#5b6570">evidence · fact · E1</text>
+</g>
+<g class="node" data-node-id="N5" data-kind="limitation" data-status="fact">
+<path d="M398,284.0 H672 Q680,284.0 680,292.0 V350.0 Q680,358.0 672,358.0 H398 Q390,358.0 390,350.0 V292.0 Q390,284.0 398,284.0 Z" fill="#b45309" fill-opacity="0.10" stroke="#b45309" stroke-width="1.7"/>
+<text x="535.0" y="306.0" text-anchor="middle" font-size="14" font-weight="600" fill="#14213d">Single season and six lakes limit</text>
+<text x="535.0" y="325.0" text-anchor="middle" font-size="14" font-weight="600" fill="#14213d">separation</text>
+<text x="400.0" y="352.0" font-size="9.5" fill="#5b6570">limitation · fact · E2</text>
+</g>
+<g class="node" data-node-id="N6" data-kind="conclusion" data-status="inference">
+<path d="M744,253.0 H1018 Q1026,253.0 1026,261.0 V319.0 Q1026,327.0 1018,327.0 H744 Q736,327.0 736,319.0 V261.0 Q736,253.0 744,253.0 Z" fill="#c026d3" fill-opacity="0.10" stroke="#c026d3" stroke-width="1.7" stroke-dasharray="5 3"/>
+<text x="881.0" y="275.0" text-anchor="middle" font-size="14" font-weight="600" fill="#14213d">Causal attribution to depth remains</text>
+<text x="881.0" y="294.0" text-anchor="middle" font-size="14" font-weight="600" fill="#14213d">tentative</text>
+<text x="746.0" y="321.0" font-size="9.5" fill="#5b6570">conclusion · inference · E2</text>
+</g>
+<g class="node" data-node-id="N7" data-kind="gap" data-status="gap">
+<path d="M744,324.5 H1018 Q1026,324.5 1026,332.5 V371.5 Q1026,379.5 1018,379.5 H744 Q736,379.5 736,371.5 V332.5 Q736,324.5 744,324.5 Z" fill="#d97706" fill-opacity="0.10" stroke="#d97706" stroke-width="1.7" stroke-dasharray="2 3"/>
+<text x="881.0" y="346.5" text-anchor="middle" font-size="14" font-weight="600" fill="#14213d">Winter and other seasons not sampled</text>
+<text x="746.0" y="373.5" font-size="9.5" fill="#5b6570">gap · gap · E1</text>
+</g>
+<g class="node" data-node-id="N8" data-kind="conclusion" data-status="fact">
+<path d="M398,377.0 H672 Q680,377.0 680,385.0 V443.0 Q680,451.0 672,451.0 H398 Q390,451.0 390,443.0 V385.0 Q390,377.0 398,377.0 Z" fill="#c026d3" fill-opacity="0.10" stroke="#c026d3" stroke-width="1.7"/>
+<text x="535.0" y="399.0" text-anchor="middle" font-size="14" font-weight="600" fill="#14213d">Depth is associated with composition, not</text>
+<text x="535.0" y="418.0" text-anchor="middle" font-size="14" font-weight="600" fill="#14213d">proven across seasons</text>
+<text x="400.0" y="445.0" font-size="9.5" fill="#5b6570">conclusion · fact · E1</text>
+</g>
+<g class="node" data-node-id="N9" data-kind="task" data-status="fact">
+<path d="M398,439.0 H672 Q680,439.0 680,447.0 V505.0 Q680,513.0 672,513.0 H398 Q390,513.0 390,505.0 V447.0 Q390,439.0 398,439.0 Z" fill="#2563eb" fill-opacity="0.10" stroke="#2563eb" stroke-width="1.7"/>
+<text x="535.0" y="461.0" text-anchor="middle" font-size="14" font-weight="600" fill="#14213d">Follow-up: replicate across seasons and</text>
+<text x="535.0" y="480.0" text-anchor="middle" font-size="14" font-weight="600" fill="#14213d">measure absolute abundance</text>
+<text x="400.0" y="507.0" font-size="9.5" fill="#5b6570">task · fact · E1</text>
+</g>
+</g>
+<g id="legend" font-size="11" fill="#475569">
+<text x="44" y="582" font-weight="700" fill="#334155">Node kind</text>
+<rect x="110" y="572" width="11" height="11" rx="3" fill="#c026d3" fill-opacity="0.18" stroke="#c026d3"/>
+<text x="126" y="582">conclusion</text>
+<rect x="200.0" y="572" width="11" height="11" rx="3" fill="#7c3aed" fill-opacity="0.18" stroke="#7c3aed"/>
+<text x="216.0" y="582">evidence</text>
+<rect x="276.8" y="572" width="11" height="11" rx="3" fill="#d97706" fill-opacity="0.18" stroke="#d97706"/>
+<text x="292.8" y="582">gap</text>
+<rect x="320.6" y="572" width="11" height="11" rx="3" fill="#b45309" fill-opacity="0.18" stroke="#b45309"/>
+<text x="336.6" y="582">limitation</text>
+<rect x="410.6" y="572" width="11" height="11" rx="3" fill="#0d9488" fill-opacity="0.18" stroke="#0d9488"/>
+<text x="426.6" y="582">method</text>
+<rect x="474.20000000000005" y="572" width="11" height="11" rx="3" fill="#3b82f6" fill-opacity="0.18" stroke="#3b82f6"/>
+<text x="490.20000000000005" y="582">question</text>
+<rect x="551.0" y="572" width="11" height="11" rx="3" fill="#9333ea" fill-opacity="0.18" stroke="#9333ea"/>
+<text x="567.0" y="582">result</text>
+<rect x="614.6" y="572" width="11" height="11" rx="3" fill="#1f3a5f" fill-opacity="0.18" stroke="#1f3a5f"/>
+<text x="630.6" y="582">root</text>
+<rect x="665.0" y="572" width="11" height="11" rx="3" fill="#2563eb" fill-opacity="0.18" stroke="#2563eb"/>
+<text x="681.0" y="582">task</text>
+<text x="44" y="606" fill="#64748b">Status: solid = fact/summary · dashed = inference (basis required) · dotted = gap (not reported). Badge E# = verified source quotes. Relationships: dashed coloured arrows, label = relation type; every relation carries source evidence.</text>
+<text x="44" y="628" font-weight="700" fill="#334155">Relations</text>
+<path d="M114,624 H140" stroke="#1d4ed8" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrow-addresses)"/>
+<text x="148" y="628">addresses</text>
+<path d="M217.6,624 H243.6" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrow-answers)"/>
+<text x="251.6" y="628">answers</text>
+<path d="M308.4,624 H334.4" stroke="#0f766e" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrow-derived_from)"/>
+<text x="342.4" y="628">derived_from</text>
+<path d="M431.2,624 H457.2" stroke="#92400e" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrow-limits)"/>
+<text x="465.2" y="628">limits</text>
+<path d="M515.6,624 H541.6" stroke="#2f8f46" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrow-supports)"/>
+<text x="549.6" y="628">supports</text>
+<text x="1078" y="672" text-anchor="end" font-size="11" fill="#7b8794">10 nodes · 6 relations · depth 2 · source blocks 18</text>
+</g>
+</svg>

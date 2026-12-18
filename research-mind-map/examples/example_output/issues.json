@@ -1,0 +1,90 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "stats": {
+    "nodes": 10,
+    "relations": 6,
+    "max_depth": 2,
+    "evidence_total": 19,
+    "evidence_verified": 19,
+    "inference_nodes": 1,
+    "gap_nodes": 1,
+    "coverage": [
+      {
+        "topic": "research question",
+        "status": "covered",
+        "node_ids": [
+          "N1"
+        ],
+        "source": "coverage"
+      },
+      {
+        "topic": "methods",
+        "status": "covered",
+        "node_ids": [
+          "N2"
+        ],
+        "source": "coverage"
+      },
+      {
+        "topic": "evidence",
+        "status": "covered",
+        "node_ids": [
+          "N3",
+          "N4"
+        ],
+        "source": "coverage"
+      },
+      {
+        "topic": "limitations",
+        "status": "covered",
+        "node_ids": [
+          "N5",
+          "N7"
+        ],
+        "source": "coverage"
+      },
+      {
+        "topic": "conclusion",
+        "status": "covered",
+        "node_ids": [
+          "N8",
+          "N6"
+        ],
+        "source": "coverage"
+      }
+    ],
+    "required_topics": [
+      "research question",
+      "methods",
+      "evidence",
+      "limitations",
+      "conclusion"
+    ],
+    "cited_blocks": 6,
+    "source_blocks": 18,
+    "unused_material_headings": [
+      "B0001",
+      "B0003",
+      "B0005",
+      "B0007",
+      "B0009",
+      "B0011"
+    ],
+    "root": "N0",
+    "depth": {
+      "N0": 0,
+      "N1": 1,
+      "N2": 1,
+      "N3": 1,
+      "N4": 2,
+      "N5": 1,
+      "N6": 2,
+      "N7": 2,
+      "N8": 1,
+      "N9": 1
+    }
+  },
+  "case_id": "SYN-MAP-01"
+}

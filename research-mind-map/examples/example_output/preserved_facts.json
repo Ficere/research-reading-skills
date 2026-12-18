@@ -1,0 +1,125 @@
+{
+  "case_id": "SYN-MAP-01",
+  "policy": "No source text is rewritten. Every node and relation stores exact quotations plus block/source/page/section locators; every quote is re-verified byte-for-byte (whitespace/Unicode-NFC normalized) at finalize time.",
+  "source_files": [
+    {
+      "path": "material.md",
+      "size": 1689,
+      "sha256": "578f8c1450ee7a378937924abcec9da548a294d32b8a19aa36d8385305dec8dd",
+      "format": "md",
+      "engine": "builtin",
+      "no_text_layer": false,
+      "chars": 1685,
+      "pages": 1
+    }
+  ],
+  "source_blocks": 18,
+  "quotes_total": 19,
+  "quotes_verified": 19,
+  "all_quotes_verified": true,
+  "numeric_and_condition_quotes": [
+    {
+      "node_id": "N1",
+      "label": "Does sampling depth change community composition?",
+      "quotes": [
+        "whether sampling depth (0.5 m versus 2.0 m) changes the observed bacterial community composition in urban lakes"
+      ]
+    },
+    {
+      "node_id": "N2",
+      "label": "Triplicate sampling at 0.5 m and 2.0 m in six lakes",
+      "quotes": [
+        "Water was collected in triplicate from 0.5 m and 2.0 m depth at each of six urban lakes, giving 36 samples in total.",
+        "the 16S rRNA V4 region was amplified and sequenced, and amplicon sequence variants were inferred with DADA2"
+      ]
+    },
+    {
+      "node_id": "N3",
+      "label": "Lower Shannon diversity at 2.0 m",
+      "quotes": [
+        "At 0.5 m, Shannon diversity was 6.1 ± 0.4 (mean ± SD, n = 18), compared with 4.9 ± 0.5 at 2.0 m."
+      ]
+    },
+    {
+      "node_id": "N4",
+      "label": "Depth explains 18% of community variance",
+      "quotes": [
+        "PERMANOVA showed that depth explained 18% of the variance in community composition (R² = 0.18, p = 0.002)."
+      ]
+    },
+    {
+      "node_id": "N5",
+      "label": "Single season and six lakes limit separation",
+      "quotes": [
+        "The study sampled only one season (summer 2024) and six lakes, so seasonal and lake-specific effects cannot be separated.",
+        "No absolute quantification was performed"
+      ]
+    },
+    {
+      "node_id": "N7",
+      "label": "Winter and other seasons not sampled",
+      "quotes": [
+        "The study sampled only one season (summer 2024)"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "topic": "research question",
+      "status": "covered",
+      "node_ids": [
+        "N1"
+      ],
+      "source": "coverage"
+    },
+    {
+      "topic": "methods",
+      "status": "covered",
+      "node_ids": [
+        "N2"
+      ],
+      "source": "coverage"
+    },
+    {
+      "topic": "evidence",
+      "status": "covered",
+      "node_ids": [
+        "N3",
+        "N4"
+      ],
+      "source": "coverage"
+    },
+    {
+      "topic": "limitations",
+      "status": "covered",
+      "node_ids": [
+        "N5",
+        "N7"
+      ],
+      "source": "coverage"
+    },
+    {
+      "topic": "conclusion",
+      "status": "covered",
+      "node_ids": [
+        "N8",
+        "N6"
+      ],
+      "source": "coverage"
+    }
+  ],
+  "required_topics": [
+    "research question",
+    "methods",
+    "evidence",
+    "limitations",
+    "conclusion"
+  ],
+  "constraints": {
+    "no_network": true,
+    "only_supplied_material": true,
+    "exact_quotes": true,
+    "editable_outputs": true,
+    "mark_inference_and_gaps": true
+  }
+}

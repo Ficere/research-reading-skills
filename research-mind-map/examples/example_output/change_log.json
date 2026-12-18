@@ -1,0 +1,32 @@
+{
+  "case_id": "SYN-MAP-01",
+  "map_version": "v1",
+  "history": [
+    {
+      "at": "2026-12-19T00:00:00Z",
+      "op": "initial_generation",
+      "by": "selfcheck",
+      "detail": "Synthetic map built from the supplied material blocks; every node/relation carries exact quotes."
+    }
+  ],
+  "operations_supported": [
+    "add_node",
+    "edit_label",
+    "reparent",
+    "add_relation",
+    "add_evidence",
+    "merge_nodes",
+    "mark_gap",
+    "mark_inference"
+  ],
+  "validation": {
+    "ok": true,
+    "errors": 0,
+    "warnings": 0,
+    "error_codes": [],
+    "warning_codes": []
+  },
+  "manual_confirmations": [
+    "Synthetic teaching material; not a real publication. Only summer 2024, six lakes."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case_id": "SYN-MAP-01",
+  "topic_id": "writing-19-synthetic",
+  "topic_title": "Research Mind Maps — synthetic self-check case (NOT a platform case)",
+  "difficulty": "synthetic",
+  "domain": "Synthetic teaching study; evidence-linked mind map",
+  "source": {
+    "paper_id": "SYN-MAP-PAPER-001",
+    "title": "Synthetic teaching study: sampling depth and urban lake bacterial communities",
+    "doi": null,
+    "source_url": null
+  },
+  "task_instruction": "Synthetic interface self-check. Build an editable, evidence-linked mind map from material.md. Cover the research question, methods, evidence, limitations and conclusion; attach exact source quotes to every node and relation. This synthetic study is not a real publication.",
+  "output_contract": {
+    "case_id": "原样保留",
+    "deliverable": "可编辑的目标文稿/结构化产物",
+    "preserved_facts": "数字、条件、术语和来源不可凭空改变",
+    "evidence_map": "关键论断到来源定位的映射",
+    "change_log": "修改动作、原因、人工确认项和未解决问题"
+  },
+  "required_topics": [
+    "research question",
+    "methods",
+    "evidence",
+    "limitations",
+    "conclusion"
+  ]
+}

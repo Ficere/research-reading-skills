@@ -1,0 +1,169 @@
+{
+  "case_id": "SYN-MAP-01",
+  "status": "ok",
+  "version": "v1",
+  "summary": {
+    "title": "Sampling depth and urban lake bacterial communities",
+    "purpose": "paper_structure",
+    "nodes": 10,
+    "relations": 6,
+    "max_depth": 2,
+    "inference_nodes": 1,
+    "gap_nodes": 1,
+    "evidence_verified": 19,
+    "evidence_total": 19,
+    "coverage": [
+      {
+        "topic": "research question",
+        "status": "covered",
+        "node_ids": [
+          "N1"
+        ],
+        "source": "coverage"
+      },
+      {
+        "topic": "methods",
+        "status": "covered",
+        "node_ids": [
+          "N2"
+        ],
+        "source": "coverage"
+      },
+      {
+        "topic": "evidence",
+        "status": "covered",
+        "node_ids": [
+          "N3",
+          "N4"
+        ],
+        "source": "coverage"
+      },
+      {
+        "topic": "limitations",
+        "status": "covered",
+        "node_ids": [
+          "N5",
+          "N7"
+        ],
+        "source": "coverage"
+      },
+      {
+        "topic": "conclusion",
+        "status": "covered",
+        "node_ids": [
+          "N8",
+          "N6"
+        ],
+        "source": "coverage"
+      }
+    ],
+    "validation_ok": true,
+    "errors": [],
+    "warnings": [],
+    "preview": "mindmap.html"
+  },
+  "uncertainties": [
+    "Synthetic teaching material; not a real publication. Only summer 2024, six lakes."
+  ],
+  "files": [
+    "audit_report.md",
+    "change_log.json",
+    "evidence_map.json",
+    "issues.json",
+    "mindmap.html",
+    "mindmap.json",
+    "mindmap.md",
+    "mindmap.mmd",
+    "mindmap.opml",
+    "mindmap.svg",
+    "preserved_facts.json",
+    "uncertainties.json"
+  ],
+  "deliverable": {
+    "path": "mindmap.html",
+    "preview": "mindmap.html",
+    "vector": "mindmap.svg",
+    "editable_model": "mindmap.json",
+    "outline": "mindmap.md",
+    "diagram": "mindmap.mmd",
+    "opml": "mindmap.opml",
+    "nodes": 10,
+    "relations": 6,
+    "max_depth": 2,
+    "title": "Sampling depth and urban lake bacterial communities",
+    "purpose": "paper_structure"
+  },
+  "preserved_facts": {
+    "file": "preserved_facts.json",
+    "source_blocks": 18,
+    "quotes_total": 19,
+    "quotes_verified": 19,
+    "all_quotes_verified": true,
+    "summary": "Source quotes are stored verbatim with locators; no unreported facts or connections are invented."
+  },
+  "evidence_map": {
+    "file": "evidence_map.json",
+    "node_entries": 10,
+    "relation_entries": 6,
+    "all_evidence_verified": true,
+    "coverage": [
+      {
+        "topic": "research question",
+        "status": "covered",
+        "node_ids": [
+          "N1"
+        ],
+        "source": "coverage"
+      },
+      {
+        "topic": "methods",
+        "status": "covered",
+        "node_ids": [
+          "N2"
+        ],
+        "source": "coverage"
+      },
+      {
+        "topic": "evidence",
+        "status": "covered",
+        "node_ids": [
+          "N3",
+          "N4"
+        ],
+        "source": "coverage"
+      },
+      {
+        "topic": "limitations",
+        "status": "covered",
+        "node_ids": [
+          "N5",
+          "N7"
+        ],
+        "source": "coverage"
+      },
+      {
+        "topic": "conclusion",
+        "status": "covered",
+        "node_ids": [
+          "N8",
+          "N6"
+        ],
+        "source": "coverage"
+      }
+    ]
+  },
+  "change_log": {
+    "file": "change_log.json",
+    "map_version": "v1",
+    "history": [
+      {
+        "at": "2026-12-19T00:00:00Z",
+        "op": "initial_generation",
+        "by": "selfcheck",
+        "detail": "Synthetic map built from the supplied material blocks; every node/relation carries exact quotes."
+      }
+    ],
+    "validation_errors": 0,
+    "validation_warnings": 0
+  }
+}

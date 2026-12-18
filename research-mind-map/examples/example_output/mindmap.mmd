@@ -1,0 +1,28 @@
+flowchart LR
+%% Editable Mermaid view. Hierarchy uses parent links; dashed labelled arrows are cross-relations.
+  nN0["Depth and urban lake bacterial communities<br/><small>root · fact</small>"]
+  nN1["Does sampling depth change community composition?<br/><small>question · fact</small>"]
+  nN2["Triplicate sampling at 0.5 m and 2.0 m in six lakes<br/><small>method · fact</small>"]
+  nN3["Lower Shannon diversity at 2.0 m<br/><small>result · fact</small>"]
+  nN4["Depth explains 18% of community variance<br/><small>evidence · fact</small>"]
+  nN5["Single season and six lakes limit separation<br/><small>limitation · fact</small>"]
+  nN6["Causal attribution to depth remains tentative<br/><small>conclusion · inference</small>"]
+  nN7["Winter and other seasons not sampled<br/><small>gap · gap</small>"]
+  nN8["Depth is associated with composition, not proven across seasons<br/><small>conclusion · fact</small>"]
+  nN9["Follow-up: replicate across seasons and measure absolute abundance<br/><small>task · fact</small>"]
+  nN0 --> nN1
+  nN0 --> nN2
+  nN0 --> nN3
+  nN3 --> nN4
+  nN0 --> nN5
+  nN5 --> nN6
+  nN5 --> nN7
+  nN0 --> nN8
+  nN0 --> nN9
+  nN1 -. "addresses" .-> nN2
+  nN3 -. "derived_from" .-> nN4
+  nN5 -. "limits" .-> nN8
+  nN8 -. "answers" .-> nN1
+  nN3 -. "supports" .-> nN1
+  nN9 -. "addresses" .-> nN5
+  classDef inference stroke-dasharray: 5 3;

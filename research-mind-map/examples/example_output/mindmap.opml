@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Sampling depth and urban lake bacterial communities</title>
+  </head>
+  <body>
+    <outline text="Depth and urban lake bacterial communities" _id="N0" _kind="root" _status="fact" _evidence="B0002: the effect of sampling depth on observed bacterial communities is rarely reported" _summary="Synthetic teaching study on sampling depth and community composition in six urban lakes.">
+      <outline text="Does sampling depth change community composition?" _id="N1" _kind="question" _status="fact" _evidence="B0004: whether sampling depth (0.5 m versus 2.0 m) changes the observed bacterial community composition in urban lakes"/>
+      <outline text="Triplicate sampling at 0.5 m and 2.0 m in six lakes" _id="N2" _kind="method" _status="fact" _evidence="B0006: Water was collected in triplicate from 0.5 m and 2.0 m depth at each of six urban lakes, giving 36 samples in total.; B0006: the 16S rRNA V4 region was amplified and sequenced, and amplicon sequence variants were inferred with DADA2" _summary="36 samples; 16S rRNA V4; DADA2 ASVs; PERMANOVA on Bray-Curtis distances."/>
+      <outline text="Lower Shannon diversity at 2.0 m" _id="N3" _kind="result" _status="fact" _evidence="B0008: At 0.5 m, Shannon diversity was 6.1 ± 0.4 (mean ± SD, n = 18), compared with 4.9 ± 0.5 at 2.0 m.">
+        <outline text="Depth explains 18% of community variance" _id="N4" _kind="evidence" _status="fact" _evidence="B0008: PERMANOVA showed that depth explained 18% of the variance in community composition (R² = 0.18, p = 0.002)."/>
+      </outline>
+      <outline text="Single season and six lakes limit separation" _id="N5" _kind="limitation" _status="fact" _evidence="B0010: The study sampled only one season (summer 2024) and six lakes, so seasonal and lake-specific effects cannot be separated; B0010: No absolute quantification was performed">
+        <outline text="Causal attribution to depth remains tentative" _id="N6" _kind="conclusion" _status="inference" _evidence="B0010: seasonal and lake-specific effects cannot be separated; B0010: No absolute quantification was performed"/>
+        <outline text="Winter and other seasons not sampled" _id="N7" _kind="gap" _status="gap" _evidence="B0010: The study sampled only one season (summer 2024)"/>
+      </outline>
+      <outline text="Depth is associated with composition, not proven across seasons" _id="N8" _kind="conclusion" _status="fact" _evidence="B0012: Sampling depth was associated with bacterial community composition in the six lakes studied, but the single-season desig"/>
+      <outline text="Follow-up: replicate across seasons and measure absolute abundance" _id="N9" _kind="task" _status="fact" _evidence="B0012: Future work should replicate the sampling across seasons and include absolute abundance measurements."/>
+    </outline>
+    <outline text="Cross-relations (type: source -&gt; target)" _kind="relations">
+      <outline text="addresses: Does sampling depth change community composition? -&gt; Triplicate sampling at 0.5 m and 2.0 m in six lakes" _type="addresses" _source="N1" _target="N2"/>
+      <outline text="derived_from: Lower Shannon diversity at 2.0 m -&gt; Depth explains 18% of community variance" _type="derived_from" _source="N3" _target="N4"/>
+      <outline text="limits: Single season and six lakes limit separation -&gt; Depth is associated with composition, not proven across seasons" _type="limits" _source="N5" _target="N8"/>
+      <outline text="answers: Depth is associated with composition, not proven across seasons -&gt; Does sampling depth change community composition?" _type="answers" _source="N8" _target="N1"/>
+      <outline text="supports: Lower Shannon diversity at 2.0 m -&gt; Does sampling depth change community composition?" _type="supports" _source="N3" _target="N1"/>
+      <outline text="addresses: Follow-up: replicate across seasons and measure absolute abundance -&gt; Single season and six lakes limit separation" _type="addresses" _source="N9" _target="N5"/>
+    </outline>
+  </body>
+</opml>

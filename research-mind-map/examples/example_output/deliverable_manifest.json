@@ -1,0 +1,53 @@
+{
+  "case_id": "SYN-MAP-01",
+  "files": {
+    "audit_report.md": {
+      "bytes": 1132,
+      "sha256": "f81964ef8f547f8ed1630988a49fb5d8e65a951c9677c44a81eb0418a5783557"
+    },
+    "change_log.json": {
+      "bytes": 717,
+      "sha256": "823a8a1c165cde5190eb6a40d4c4dd01320485a4f316149c8ba4e62da5e3434b"
+    },
+    "evidence_map.json": {
+      "bytes": 15341,
+      "sha256": "9df80edff8aa290bfbad74a741b02079d711858b2e0ee9a83825c248e6be766e"
+    },
+    "issues.json": {
+      "bytes": 1599,
+      "sha256": "09fefa3346e043ca4a761406e0d95288b6762d0acb3c5950e9e3dc86434babdc"
+    },
+    "mindmap.html": {
+      "bytes": 25459,
+      "sha256": "75d504c755703ceaafde7894835aef8e1818fcca65437abd4c4f27244f1a8b14"
+    },
+    "mindmap.json": {
+      "bytes": 8748,
+      "sha256": "88f9db2f8a15fa5eb6deab440b6708db8b6c0dbc4f6ed3a50fa31ef242192211"
+    },
+    "mindmap.md": {
+      "bytes": 5761,
+      "sha256": "5fb6468e9a1eff625804b0d612076707c9fa3d050bddcc125b76d6c14e61888d"
+    },
+    "mindmap.mmd": {
+      "bytes": 1374,
+      "sha256": "e8d9c59bd55728da0a818099c43e4c9523cf0006376568c50934e290fef8bf58"
+    },
+    "mindmap.opml": {
+      "bytes": 4098,
+      "sha256": "9286bced3c21227a6916844eb0b4beaad1e60e0c78536d4beb2ab2ada8cecb0d"
+    },
+    "mindmap.svg": {
+      "bytes": 15085,
+      "sha256": "80af287247cd1f6c46647d9139b96dc4d062deade8387049cab7846532143a45"
+    },
+    "preserved_facts.json": {
+      "bytes": 3313,
+      "sha256": "e3174eaf4c7f828205df83874170ee25f783f0047c9cc9e8c3b86600b6f6daee"
+    },
+    "uncertainties.json": {
+      "bytes": 162,
+      "sha256": "fb77716090726bc0bf0799b0bc2891b5e60c98a6fa4886eaa5511976e16a73e0"
+    }
+  }
+}
