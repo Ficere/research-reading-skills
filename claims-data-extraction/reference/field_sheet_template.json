@@ -1,0 +1,33 @@
+{
+  "_comment": "SYNTHETIC EXAMPLE ONLY — not a real paper, not a hidden case. Copy to /app/work/target_fields.json when /input/target-fields.json is missing, or use as a field-sheet template.",
+  "fields": [
+    {
+      "field_id": "sample_size_total",
+      "description": "Total number of randomized participants",
+      "type": "number",
+      "unit": "participants",
+      "category": "result"
+    },
+    {
+      "field_id": "body_weight_change_intervention",
+      "description": "Mean body weight change at 12 weeks in the intervention arm",
+      "type": "number",
+      "unit": "kg",
+      "requires_condition": true,
+      "category": "result"
+    },
+    {
+      "field_id": "primary_conclusion",
+      "description": "Authors' explicit conclusion about the intervention",
+      "type": "string",
+      "category": "conclusion"
+    },
+    {
+      "field_id": "adverse_event_rate",
+      "description": "Rate of serious adverse events (%)",
+      "type": "number",
+      "unit": "%",
+      "category": "result"
+    }
+  ]
+}
