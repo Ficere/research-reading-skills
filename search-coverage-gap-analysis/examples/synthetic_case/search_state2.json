@@ -1,0 +1,123 @@
+{
+  "states": [
+    {
+      "state_id": "state-2",
+      "label": "supplementary organizer import (2 new queries)",
+      "order": 2,
+      "queries": [
+        {
+          "query_id": "Q3",
+          "expression": "esterase high temperature catalysis",
+          "source": "EuropePMC",
+          "fields": [
+            "title",
+            "abstract"
+          ],
+          "date_from": 2010,
+          "date_to": 2024
+        },
+        {
+          "query_id": "Q4",
+          "expression": "buffer composition enzyme stability",
+          "source": "Crossref",
+          "fields": [
+            "title",
+            "abstract"
+          ],
+          "date_from": 2010,
+          "date_to": 2024
+        }
+      ],
+      "records": [
+        {
+          "query_id": "Q3",
+          "source": "EuropePMC",
+          "title": "High-temperature catalysis by thermophilic esterases",
+          "year": 2020,
+          "authors": [
+            "Delta D"
+          ],
+          "rank": 1,
+          "doi": "10.1000/a4"
+        },
+        {
+          "query_id": "Q4",
+          "source": "Crossref",
+          "title": "Buffer composition and enzyme stability",
+          "year": 2014,
+          "authors": [
+            "Theta T"
+          ],
+          "rank": 1,
+          "doi": "10.1000/a8"
+        },
+        {
+          "query_id": "Q3",
+          "source": "EuropePMC",
+          "title": "Ion mobility mass spectrometry of glycans",
+          "year": 2020,
+          "authors": [
+            "Other0 Y"
+          ],
+          "rank": 1,
+          "doi": "10.9999/e1"
+        },
+        {
+          "query_id": "Q4",
+          "source": "Crossref",
+          "title": "CRISPR screening of metabolic enzymes",
+          "year": 2022,
+          "authors": [
+            "Other1 Y"
+          ],
+          "rank": 1,
+          "doi": "10.9999/e2"
+        },
+        {
+          "query_id": "Q3",
+          "source": "EuropePMC",
+          "title": "Microfluidic droplet assays for directed evolution",
+          "year": 2021,
+          "authors": [
+            "Other2 Y"
+          ],
+          "rank": 1,
+          "doi": "10.9999/e3"
+        },
+        {
+          "query_id": "Q4",
+          "source": "Crossref",
+          "title": "Hydrogel encapsulation of whole-cell biocatalysts",
+          "year": 2019,
+          "authors": [
+            "Other3 Y"
+          ],
+          "rank": 1,
+          "doi": "10.9999/e4"
+        },
+        {
+          "query_id": "Q3",
+          "source": "EuropePMC",
+          "title": "Adsorption isotherms of industrial enzymes on silica",
+          "year": 2018,
+          "authors": [
+            "Other4 Y"
+          ],
+          "rank": 1,
+          "doi": "10.9999/e5"
+        },
+        {
+          "query_id": "Q4",
+          "source": "Crossref",
+          "title": "Thermal unfolding of de novo designed proteins",
+          "year": 2023,
+          "authors": [
+            "Other5 Y"
+          ],
+          "rank": 1,
+          "doi": "10.9999/e6"
+        }
+      ]
+    }
+  ]
+}

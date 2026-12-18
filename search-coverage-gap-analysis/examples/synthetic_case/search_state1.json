@@ -1,0 +1,230 @@
+{
+  "states": [
+    {
+      "state_id": "state-1",
+      "label": "initial organizer import (2 queries, 2 sources)",
+      "order": 1,
+      "queries": [
+        {
+          "query_id": "Q1",
+          "expression": "thermostability enzyme half-life",
+          "source": "EuropePMC",
+          "fields": [
+            "title"
+          ],
+          "date_from": 2015,
+          "date_to": 2024
+        },
+        {
+          "query_id": "Q2",
+          "expression": "residual activity assay hydrolase quenching",
+          "source": "Crossref",
+          "fields": [
+            "title",
+            "abstract"
+          ],
+          "date_from": 2015,
+          "date_to": 2024
+        }
+      ],
+      "records": [
+        {
+          "query_id": "Q1",
+          "source": "EuropePMC",
+          "title": "Thermostability of engineered enzymes in aqueous buffers",
+          "year": 2018,
+          "authors": [
+            "Alpha A"
+          ],
+          "rank": 1,
+          "doi": "10.1000/a1"
+        },
+        {
+          "query_id": "Q1",
+          "source": "EuropePMC",
+          "title": "Kinetic stability of industrial lipases",
+          "year": 2019,
+          "authors": [
+            "Beta B"
+          ],
+          "rank": 1,
+          "pmid": "10000002"
+        },
+        {
+          "query_id": "Q2",
+          "source": "Crossref",
+          "title": "Residual activity assays for hydrolases",
+          "year": 2015,
+          "authors": [
+            "Gamma G"
+          ],
+          "rank": 1,
+          "doi": "10.1000/a3"
+        },
+        {
+          "query_id": "Q2",
+          "source": "Crossref",
+          "title": "Solvent effects on enzyme half-life",
+          "year": 2012,
+          "authors": [
+            "Epsilon E"
+          ],
+          "rank": 1,
+          "doi": "10.1000/a5"
+        },
+        {
+          "query_id": "Q1",
+          "source": "EuropePMC",
+          "title": "Thermostable biocatalysts: a review",
+          "year": 2017,
+          "authors": [
+            "Zeta Z"
+          ],
+          "rank": 1
+        },
+        {
+          "query_id": "Q2",
+          "source": "Crossref",
+          "title": "Quenching procedures for colorimetric assays",
+          "year": 2016,
+          "authors": [
+            "Eta E"
+          ],
+          "rank": 1
+        },
+        {
+          "query_id": "Q1",
+          "source": "EuropePMC",
+          "title": "Protein folding under cold stress in bacterial chaperones",
+          "year": 2016,
+          "authors": [
+            "Author0 X"
+          ],
+          "rank": 1,
+          "doi": "10.9999/d1"
+        },
+        {
+          "query_id": "Q2",
+          "source": "Crossref",
+          "title": "Catalytic promiscuity of lipases in non-aqueous media",
+          "year": 2018,
+          "authors": [
+            "Author1 X"
+          ],
+          "rank": 1,
+          "doi": "10.9999/d2"
+        },
+        {
+          "query_id": "Q1",
+          "source": "EuropePMC",
+          "title": "Enzyme kinetics in organic solvents: a microcalorimetry study",
+          "year": 2019,
+          "authors": [
+            "Author2 X"
+          ],
+          "rank": 1,
+          "doi": "10.9999/d3"
+        },
+        {
+          "query_id": "Q2",
+          "source": "Crossref",
+          "title": "Directed evolution of transaminases for chiral amines",
+          "year": 2020,
+          "authors": [
+            "Author3 X"
+          ],
+          "rank": 1,
+          "doi": "10.9999/d4"
+        },
+        {
+          "query_id": "Q1",
+          "source": "EuropePMC",
+          "title": "Metabolic engineering of microbial terpene production",
+          "year": 2021,
+          "authors": [
+            "Author4 X"
+          ],
+          "rank": 1,
+          "doi": "10.9999/d5"
+        },
+        {
+          "query_id": "Q2",
+          "source": "Crossref",
+          "title": "Single-cell transcriptomics of heat-shock responses",
+          "year": 2022,
+          "authors": [
+            "Author5 X"
+          ],
+          "rank": 1,
+          "doi": "10.9999/d6"
+        },
+        {
+          "query_id": "Q1",
+          "source": "EuropePMC",
+          "title": "Molecular dynamics of lipid bilayer phase transitions",
+          "year": 2017,
+          "authors": [
+            "Author6 X"
+          ],
+          "rank": 1,
+          "doi": "10.9999/d7"
+        },
+        {
+          "query_id": "Q2",
+          "source": "Crossref",
+          "title": "Electrochemical biosensors based on redox polymers",
+          "year": 2015,
+          "authors": [
+            "Author7 X"
+          ],
+          "rank": 1,
+          "doi": "10.9999/d8"
+        },
+        {
+          "query_id": "Q1",
+          "source": "EuropePMC",
+          "title": "Crystallization of membrane proteins in lipidic cubic phase",
+          "year": 2014,
+          "authors": [
+            "Author8 X"
+          ],
+          "rank": 1,
+          "doi": "10.9999/d9"
+        },
+        {
+          "query_id": "Q2",
+          "source": "Crossref",
+          "title": "Protease stability in detergent formulations",
+          "year": 2013,
+          "authors": [
+            "Author9 X"
+          ],
+          "rank": 1,
+          "doi": "10.9999/d10"
+        },
+        {
+          "query_id": "Q1",
+          "source": "EuropePMC",
+          "title": "NMR relaxation of hydrated protein powders",
+          "year": 2011,
+          "authors": [
+            "Author10 X"
+          ],
+          "rank": 1,
+          "doi": "10.9999/d11"
+        },
+        {
+          "query_id": "Q2",
+          "source": "Crossref",
+          "title": "Machine learning for enzyme commission number prediction",
+          "year": 2023,
+          "authors": [
+            "Author11 X"
+          ],
+          "rank": 1,
+          "doi": "10.9999/d12"
+        }
+      ]
+    }
+  ]
+}

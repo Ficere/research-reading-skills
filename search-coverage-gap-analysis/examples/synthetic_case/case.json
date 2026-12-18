@@ -1,0 +1,16 @@
+{
+  "case_id": "SYNTH-SEARCH-01",
+  "research_question": "Which known-relevant studies on thermostable enzyme assays are retrieved by the supplied queries, which are missed, and why?",
+  "scope": {
+    "population": "thermostable enzymes / hydrolases",
+    "outcome": "residual activity and stability",
+    "note": "synthetic self-check fixture, NOT a hidden/organizer case"
+  },
+  "task_instruction": "Compute reference-set coverage per import state, classify every miss with concrete evidence, and evaluate supplementary retrieval.",
+  "output_contract": {
+    "case_id": "原样保留",
+    "retrieval_results": "候选文献、排序/筛选结果、元数据和来源定位",
+    "evidence_record": "查询、筛选、排序或追踪依据",
+    "status_notes": "状态说明：空结果、冲突、权限或接口异常"
+  }
+}

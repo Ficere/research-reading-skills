@@ -1,0 +1,44 @@
+{
+  "case_id": "SYNTH-SEARCH-01",
+  "generated_at": "2026-12-18T23:28:48Z",
+  "status": "ok",
+  "research_question": "Which known-relevant studies on thermostable enzyme assays are retrieved by the supplied queries, which are missed, and why?",
+  "scope": {
+    "population": "thermostable enzymes / hydrolases",
+    "outcome": "residual activity and stability",
+    "note": "synthetic self-check fixture, NOT a hidden/organizer case"
+  },
+  "completed": [
+    "frozen known-relevant reference set (denominator independent of results)",
+    "coverage per organizer-local import state with hit matrix",
+    "first-hit attribution by source and query",
+    "residual miss classification with concrete evidence and next actions",
+    "supplementary iteration marginal gains and stop decision",
+    "candidate list (deduplicated supplied records) and query/evidence log"
+  ],
+  "not_completed": [
+    "no live remote searches were executed; proposed follow-up queries are not executed",
+    "global coverage/novelty cannot be claimed from organizer-local import states"
+  ],
+  "residual_misses": 2,
+  "residual_categories": {
+    "record_identifier_anomaly": 1,
+    "source_not_indexed": 1
+  },
+  "unavailable_records": [
+    {
+      "ref_id": "R010",
+      "reason": "retracted in 2022"
+    }
+  ],
+  "conflicts": [],
+  "missing_metadata_records": [],
+  "empty_queries": [],
+  "warnings": [],
+  "limitations": [
+    "Coverage is measured only against the frozen organizer-supplied known-relevant set and the organizer-local import states; it is not a global coverage or novelty claim.",
+    "Matching uses identifiers, normalised/fuzzy titles with year/author compatibility and explicit manual adjudications; un-adjudicated metadata variants may remain unmatched.",
+    "Proposed follow-up queries are plans; they were not executed and no coverage gain is claimed for them."
+  ],
+  "honesty": "Failures/limits are separated: no fabricated records, no claimed hits without a matched record, no coverage improvement without newly imported records."
+}

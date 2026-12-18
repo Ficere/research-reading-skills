@@ -1,0 +1,110 @@
+{
+  "known_relevant": [
+    {
+      "doi": "10.1000/a1",
+      "title": "Thermostability of engineered enzymes in aqueous buffers",
+      "authors": [
+        "Alpha A"
+      ],
+      "year": 2018,
+      "inclusion_basis": "review section 2.1"
+    },
+    {
+      "doi": "10.1000/a2",
+      "pmid": "10000002",
+      "title": "Kinetic stability of industrial lipases",
+      "authors": [
+        "Beta B"
+      ],
+      "year": 2019,
+      "inclusion_basis": "review section 2.2"
+    },
+    {
+      "doi": "10.1000/a3",
+      "title": "Residual activity assays for hydrolases",
+      "authors": [
+        "Gamma G"
+      ],
+      "year": 2015,
+      "inclusion_basis": "guideline assay list"
+    },
+    {
+      "doi": "10.1000/a4",
+      "title": "High-temperature catalysis by thermophilic esterases",
+      "authors": [
+        "Delta D"
+      ],
+      "year": 2020,
+      "inclusion_basis": "review section 3.1"
+    },
+    {
+      "doi": "10.1000/a5",
+      "title": "Solvent effects on enzyme half-life",
+      "authors": [
+        "Epsilon E"
+      ],
+      "year": 2012,
+      "inclusion_basis": "review section 2.4"
+    },
+    {
+      "doi": "10.1000/a6",
+      "title": "A review of thermostable biocatalysts",
+      "authors": [
+        "Zeta Z"
+      ],
+      "year": 2017,
+      "inclusion_basis": "expert list"
+    },
+    {
+      "doi": "10.1000/a7",
+      "title": "Quenching protocols in colorimetric assays",
+      "authors": [
+        "Eta E"
+      ],
+      "year": 2016,
+      "inclusion_basis": "methods appendix"
+    },
+    {
+      "doi": "10.1000/a8",
+      "title": "Buffer composition and enzyme stability",
+      "authors": [
+        "Theta T"
+      ],
+      "year": 2014,
+      "inclusion_basis": "review section 2.6"
+    },
+    {
+      "doi": "not-a-doi",
+      "title": "Upper stability limits of synthetic enzymes",
+      "authors": [
+        "Iota I"
+      ],
+      "year": 2021,
+      "inclusion_basis": "expert list; identifier malformed in supplied metadata"
+    },
+    {
+      "doi": "10.1000/a10",
+      "title": "Enzyme immobilization for reuse",
+      "authors": [
+        "Lambda L"
+      ],
+      "year": 2013,
+      "status": "retracted",
+      "unavailable_reason": "retracted in 2022",
+      "inclusion_basis": "original review list (later retracted)"
+    },
+    {
+      "doi": "10.1000/a11",
+      "title": "Chromatographic purification of thermostable enzymes",
+      "authors": [
+        "Kappa K"
+      ],
+      "year": 2019,
+      "abstract": "Includes a size-exclusion chromatography protocol for thermostable enzymes.",
+      "indexed_in": [
+        "Scopus"
+      ],
+      "inclusion_basis": "review section 4; indexed only in Scopus"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "case_id": "SYNTH-SEARCH-01",
+  "generated_at": "2026-12-18T23:28:48Z",
+  "note": "Queries as supplied in the organizer's import states (no live remote queries were executed).",
+  "count": 4,
+  "queries": [
+    {
+      "query_id": "Q1",
+      "state_id": "state-1",
+      "expression": "thermostability enzyme half-life",
+      "source": "EuropePMC",
+      "fields": [
+        "title"
+      ],
+      "date_from": 2015,
+      "date_to": 2024,
+      "top_k": null,
+      "executed_at": "",
+      "retrieved_records": 9,
+      "retrieved_ref_ids": [
+        "R001",
+        "R002",
+        "R006"
+      ],
+      "origin_file": "search_state1.json",
+      "origin_path": "$.states[0].queries[0]"
+    },
+    {
+      "query_id": "Q2",
+      "state_id": "state-1",
+      "expression": "residual activity assay hydrolase quenching",
+      "source": "Crossref",
+      "fields": [
+        "title",
+        "abstract"
+      ],
+      "date_from": 2015,
+      "date_to": 2024,
+      "top_k": null,
+      "executed_at": "",
+      "retrieved_records": 9,
+      "retrieved_ref_ids": [
+        "R003",
+        "R005",
+        "R007"
+      ],
+      "origin_file": "search_state1.json",
+      "origin_path": "$.states[0].queries[1]"
+    },
+    {
+      "query_id": "Q3",
+      "state_id": "state-2",
+      "expression": "esterase high temperature catalysis",
+      "source": "EuropePMC",
+      "fields": [
+        "title",
+        "abstract"
+      ],
+      "date_from": 2010,
+      "date_to": 2024,
+      "top_k": null,
+      "executed_at": "",
+      "retrieved_records": 4,
+      "retrieved_ref_ids": [
+        "R004"
+      ],
+      "origin_file": "search_state2.json",
+      "origin_path": "$.states[0].queries[0]"
+    },
+    {
+      "query_id": "Q4",
+      "state_id": "state-2",
+      "expression": "buffer composition enzyme stability",
+      "source": "Crossref",
+      "fields": [
+        "title",
+        "abstract"
+      ],
+      "date_from": 2010,
+      "date_to": 2024,
+      "top_k": null,
+      "executed_at": "",
+      "retrieved_records": 4,
+      "retrieved_ref_ids": [
+        "R008"
+      ],
+      "origin_file": "search_state2.json",
+      "origin_path": "$.states[0].queries[1]"
+    }
+  ]
+}

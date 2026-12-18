@@ -1,0 +1,10 @@
+{
+  "adjudications": [
+    {
+      "ref_id": "R007",
+      "record_title": "Quenching procedures for colorimetric assays",
+      "decision": "match",
+      "reason": "Same first author and year; 'protocols' vs 'procedures' and 'in' vs 'for' are title variants, confirmed by the reference DOI 10.1000/a7 in the reference-set metadata."
+    }
+  ]
+}

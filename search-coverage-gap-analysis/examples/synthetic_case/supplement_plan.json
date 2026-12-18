@@ -1,0 +1,21 @@
+{
+  "proposed_queries": [
+    {
+      "query_id": "Q5",
+      "expression": "chromatographic purification thermostable enzymes",
+      "source": "Scopus",
+      "fields": [
+        "title",
+        "abstract"
+      ],
+      "date_from": 2000,
+      "date_to": 2026,
+      "targets_misses": [
+        "R011"
+      ],
+      "category_targeted": "source_not_indexed",
+      "rationale": "R011 is indexed only in Scopus; query the missing source with its distinctive title terms.",
+      "status": "proposed_not_executed"
+    }
+  ]
+}

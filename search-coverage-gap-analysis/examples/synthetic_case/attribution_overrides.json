@@ -1,0 +1,27 @@
+{
+  "overrides": [
+    {
+      "ref_id": "R011",
+      "category": "source_not_indexed",
+      "why": "The reference metadata states it is indexed only in Scopus, while the executed queries Q1-Q4 only covered EuropePMC and Crossref; it could not be retrieved regardless of terms or fields.",
+      "evidence": {
+        "queries_checked": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4"
+        ],
+        "sources": [
+          "EuropePMC",
+          "Crossref"
+        ],
+        "reference_sources": [
+          "Scopus"
+        ],
+        "note": "Reference metadata indexed_in=[Scopus]; no query targeted Scopus."
+      },
+      "next_action": "Run a query for the distinctive title terms on Scopus and record any added hits.",
+      "confidence": "medium"
+    }
+  ]
+}

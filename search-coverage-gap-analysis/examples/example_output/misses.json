@@ -1,0 +1,179 @@
+{
+  "case_id": "SYNTH-SEARCH-01",
+  "final_state": "state-2",
+  "eligible": 10,
+  "residual_count": 2,
+  "misses": [
+    {
+      "ref_id": "R009",
+      "title": "Upper stability limits of synthetic enzymes",
+      "year": 2021,
+      "identifiers": {
+        "invalid_doi": "not-a-doi"
+      },
+      "category": "record_identifier_anomaly",
+      "category_label": "记录本身标识异常",
+      "evidence": {
+        "state_id": "state-2",
+        "queries_checked": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4"
+        ],
+        "fields": [
+          "abstract",
+          "title"
+        ],
+        "fields_restricted_to_non_abstract": false,
+        "date_windows": [
+          {
+            "query_id": "Q1",
+            "from": 2015,
+            "to": 2024
+          },
+          {
+            "query_id": "Q2",
+            "from": 2015,
+            "to": 2024
+          },
+          {
+            "query_id": "Q3",
+            "from": 2010,
+            "to": 2024
+          },
+          {
+            "query_id": "Q4",
+            "from": 2010,
+            "to": 2024
+          }
+        ],
+        "date_window_excludes_ref": false,
+        "covering_queries_by_date": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4"
+        ],
+        "sources": [
+          "Crossref",
+          "EuropePMC"
+        ],
+        "reference_sources": [],
+        "missing_terms": [
+          "limit",
+          "synthetic",
+          "upper"
+        ],
+        "overlapping_terms": [
+          "enzyme",
+          "stability"
+        ],
+        "overlap_ratio": 0.4,
+        "ref_year": 2021,
+        "ref_identifiers": {},
+        "invalid_identifiers": {
+          "invalid_doi": "not-a-doi"
+        },
+        "identifier_conflict": false
+      },
+      "why": "Reference identifiers are abnormal (invalid: {'invalid_doi': 'not-a-doi'}, conflict flag=False, valid ids=none); the record cannot be aligned by identifier or title against the retrieved records of state state-2.",
+      "next_action": "Resolve the identifier (find the canonical DOI/PMID from the supplied review or publisher record), re-import/normalise the record, then re-run the match; record the decision.",
+      "confidence": "high",
+      "requires_review": false,
+      "override": false
+    },
+    {
+      "ref_id": "R011",
+      "title": "Chromatographic purification of thermostable enzymes",
+      "year": 2019,
+      "identifiers": {
+        "doi": "10.1000/a11"
+      },
+      "category": "source_not_indexed",
+      "category_label": "来源库未收录/未检索该来源",
+      "evidence": {
+        "state_id": "state-2",
+        "queries_checked": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4"
+        ],
+        "fields": [
+          "abstract",
+          "title"
+        ],
+        "fields_restricted_to_non_abstract": false,
+        "date_windows": [
+          {
+            "query_id": "Q1",
+            "from": 2015,
+            "to": 2024
+          },
+          {
+            "query_id": "Q2",
+            "from": 2015,
+            "to": 2024
+          },
+          {
+            "query_id": "Q3",
+            "from": 2010,
+            "to": 2024
+          },
+          {
+            "query_id": "Q4",
+            "from": 2010,
+            "to": 2024
+          }
+        ],
+        "date_window_excludes_ref": false,
+        "covering_queries_by_date": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4"
+        ],
+        "sources": [
+          "EuropePMC",
+          "Crossref"
+        ],
+        "reference_sources": [
+          "Scopus"
+        ],
+        "missing_terms": [
+          "chromatographic",
+          "chromatography",
+          "exclusion",
+          "include",
+          "protocol",
+          "purification",
+          "size",
+          "thermostable"
+        ],
+        "overlapping_terms": [
+          "enzyme"
+        ],
+        "overlap_ratio": 0.111,
+        "ref_year": 2019,
+        "ref_identifiers": {
+          "doi": "10.1000/a11"
+        },
+        "invalid_identifiers": {},
+        "identifier_conflict": false,
+        "note": "Reference metadata indexed_in=[Scopus]; no query targeted Scopus.",
+        "override_note": "The reference metadata states it is indexed only in Scopus, while the executed queries Q1-Q4 only covered EuropePMC and Crossref; it could not be retrieved regardless of terms or fields."
+      },
+      "why": "The reference metadata states it is indexed only in Scopus, while the executed queries Q1-Q4 only covered EuropePMC and Crossref; it could not be retrieved regardless of terms or fields.",
+      "next_action": "Run a query for the distinctive title terms on Scopus and record any added hits.",
+      "confidence": "medium",
+      "requires_review": false,
+      "override": true,
+      "computed_category": "synonym_or_term_gap"
+    }
+  ],
+  "categories_summary": {
+    "record_identifier_anomaly": 1,
+    "source_not_indexed": 1
+  }
+}

@@ -1,0 +1,322 @@
+{
+  "case_id": "SYNTH-SEARCH-01",
+  "generated_at": "2026-12-18T23:28:48Z",
+  "research_question": "Which known-relevant studies on thermostable enzyme assays are retrieved by the supplied queries, which are missed, and why?",
+  "scope": {
+    "population": "thermostable enzymes / hydrolases",
+    "outcome": "residual activity and stability",
+    "note": "synthetic self-check fixture, NOT a hidden/organizer case"
+  },
+  "remote_search_performed": false,
+  "note": "All numbers come from the organizer-local import states supplied in /input. No live Crossref/EuropePMC/publisher search, no global novelty or latest-publication claim.",
+  "input_files": [
+    {
+      "path": "adjudications.json",
+      "size": 347,
+      "sha256": "b4894e8f68574474ef327a5d6e47e4f18010cc4fb865eec02d0565f1218ee133"
+    },
+    {
+      "path": "case.json",
+      "size": 832,
+      "sha256": "701a07f8bebac28d4e1809523424e4b8a960f457058fcde987d88fe44e4e8c01"
+    },
+    {
+      "path": "reference_set.json",
+      "size": 2694,
+      "sha256": "5f85de534271fa3a994987ae83c19da8aa86d29d11ec4f1f00ec97ff51748060"
+    },
+    {
+      "path": "research_question.md",
+      "size": 125,
+      "sha256": "76010c8ce9b82b7ec54be25428420429e1492be823bf3ca8fec4b515999635fc"
+    },
+    {
+      "path": "search_state1.json",
+      "size": 5857,
+      "sha256": "46c9646869b0ec74cfb777a08d9696eb41fd5d24f660b7c140d702bf6e0802b1"
+    },
+    {
+      "path": "search_state2.json",
+      "size": 3028,
+      "sha256": "7e85e4c0d0bc27f315608ab785d1747ddc5e85bbc098aacd3743177e09d0d0f1"
+    },
+    {
+      "path": "task.md",
+      "size": 75,
+      "sha256": "70e8f8101b8c3e83993d3a90cf81216c0a95e09d9ca53bd7c891aa64ef62e4d5"
+    }
+  ],
+  "reference_set": {
+    "set_id": "REF-12ce18a6fd94",
+    "sha256": "a996b4406dcc8d9b6cf7f2481bfb3e18203dad8de74f85595b16a4b13b66cbe9",
+    "origin": {
+      "files": [
+        "reference_set.json"
+      ],
+      "from_results": false,
+      "role": "reference_set_or_known_relevant"
+    },
+    "counts": {
+      "candidates": 11,
+      "included_total": 11,
+      "eligible": 10,
+      "unavailable": 1,
+      "excluded": 0,
+      "duplicates_merged": 0,
+      "denominator": 10
+    },
+    "denominator_note": "coverage denominator = eligible known-relevant references (included, not withdrawn/unavailable/excluded). Unavailable records are reported separately and never counted as misses.",
+    "duplicate_groups": []
+  },
+  "matching_rules": [
+    "identifier: exact match on normalised DOI / PMID / PMCID / arXiv / OpenAlex / S2",
+    "title_exact: identical normalised title with compatible year (+/-1)",
+    "title_fuzzy: SequenceMatcher >= 0.92 or (token Jaccard >= 0.8 and ratio >= 0.65), same year, compatible first-author surname",
+    "adjudicated: manual decision in work/adjudications.json with a reason"
+  ],
+  "queries": [
+    {
+      "query_id": "Q1",
+      "state_id": "state-1",
+      "expression": "thermostability enzyme half-life",
+      "source": "EuropePMC",
+      "fields": [
+        "title"
+      ],
+      "date_from": 2015,
+      "date_to": 2024,
+      "top_k": null,
+      "executed_at": "",
+      "retrieved_records": 9,
+      "retrieved_ref_ids": [
+        "R001",
+        "R002",
+        "R006"
+      ],
+      "origin_file": "search_state1.json",
+      "origin_path": "$.states[0].queries[0]"
+    },
+    {
+      "query_id": "Q2",
+      "state_id": "state-1",
+      "expression": "residual activity assay hydrolase quenching",
+      "source": "Crossref",
+      "fields": [
+        "title",
+        "abstract"
+      ],
+      "date_from": 2015,
+      "date_to": 2024,
+      "top_k": null,
+      "executed_at": "",
+      "retrieved_records": 9,
+      "retrieved_ref_ids": [
+        "R003",
+        "R005",
+        "R007"
+      ],
+      "origin_file": "search_state1.json",
+      "origin_path": "$.states[0].queries[1]"
+    },
+    {
+      "query_id": "Q3",
+      "state_id": "state-2",
+      "expression": "esterase high temperature catalysis",
+      "source": "EuropePMC",
+      "fields": [
+        "title",
+        "abstract"
+      ],
+      "date_from": 2010,
+      "date_to": 2024,
+      "top_k": null,
+      "executed_at": "",
+      "retrieved_records": 4,
+      "retrieved_ref_ids": [
+        "R004"
+      ],
+      "origin_file": "search_state2.json",
+      "origin_path": "$.states[0].queries[0]"
+    },
+    {
+      "query_id": "Q4",
+      "state_id": "state-2",
+      "expression": "buffer composition enzyme stability",
+      "source": "Crossref",
+      "fields": [
+        "title",
+        "abstract"
+      ],
+      "date_from": 2010,
+      "date_to": 2024,
+      "top_k": null,
+      "executed_at": "",
+      "retrieved_records": 4,
+      "retrieved_ref_ids": [
+        "R008"
+      ],
+      "origin_file": "search_state2.json",
+      "origin_path": "$.states[0].queries[1]"
+    }
+  ],
+  "adjudications": [
+    {
+      "ref_id": "R007",
+      "record_title": "Quenching procedures for colorimetric assays",
+      "decision": "match",
+      "reason": "Same first author and year; 'protocols' vs 'procedures' and 'in' vs 'for' are title variants, confirmed by the reference DOI 10.1000/a7 in the reference-set metadata."
+    }
+  ],
+  "attribution_overrides": [
+    {
+      "ref_id": "R011",
+      "category": "source_not_indexed",
+      "why": "The reference metadata states it is indexed only in Scopus, while the executed queries Q1-Q4 only covered EuropePMC and Crossref; it could not be retrieved regardless of terms or fields.",
+      "evidence": {
+        "queries_checked": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4"
+        ],
+        "sources": [
+          "EuropePMC",
+          "Crossref"
+        ],
+        "reference_sources": [
+          "Scopus"
+        ],
+        "note": "Reference metadata indexed_in=[Scopus]; no query targeted Scopus."
+      },
+      "next_action": "Run a query for the distinctive title terms on Scopus and record any added hits.",
+      "confidence": "medium"
+    }
+  ],
+  "coverage_computation": {
+    "formula": "coverage(state) = |{ref in eligible : exists record available at state with match(ref, record)}| / |eligible|",
+    "states": [
+      {
+        "state_id": "state-1",
+        "numerator": 6,
+        "denominator": 10,
+        "coverage": 0.6,
+        "coverage_percent": 60.0,
+        "records_available": 18,
+        "records_added": 18,
+        "queries_new": [
+          "Q1",
+          "Q2"
+        ],
+        "new_hits": [
+          "R001",
+          "R002",
+          "R003",
+          "R005",
+          "R006",
+          "R007"
+        ]
+      },
+      {
+        "state_id": "state-2",
+        "numerator": 8,
+        "denominator": 10,
+        "coverage": 0.8,
+        "coverage_percent": 80.0,
+        "records_available": 26,
+        "records_added": 8,
+        "queries_new": [
+          "Q3",
+          "Q4"
+        ],
+        "new_hits": [
+          "R004",
+          "R008"
+        ]
+      }
+    ],
+    "first_hit_attribution": {
+      "by_source": {
+        "EuropePMC": 4,
+        "Crossref": 4
+      },
+      "by_query": {
+        "Q1": 3,
+        "Q2": 3,
+        "Q3": 1,
+        "Q4": 1
+      },
+      "unattributed_refs": [],
+      "note": "By source/query counts unique references whose FIRST hit came from a matched record from that source/query; a reference may be counted under several sources when it was found by more than one."
+    }
+  },
+  "supplement_computation": {
+    "iterations": [
+      {
+        "from_state": "state-1",
+        "to_state": "state-2",
+        "new_queries": [
+          "Q3",
+          "Q4"
+        ],
+        "added_records": 8,
+        "added_hits": 2,
+        "coverage_before": 0.6,
+        "coverage_after": 0.8,
+        "marginal_hit_rate": 0.25,
+        "zero_marginal_gain": false,
+        "zero_new_records": false
+      }
+    ],
+    "stop_decision": {
+      "code": "no_further_local_state",
+      "reason": "No further organizer-local import state is available after state-2; residual misses (2) are classified (record_identifier_anomaly, source_not_indexed). Targeted follow-up queries are listed as PROPOSED and NOT executed; no live remote search was performed.",
+      "residual_count": 2
+    },
+    "remote_search_performed": false
+  },
+  "quality_workflow_from_input": {},
+  "ingest_report": {
+    "case_file": "case.json",
+    "references": {
+      "files": [
+        "reference_set.json"
+      ],
+      "count": 11
+    },
+    "queries": {
+      "count": 4,
+      "files": [
+        "search_state1.json",
+        "search_state2.json"
+      ]
+    },
+    "records": {
+      "count": 26,
+      "files": [
+        "search_state1.json",
+        "search_state2.json"
+      ]
+    },
+    "states": [
+      {
+        "state_id": "state-1",
+        "order": 1,
+        "queries": 2,
+        "records": 18
+      },
+      {
+        "state_id": "state-2",
+        "order": 2,
+        "queries": 2,
+        "records": 8
+      }
+    ],
+    "graph_nodes": 0,
+    "mapping_used": false
+  },
+  "limitations": [
+    "Coverage is measured only against the frozen organizer-supplied known-relevant set and the organizer-local import states; it is not a global coverage or novelty claim.",
+    "Matching uses identifiers, normalised/fuzzy titles with year/author compatibility and explicit manual adjudications; un-adjudicated metadata variants may remain unmatched.",
+    "Proposed follow-up queries are plans; they were not executed and no coverage gain is claimed for them."
+  ]
+}

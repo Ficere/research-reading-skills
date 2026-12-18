@@ -1,0 +1,18 @@
+{
+  "overrides": [
+    {
+      "ref_id": "R011",
+      "category": "source_not_indexed",
+      "why": "Concrete reason (>=20 chars): reference metadata states it is indexed only in <database>, while queries Q1-Q4 only queried <other sources>.",
+      "evidence": {
+        "queries_checked": ["Q1", "Q2", "Q3", "Q4"],
+        "sources": ["EuropePMC", "Crossref"],
+        "reference_sources": ["Scopus"],
+        "note": "Which field/line of the supplied reference metadata supports this."
+      },
+      "next_action": "Run the distinctive title terms on <missing source> and record any added hits.",
+      "confidence": "medium",
+      "requires_review": false
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "adjudications": [
+    {
+      "ref_id": "R001",
+      "record_title": "REPLACE-WITH-THE-RECORD-TITLE-AS-EXPORTED",
+      "decision": "match",
+      "reason": "Concrete reason: same first author and year; 'protocols' vs 'procedures' are title variants confirmed by the reference DOI in the supplied metadata.",
+      "reviewer": "agent"
+    },
+    {
+      "ref_id": "R002",
+      "record_title": "REPLACE-WITH-A-CONFUSABLE-DIFFERENT-PAPER",
+      "decision": "no_match",
+      "reason": "Concrete reason: same title prefix but different first author and year; this record is a different work.",
+      "reviewer": "agent"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "origin": {
+    "files": ["REPLACE-WITH-REVIEW-GUIDELINE-OR-GRAPH-FILE"],
+    "derived_from_results": false,
+    "role": "known_relevant_from_review_and_guideline"
+  },
+  "reference_candidates": [
+    {
+      "ref_id": "R001",
+      "title": "REPLACE-WITH-KNOWN-RELEVANT-PAPER-TITLE",
+      "authors": ["First Author", "Second Author"],
+      "year": 2020,
+      "identifiers": {"doi": "10.xxxx/yyyy", "pmid": "12345678"},
+      "abstract": "Optional abstract text (used for term-gap / field-restriction evidence).",
+      "indexed_in": ["REPLACE-WITH-DATABASE-INDEXING-THE-REFERENCE"],
+      "inclusion_basis": "Which section/list of the supplied review/guideline/expert list includes this paper and why it is known-relevant.",
+      "source_locator": "review.md#L120",
+      "include": true,
+      "unavailable": false,
+      "unavailable_reason": ""
+    }
+  ]
+}

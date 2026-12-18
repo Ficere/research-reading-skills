@@ -1,0 +1,391 @@
+{
+  "case_id": "SYNTH-SEARCH-01",
+  "generated_at": "2026-12-18T23:28:48Z",
+  "states": [
+    "state-1",
+    "state-2"
+  ],
+  "state_labels": {
+    "state-1": "initial organizer import (2 queries, 2 sources)",
+    "state-2": "supplementary organizer import (2 new queries)"
+  },
+  "eligible": 10,
+  "rows": [
+    {
+      "ref_id": "R001",
+      "title": "Thermostability of engineered enzymes in aqueous buffers",
+      "year": 2018,
+      "identifiers": {
+        "doi": "10.1000/a1"
+      },
+      "first_state": "state-1",
+      "final_status": "hit",
+      "per_state": {
+        "state-1": {
+          "status": "hit",
+          "matched_record_ids": [
+            "D0001"
+          ],
+          "methods": [
+            "identifier"
+          ],
+          "sources": [
+            "EuropePMC"
+          ],
+          "query_ids": [
+            "Q1"
+          ]
+        },
+        "state-2": {
+          "status": "hit",
+          "matched_record_ids": [
+            "D0001"
+          ],
+          "methods": [
+            "identifier"
+          ],
+          "sources": [
+            "EuropePMC"
+          ],
+          "query_ids": [
+            "Q1"
+          ]
+        }
+      }
+    },
+    {
+      "ref_id": "R002",
+      "title": "Kinetic stability of industrial lipases",
+      "year": 2019,
+      "identifiers": {
+        "doi": "10.1000/a2",
+        "pmid": "10000002"
+      },
+      "first_state": "state-1",
+      "final_status": "hit",
+      "per_state": {
+        "state-1": {
+          "status": "hit",
+          "matched_record_ids": [
+            "D0002"
+          ],
+          "methods": [
+            "identifier"
+          ],
+          "sources": [
+            "EuropePMC"
+          ],
+          "query_ids": [
+            "Q1"
+          ]
+        },
+        "state-2": {
+          "status": "hit",
+          "matched_record_ids": [
+            "D0002"
+          ],
+          "methods": [
+            "identifier"
+          ],
+          "sources": [
+            "EuropePMC"
+          ],
+          "query_ids": [
+            "Q1"
+          ]
+        }
+      }
+    },
+    {
+      "ref_id": "R003",
+      "title": "Residual activity assays for hydrolases",
+      "year": 2015,
+      "identifiers": {
+        "doi": "10.1000/a3"
+      },
+      "first_state": "state-1",
+      "final_status": "hit",
+      "per_state": {
+        "state-1": {
+          "status": "hit",
+          "matched_record_ids": [
+            "D0003"
+          ],
+          "methods": [
+            "identifier"
+          ],
+          "sources": [
+            "Crossref"
+          ],
+          "query_ids": [
+            "Q2"
+          ]
+        },
+        "state-2": {
+          "status": "hit",
+          "matched_record_ids": [
+            "D0003"
+          ],
+          "methods": [
+            "identifier"
+          ],
+          "sources": [
+            "Crossref"
+          ],
+          "query_ids": [
+            "Q2"
+          ]
+        }
+      }
+    },
+    {
+      "ref_id": "R004",
+      "title": "High-temperature catalysis by thermophilic esterases",
+      "year": 2020,
+      "identifiers": {
+        "doi": "10.1000/a4"
+      },
+      "first_state": "state-2",
+      "final_status": "hit",
+      "per_state": {
+        "state-1": {
+          "status": "miss",
+          "matched_record_ids": [],
+          "methods": [],
+          "sources": [],
+          "query_ids": []
+        },
+        "state-2": {
+          "status": "hit",
+          "matched_record_ids": [
+            "D0019"
+          ],
+          "methods": [
+            "identifier"
+          ],
+          "sources": [
+            "EuropePMC"
+          ],
+          "query_ids": [
+            "Q3"
+          ]
+        }
+      }
+    },
+    {
+      "ref_id": "R005",
+      "title": "Solvent effects on enzyme half-life",
+      "year": 2012,
+      "identifiers": {
+        "doi": "10.1000/a5"
+      },
+      "first_state": "state-1",
+      "final_status": "hit",
+      "per_state": {
+        "state-1": {
+          "status": "hit",
+          "matched_record_ids": [
+            "D0004"
+          ],
+          "methods": [
+            "identifier"
+          ],
+          "sources": [
+            "Crossref"
+          ],
+          "query_ids": [
+            "Q2"
+          ]
+        },
+        "state-2": {
+          "status": "hit",
+          "matched_record_ids": [
+            "D0004"
+          ],
+          "methods": [
+            "identifier"
+          ],
+          "sources": [
+            "Crossref"
+          ],
+          "query_ids": [
+            "Q2"
+          ]
+        }
+      }
+    },
+    {
+      "ref_id": "R006",
+      "title": "A review of thermostable biocatalysts",
+      "year": 2017,
+      "identifiers": {
+        "doi": "10.1000/a6"
+      },
+      "first_state": "state-1",
+      "final_status": "hit",
+      "per_state": {
+        "state-1": {
+          "status": "hit",
+          "matched_record_ids": [
+            "D0005"
+          ],
+          "methods": [
+            "title_fuzzy"
+          ],
+          "sources": [
+            "EuropePMC"
+          ],
+          "query_ids": [
+            "Q1"
+          ]
+        },
+        "state-2": {
+          "status": "hit",
+          "matched_record_ids": [
+            "D0005"
+          ],
+          "methods": [
+            "title_fuzzy"
+          ],
+          "sources": [
+            "EuropePMC"
+          ],
+          "query_ids": [
+            "Q1"
+          ]
+        }
+      }
+    },
+    {
+      "ref_id": "R007",
+      "title": "Quenching protocols in colorimetric assays",
+      "year": 2016,
+      "identifiers": {
+        "doi": "10.1000/a7"
+      },
+      "first_state": "state-1",
+      "final_status": "hit",
+      "per_state": {
+        "state-1": {
+          "status": "hit",
+          "matched_record_ids": [
+            "D0006"
+          ],
+          "methods": [
+            "adjudicated"
+          ],
+          "sources": [
+            "Crossref"
+          ],
+          "query_ids": [
+            "Q2"
+          ]
+        },
+        "state-2": {
+          "status": "hit",
+          "matched_record_ids": [
+            "D0006"
+          ],
+          "methods": [
+            "adjudicated"
+          ],
+          "sources": [
+            "Crossref"
+          ],
+          "query_ids": [
+            "Q2"
+          ]
+        }
+      }
+    },
+    {
+      "ref_id": "R008",
+      "title": "Buffer composition and enzyme stability",
+      "year": 2014,
+      "identifiers": {
+        "doi": "10.1000/a8"
+      },
+      "first_state": "state-2",
+      "final_status": "hit",
+      "per_state": {
+        "state-1": {
+          "status": "miss",
+          "matched_record_ids": [],
+          "methods": [],
+          "sources": [],
+          "query_ids": []
+        },
+        "state-2": {
+          "status": "hit",
+          "matched_record_ids": [
+            "D0020"
+          ],
+          "methods": [
+            "identifier"
+          ],
+          "sources": [
+            "Crossref"
+          ],
+          "query_ids": [
+            "Q4"
+          ]
+        }
+      }
+    },
+    {
+      "ref_id": "R009",
+      "title": "Upper stability limits of synthetic enzymes",
+      "year": 2021,
+      "identifiers": {
+        "invalid_doi": "not-a-doi"
+      },
+      "first_state": null,
+      "final_status": "miss",
+      "per_state": {
+        "state-1": {
+          "status": "miss",
+          "matched_record_ids": [],
+          "methods": [],
+          "sources": [],
+          "query_ids": []
+        },
+        "state-2": {
+          "status": "miss",
+          "matched_record_ids": [],
+          "methods": [],
+          "sources": [],
+          "query_ids": []
+        }
+      }
+    },
+    {
+      "ref_id": "R011",
+      "title": "Chromatographic purification of thermostable enzymes",
+      "year": 2019,
+      "identifiers": {
+        "doi": "10.1000/a11"
+      },
+      "first_state": null,
+      "final_status": "miss",
+      "per_state": {
+        "state-1": {
+          "status": "miss",
+          "matched_record_ids": [],
+          "methods": [],
+          "sources": [],
+          "query_ids": []
+        },
+        "state-2": {
+          "status": "miss",
+          "matched_record_ids": [],
+          "methods": [],
+          "sources": [],
+          "query_ids": []
+        }
+      }
+    }
+  ],
+  "unavailable": [
+    "R010"
+  ]
+}

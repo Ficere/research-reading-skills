@@ -1,0 +1,347 @@
+{
+  "schema": "frozen-reference-set/v1",
+  "set_id": "REF-12ce18a6fd94",
+  "version": "frozen-1",
+  "frozen_at": "2026-12-18T23:28:48Z",
+  "origin": {
+    "files": [
+      "reference_set.json"
+    ],
+    "from_results": false,
+    "role": "reference_set_or_known_relevant"
+  },
+  "counts": {
+    "candidates": 11,
+    "included_total": 11,
+    "eligible": 10,
+    "unavailable": 1,
+    "excluded": 0,
+    "duplicates_merged": 0,
+    "denominator": 10
+  },
+  "denominator_note": "coverage denominator = eligible known-relevant references (included, not withdrawn/unavailable/excluded). Unavailable records are reported separately and never counted as misses.",
+  "included": [
+    {
+      "ref_id": "R001",
+      "title": "Thermostability of engineered enzymes in aqueous buffers",
+      "authors": [
+        "Alpha A"
+      ],
+      "year": 2018,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.1000/a1"
+      },
+      "abstract": "",
+      "inclusion_basis": "review section 2.1",
+      "unavailable": false,
+      "unavailable_reason": "",
+      "origin_file": "reference_set.json",
+      "origin_path": "$.known_relevant[0]",
+      "raw": {
+        "doi": "10.1000/a1",
+        "title": "Thermostability of engineered enzymes in aqueous buffers",
+        "authors": [
+          "Alpha A"
+        ],
+        "year": 2018,
+        "inclusion_basis": "review section 2.1"
+      },
+      "merged_from": []
+    },
+    {
+      "ref_id": "R002",
+      "title": "Kinetic stability of industrial lipases",
+      "authors": [
+        "Beta B"
+      ],
+      "year": 2019,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.1000/a2",
+        "pmid": "10000002"
+      },
+      "abstract": "",
+      "inclusion_basis": "review section 2.2",
+      "unavailable": false,
+      "unavailable_reason": "",
+      "origin_file": "reference_set.json",
+      "origin_path": "$.known_relevant[1]",
+      "raw": {
+        "doi": "10.1000/a2",
+        "pmid": "10000002",
+        "title": "Kinetic stability of industrial lipases",
+        "authors": [
+          "Beta B"
+        ],
+        "year": 2019,
+        "inclusion_basis": "review section 2.2"
+      },
+      "merged_from": []
+    },
+    {
+      "ref_id": "R003",
+      "title": "Residual activity assays for hydrolases",
+      "authors": [
+        "Gamma G"
+      ],
+      "year": 2015,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.1000/a3"
+      },
+      "abstract": "",
+      "inclusion_basis": "guideline assay list",
+      "unavailable": false,
+      "unavailable_reason": "",
+      "origin_file": "reference_set.json",
+      "origin_path": "$.known_relevant[2]",
+      "raw": {
+        "doi": "10.1000/a3",
+        "title": "Residual activity assays for hydrolases",
+        "authors": [
+          "Gamma G"
+        ],
+        "year": 2015,
+        "inclusion_basis": "guideline assay list"
+      },
+      "merged_from": []
+    },
+    {
+      "ref_id": "R004",
+      "title": "High-temperature catalysis by thermophilic esterases",
+      "authors": [
+        "Delta D"
+      ],
+      "year": 2020,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.1000/a4"
+      },
+      "abstract": "",
+      "inclusion_basis": "review section 3.1",
+      "unavailable": false,
+      "unavailable_reason": "",
+      "origin_file": "reference_set.json",
+      "origin_path": "$.known_relevant[3]",
+      "raw": {
+        "doi": "10.1000/a4",
+        "title": "High-temperature catalysis by thermophilic esterases",
+        "authors": [
+          "Delta D"
+        ],
+        "year": 2020,
+        "inclusion_basis": "review section 3.1"
+      },
+      "merged_from": []
+    },
+    {
+      "ref_id": "R005",
+      "title": "Solvent effects on enzyme half-life",
+      "authors": [
+        "Epsilon E"
+      ],
+      "year": 2012,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.1000/a5"
+      },
+      "abstract": "",
+      "inclusion_basis": "review section 2.4",
+      "unavailable": false,
+      "unavailable_reason": "",
+      "origin_file": "reference_set.json",
+      "origin_path": "$.known_relevant[4]",
+      "raw": {
+        "doi": "10.1000/a5",
+        "title": "Solvent effects on enzyme half-life",
+        "authors": [
+          "Epsilon E"
+        ],
+        "year": 2012,
+        "inclusion_basis": "review section 2.4"
+      },
+      "merged_from": []
+    },
+    {
+      "ref_id": "R006",
+      "title": "A review of thermostable biocatalysts",
+      "authors": [
+        "Zeta Z"
+      ],
+      "year": 2017,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.1000/a6"
+      },
+      "abstract": "",
+      "inclusion_basis": "expert list",
+      "unavailable": false,
+      "unavailable_reason": "",
+      "origin_file": "reference_set.json",
+      "origin_path": "$.known_relevant[5]",
+      "raw": {
+        "doi": "10.1000/a6",
+        "title": "A review of thermostable biocatalysts",
+        "authors": [
+          "Zeta Z"
+        ],
+        "year": 2017,
+        "inclusion_basis": "expert list"
+      },
+      "merged_from": []
+    },
+    {
+      "ref_id": "R007",
+      "title": "Quenching protocols in colorimetric assays",
+      "authors": [
+        "Eta E"
+      ],
+      "year": 2016,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.1000/a7"
+      },
+      "abstract": "",
+      "inclusion_basis": "methods appendix",
+      "unavailable": false,
+      "unavailable_reason": "",
+      "origin_file": "reference_set.json",
+      "origin_path": "$.known_relevant[6]",
+      "raw": {
+        "doi": "10.1000/a7",
+        "title": "Quenching protocols in colorimetric assays",
+        "authors": [
+          "Eta E"
+        ],
+        "year": 2016,
+        "inclusion_basis": "methods appendix"
+      },
+      "merged_from": []
+    },
+    {
+      "ref_id": "R008",
+      "title": "Buffer composition and enzyme stability",
+      "authors": [
+        "Theta T"
+      ],
+      "year": 2014,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.1000/a8"
+      },
+      "abstract": "",
+      "inclusion_basis": "review section 2.6",
+      "unavailable": false,
+      "unavailable_reason": "",
+      "origin_file": "reference_set.json",
+      "origin_path": "$.known_relevant[7]",
+      "raw": {
+        "doi": "10.1000/a8",
+        "title": "Buffer composition and enzyme stability",
+        "authors": [
+          "Theta T"
+        ],
+        "year": 2014,
+        "inclusion_basis": "review section 2.6"
+      },
+      "merged_from": []
+    },
+    {
+      "ref_id": "R009",
+      "title": "Upper stability limits of synthetic enzymes",
+      "authors": [
+        "Iota I"
+      ],
+      "year": 2021,
+      "venue": "",
+      "identifiers": {
+        "invalid_doi": "not-a-doi"
+      },
+      "abstract": "",
+      "inclusion_basis": "expert list; identifier malformed in supplied metadata",
+      "unavailable": false,
+      "unavailable_reason": "",
+      "origin_file": "reference_set.json",
+      "origin_path": "$.known_relevant[8]",
+      "raw": {
+        "doi": "not-a-doi",
+        "title": "Upper stability limits of synthetic enzymes",
+        "authors": [
+          "Iota I"
+        ],
+        "year": 2021,
+        "inclusion_basis": "expert list; identifier malformed in supplied metadata"
+      },
+      "merged_from": []
+    },
+    {
+      "ref_id": "R011",
+      "title": "Chromatographic purification of thermostable enzymes",
+      "authors": [
+        "Kappa K"
+      ],
+      "year": 2019,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.1000/a11"
+      },
+      "abstract": "Includes a size-exclusion chromatography protocol for thermostable enzymes.",
+      "inclusion_basis": "review section 4; indexed only in Scopus",
+      "unavailable": false,
+      "unavailable_reason": "",
+      "origin_file": "reference_set.json",
+      "origin_path": "$.known_relevant[10]",
+      "raw": {
+        "doi": "10.1000/a11",
+        "title": "Chromatographic purification of thermostable enzymes",
+        "authors": [
+          "Kappa K"
+        ],
+        "year": 2019,
+        "abstract": "Includes a size-exclusion chromatography protocol for thermostable enzymes.",
+        "indexed_in": [
+          "Scopus"
+        ],
+        "inclusion_basis": "review section 4; indexed only in Scopus"
+      },
+      "merged_from": []
+    }
+  ],
+  "unavailable": [
+    {
+      "ref_id": "R010",
+      "title": "Enzyme immobilization for reuse",
+      "authors": [
+        "Lambda L"
+      ],
+      "year": 2013,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.1000/a10"
+      },
+      "abstract": "",
+      "inclusion_basis": "original review list (later retracted)",
+      "unavailable": true,
+      "unavailable_reason": "retracted in 2022",
+      "origin_file": "reference_set.json",
+      "origin_path": "$.known_relevant[9]",
+      "raw": {
+        "doi": "10.1000/a10",
+        "title": "Enzyme immobilization for reuse",
+        "authors": [
+          "Lambda L"
+        ],
+        "year": 2013,
+        "status": "retracted",
+        "unavailable_reason": "retracted in 2022",
+        "inclusion_basis": "original review list (later retracted)"
+      },
+      "merged_from": []
+    }
+  ],
+  "excluded": [],
+  "duplicate_groups": [],
+  "warnings": [],
+  "sha256": "a996b4406dcc8d9b6cf7f2481bfb3e18203dad8de74f85595b16a4b13b66cbe9"
+}

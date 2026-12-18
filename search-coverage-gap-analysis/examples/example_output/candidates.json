@@ -1,0 +1,748 @@
+{
+  "case_id": "SYNTH-SEARCH-01",
+  "generated_at": "2026-12-18T23:28:48Z",
+  "note": "Deduplicated retrieved records across all supplied import states. in_reference_set lists eligible reference ids matched by this candidate (identifier/title/adjudication).",
+  "count": 26,
+  "candidates": [
+    {
+      "candidate_id": "C001",
+      "title": "Thermostability of engineered enzymes in aqueous buffers",
+      "authors": [
+        "Alpha A"
+      ],
+      "year": 2018,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.1000/a1"
+      },
+      "sources": [
+        "EuropePMC"
+      ],
+      "query_ids": [
+        "Q1"
+      ],
+      "states": [
+        "state-1"
+      ],
+      "record_ids": [
+        "D0001"
+      ],
+      "rank": 1,
+      "score": null,
+      "in_reference_set": [
+        "R001"
+      ],
+      "candidate_match_methods": []
+    },
+    {
+      "candidate_id": "C002",
+      "title": "Kinetic stability of industrial lipases",
+      "authors": [
+        "Beta B"
+      ],
+      "year": 2019,
+      "venue": "",
+      "identifiers": {
+        "pmid": "10000002"
+      },
+      "sources": [
+        "EuropePMC"
+      ],
+      "query_ids": [
+        "Q1"
+      ],
+      "states": [
+        "state-1"
+      ],
+      "record_ids": [
+        "D0002"
+      ],
+      "rank": 1,
+      "score": null,
+      "in_reference_set": [
+        "R002"
+      ],
+      "candidate_match_methods": []
+    },
+    {
+      "candidate_id": "C003",
+      "title": "Residual activity assays for hydrolases",
+      "authors": [
+        "Gamma G"
+      ],
+      "year": 2015,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.1000/a3"
+      },
+      "sources": [
+        "Crossref"
+      ],
+      "query_ids": [
+        "Q2"
+      ],
+      "states": [
+        "state-1"
+      ],
+      "record_ids": [
+        "D0003"
+      ],
+      "rank": 1,
+      "score": null,
+      "in_reference_set": [
+        "R003"
+      ],
+      "candidate_match_methods": []
+    },
+    {
+      "candidate_id": "C004",
+      "title": "Solvent effects on enzyme half-life",
+      "authors": [
+        "Epsilon E"
+      ],
+      "year": 2012,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.1000/a5"
+      },
+      "sources": [
+        "Crossref"
+      ],
+      "query_ids": [
+        "Q2"
+      ],
+      "states": [
+        "state-1"
+      ],
+      "record_ids": [
+        "D0004"
+      ],
+      "rank": 1,
+      "score": null,
+      "in_reference_set": [
+        "R005"
+      ],
+      "candidate_match_methods": []
+    },
+    {
+      "candidate_id": "C005",
+      "title": "Thermostable biocatalysts: a review",
+      "authors": [
+        "Zeta Z"
+      ],
+      "year": 2017,
+      "venue": "",
+      "identifiers": {},
+      "sources": [
+        "EuropePMC"
+      ],
+      "query_ids": [
+        "Q1"
+      ],
+      "states": [
+        "state-1"
+      ],
+      "record_ids": [
+        "D0005"
+      ],
+      "rank": 1,
+      "score": null,
+      "in_reference_set": [
+        "R006"
+      ],
+      "candidate_match_methods": []
+    },
+    {
+      "candidate_id": "C006",
+      "title": "Quenching procedures for colorimetric assays",
+      "authors": [
+        "Eta E"
+      ],
+      "year": 2016,
+      "venue": "",
+      "identifiers": {},
+      "sources": [
+        "Crossref"
+      ],
+      "query_ids": [
+        "Q2"
+      ],
+      "states": [
+        "state-1"
+      ],
+      "record_ids": [
+        "D0006"
+      ],
+      "rank": 1,
+      "score": null,
+      "in_reference_set": [
+        "R007"
+      ],
+      "candidate_match_methods": []
+    },
+    {
+      "candidate_id": "C007",
+      "title": "Protein folding under cold stress in bacterial chaperones",
+      "authors": [
+        "Author0 X"
+      ],
+      "year": 2016,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.9999/d1"
+      },
+      "sources": [
+        "EuropePMC"
+      ],
+      "query_ids": [
+        "Q1"
+      ],
+      "states": [
+        "state-1"
+      ],
+      "record_ids": [
+        "D0007"
+      ],
+      "rank": 1,
+      "score": null,
+      "in_reference_set": [],
+      "candidate_match_methods": []
+    },
+    {
+      "candidate_id": "C008",
+      "title": "Catalytic promiscuity of lipases in non-aqueous media",
+      "authors": [
+        "Author1 X"
+      ],
+      "year": 2018,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.9999/d2"
+      },
+      "sources": [
+        "Crossref"
+      ],
+      "query_ids": [
+        "Q2"
+      ],
+      "states": [
+        "state-1"
+      ],
+      "record_ids": [
+        "D0008"
+      ],
+      "rank": 1,
+      "score": null,
+      "in_reference_set": [],
+      "candidate_match_methods": []
+    },
+    {
+      "candidate_id": "C009",
+      "title": "Enzyme kinetics in organic solvents: a microcalorimetry study",
+      "authors": [
+        "Author2 X"
+      ],
+      "year": 2019,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.9999/d3"
+      },
+      "sources": [
+        "EuropePMC"
+      ],
+      "query_ids": [
+        "Q1"
+      ],
+      "states": [
+        "state-1"
+      ],
+      "record_ids": [
+        "D0009"
+      ],
+      "rank": 1,
+      "score": null,
+      "in_reference_set": [],
+      "candidate_match_methods": []
+    },
+    {
+      "candidate_id": "C010",
+      "title": "Directed evolution of transaminases for chiral amines",
+      "authors": [
+        "Author3 X"
+      ],
+      "year": 2020,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.9999/d4"
+      },
+      "sources": [
+        "Crossref"
+      ],
+      "query_ids": [
+        "Q2"
+      ],
+      "states": [
+        "state-1"
+      ],
+      "record_ids": [
+        "D0010"
+      ],
+      "rank": 1,
+      "score": null,
+      "in_reference_set": [],
+      "candidate_match_methods": []
+    },
+    {
+      "candidate_id": "C011",
+      "title": "Metabolic engineering of microbial terpene production",
+      "authors": [
+        "Author4 X"
+      ],
+      "year": 2021,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.9999/d5"
+      },
+      "sources": [
+        "EuropePMC"
+      ],
+      "query_ids": [
+        "Q1"
+      ],
+      "states": [
+        "state-1"
+      ],
+      "record_ids": [
+        "D0011"
+      ],
+      "rank": 1,
+      "score": null,
+      "in_reference_set": [],
+      "candidate_match_methods": []
+    },
+    {
+      "candidate_id": "C012",
+      "title": "Single-cell transcriptomics of heat-shock responses",
+      "authors": [
+        "Author5 X"
+      ],
+      "year": 2022,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.9999/d6"
+      },
+      "sources": [
+        "Crossref"
+      ],
+      "query_ids": [
+        "Q2"
+      ],
+      "states": [
+        "state-1"
+      ],
+      "record_ids": [
+        "D0012"
+      ],
+      "rank": 1,
+      "score": null,
+      "in_reference_set": [],
+      "candidate_match_methods": []
+    },
+    {
+      "candidate_id": "C013",
+      "title": "Molecular dynamics of lipid bilayer phase transitions",
+      "authors": [
+        "Author6 X"
+      ],
+      "year": 2017,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.9999/d7"
+      },
+      "sources": [
+        "EuropePMC"
+      ],
+      "query_ids": [
+        "Q1"
+      ],
+      "states": [
+        "state-1"
+      ],
+      "record_ids": [
+        "D0013"
+      ],
+      "rank": 1,
+      "score": null,
+      "in_reference_set": [],
+      "candidate_match_methods": []
+    },
+    {
+      "candidate_id": "C014",
+      "title": "Electrochemical biosensors based on redox polymers",
+      "authors": [
+        "Author7 X"
+      ],
+      "year": 2015,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.9999/d8"
+      },
+      "sources": [
+        "Crossref"
+      ],
+      "query_ids": [
+        "Q2"
+      ],
+      "states": [
+        "state-1"
+      ],
+      "record_ids": [
+        "D0014"
+      ],
+      "rank": 1,
+      "score": null,
+      "in_reference_set": [],
+      "candidate_match_methods": []
+    },
+    {
+      "candidate_id": "C015",
+      "title": "Crystallization of membrane proteins in lipidic cubic phase",
+      "authors": [
+        "Author8 X"
+      ],
+      "year": 2014,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.9999/d9"
+      },
+      "sources": [
+        "EuropePMC"
+      ],
+      "query_ids": [
+        "Q1"
+      ],
+      "states": [
+        "state-1"
+      ],
+      "record_ids": [
+        "D0015"
+      ],
+      "rank": 1,
+      "score": null,
+      "in_reference_set": [],
+      "candidate_match_methods": []
+    },
+    {
+      "candidate_id": "C016",
+      "title": "Protease stability in detergent formulations",
+      "authors": [
+        "Author9 X"
+      ],
+      "year": 2013,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.9999/d10"
+      },
+      "sources": [
+        "Crossref"
+      ],
+      "query_ids": [
+        "Q2"
+      ],
+      "states": [
+        "state-1"
+      ],
+      "record_ids": [
+        "D0016"
+      ],
+      "rank": 1,
+      "score": null,
+      "in_reference_set": [],
+      "candidate_match_methods": []
+    },
+    {
+      "candidate_id": "C017",
+      "title": "NMR relaxation of hydrated protein powders",
+      "authors": [
+        "Author10 X"
+      ],
+      "year": 2011,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.9999/d11"
+      },
+      "sources": [
+        "EuropePMC"
+      ],
+      "query_ids": [
+        "Q1"
+      ],
+      "states": [
+        "state-1"
+      ],
+      "record_ids": [
+        "D0017"
+      ],
+      "rank": 1,
+      "score": null,
+      "in_reference_set": [],
+      "candidate_match_methods": []
+    },
+    {
+      "candidate_id": "C018",
+      "title": "Machine learning for enzyme commission number prediction",
+      "authors": [
+        "Author11 X"
+      ],
+      "year": 2023,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.9999/d12"
+      },
+      "sources": [
+        "Crossref"
+      ],
+      "query_ids": [
+        "Q2"
+      ],
+      "states": [
+        "state-1"
+      ],
+      "record_ids": [
+        "D0018"
+      ],
+      "rank": 1,
+      "score": null,
+      "in_reference_set": [],
+      "candidate_match_methods": []
+    },
+    {
+      "candidate_id": "C019",
+      "title": "High-temperature catalysis by thermophilic esterases",
+      "authors": [
+        "Delta D"
+      ],
+      "year": 2020,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.1000/a4"
+      },
+      "sources": [
+        "EuropePMC"
+      ],
+      "query_ids": [
+        "Q3"
+      ],
+      "states": [
+        "state-2"
+      ],
+      "record_ids": [
+        "D0019"
+      ],
+      "rank": 1,
+      "score": null,
+      "in_reference_set": [
+        "R004"
+      ],
+      "candidate_match_methods": []
+    },
+    {
+      "candidate_id": "C020",
+      "title": "Buffer composition and enzyme stability",
+      "authors": [
+        "Theta T"
+      ],
+      "year": 2014,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.1000/a8"
+      },
+      "sources": [
+        "Crossref"
+      ],
+      "query_ids": [
+        "Q4"
+      ],
+      "states": [
+        "state-2"
+      ],
+      "record_ids": [
+        "D0020"
+      ],
+      "rank": 1,
+      "score": null,
+      "in_reference_set": [
+        "R008"
+      ],
+      "candidate_match_methods": []
+    },
+    {
+      "candidate_id": "C021",
+      "title": "Ion mobility mass spectrometry of glycans",
+      "authors": [
+        "Other0 Y"
+      ],
+      "year": 2020,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.9999/e1"
+      },
+      "sources": [
+        "EuropePMC"
+      ],
+      "query_ids": [
+        "Q3"
+      ],
+      "states": [
+        "state-2"
+      ],
+      "record_ids": [
+        "D0021"
+      ],
+      "rank": 1,
+      "score": null,
+      "in_reference_set": [],
+      "candidate_match_methods": []
+    },
+    {
+      "candidate_id": "C022",
+      "title": "CRISPR screening of metabolic enzymes",
+      "authors": [
+        "Other1 Y"
+      ],
+      "year": 2022,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.9999/e2"
+      },
+      "sources": [
+        "Crossref"
+      ],
+      "query_ids": [
+        "Q4"
+      ],
+      "states": [
+        "state-2"
+      ],
+      "record_ids": [
+        "D0022"
+      ],
+      "rank": 1,
+      "score": null,
+      "in_reference_set": [],
+      "candidate_match_methods": []
+    },
+    {
+      "candidate_id": "C023",
+      "title": "Microfluidic droplet assays for directed evolution",
+      "authors": [
+        "Other2 Y"
+      ],
+      "year": 2021,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.9999/e3"
+      },
+      "sources": [
+        "EuropePMC"
+      ],
+      "query_ids": [
+        "Q3"
+      ],
+      "states": [
+        "state-2"
+      ],
+      "record_ids": [
+        "D0023"
+      ],
+      "rank": 1,
+      "score": null,
+      "in_reference_set": [],
+      "candidate_match_methods": []
+    },
+    {
+      "candidate_id": "C024",
+      "title": "Hydrogel encapsulation of whole-cell biocatalysts",
+      "authors": [
+        "Other3 Y"
+      ],
+      "year": 2019,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.9999/e4"
+      },
+      "sources": [
+        "Crossref"
+      ],
+      "query_ids": [
+        "Q4"
+      ],
+      "states": [
+        "state-2"
+      ],
+      "record_ids": [
+        "D0024"
+      ],
+      "rank": 1,
+      "score": null,
+      "in_reference_set": [],
+      "candidate_match_methods": []
+    },
+    {
+      "candidate_id": "C025",
+      "title": "Adsorption isotherms of industrial enzymes on silica",
+      "authors": [
+        "Other4 Y"
+      ],
+      "year": 2018,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.9999/e5"
+      },
+      "sources": [
+        "EuropePMC"
+      ],
+      "query_ids": [
+        "Q3"
+      ],
+      "states": [
+        "state-2"
+      ],
+      "record_ids": [
+        "D0025"
+      ],
+      "rank": 1,
+      "score": null,
+      "in_reference_set": [],
+      "candidate_match_methods": []
+    },
+    {
+      "candidate_id": "C026",
+      "title": "Thermal unfolding of de novo designed proteins",
+      "authors": [
+        "Other5 Y"
+      ],
+      "year": 2023,
+      "venue": "",
+      "identifiers": {
+        "doi": "10.9999/e6"
+      },
+      "sources": [
+        "Crossref"
+      ],
+      "query_ids": [
+        "Q4"
+      ],
+      "states": [
+        "state-2"
+      ],
+      "record_ids": [
+        "D0026"
+      ],
+      "rank": 1,
+      "score": null,
+      "in_reference_set": [],
+      "candidate_match_methods": []
+    }
+  ]
+}

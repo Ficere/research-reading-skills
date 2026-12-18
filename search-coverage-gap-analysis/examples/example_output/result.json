@@ -1,0 +1,80 @@
+{
+  "case_id": "SYNTH-SEARCH-01",
+  "status": "ok",
+  "generated_at": "2026-12-18T23:28:48Z",
+  "remote_search_performed": false,
+  "research_question": "Which known-relevant studies on thermostable enzyme assays are retrieved by the supplied queries, which are missed, and why?",
+  "summary": {
+    "reference_eligible": 10,
+    "reference_unavailable": 1,
+    "states": 2,
+    "final_state": "state-2",
+    "final_hits": 8,
+    "final_coverage": 0.8,
+    "final_coverage_percent": 80.0,
+    "residual_misses": 2,
+    "residual_categories": {
+      "record_identifier_anomaly": 1,
+      "source_not_indexed": 1
+    },
+    "supplement_iterations": 1,
+    "proposed_next_queries": 1,
+    "stop_code": "no_further_local_state",
+    "candidates": 26
+  },
+  "output_contract_fields": {
+    "case_id": "SYNTH-SEARCH-01",
+    "retrieval_results": "candidates.json",
+    "evidence_record": "evidence.json",
+    "status_notes": "status.json"
+  },
+  "retrieval_results": "candidates.json",
+  "evidence_record": "evidence.json",
+  "status_notes": "status.json",
+  "deliverables": {
+    "coverage_report": "coverage_report.md",
+    "coverage": "coverage.json",
+    "reference_set": "reference_set.json",
+    "hit_matrix": "hit_matrix.json",
+    "misses": "misses.json",
+    "attribution": "attribution.json",
+    "supplement_log": "supplement_log.json",
+    "candidates": "candidates.json",
+    "query_log": "query_log.json",
+    "evidence": "evidence.json",
+    "status": "status.json"
+  },
+  "sources": {
+    "files": [
+      "reference_set.json"
+    ],
+    "from_results": false,
+    "role": "reference_set_or_known_relevant"
+  },
+  "uncertainty": [
+    {
+      "ref_id": "R009",
+      "category": "record_identifier_anomaly",
+      "why": "Reference identifiers are abnormal (invalid: {'invalid_doi': 'not-a-doi'}, conflict flag=False, valid ids=none); the record cannot be aligned by identifier or title against the retrieved records of state state-2.",
+      "requires_review": false
+    },
+    {
+      "ref_id": "R011",
+      "category": "source_not_indexed",
+      "why": "The reference metadata states it is indexed only in Scopus, while the executed queries Q1-Q4 only covered EuropePMC and Crossref; it could not be retrieved regardless of terms or fields.",
+      "requires_review": false
+    }
+  ],
+  "limitations": [
+    "Coverage is measured only against the frozen organizer-supplied known-relevant set and the organizer-local import states; it is not a global coverage or novelty claim.",
+    "Matching uses identifiers, normalised/fuzzy titles with year/author compatibility and explicit manual adjudications; un-adjudicated metadata variants may remain unmatched.",
+    "Proposed follow-up queries are plans; they were not executed and no coverage gain is claimed for them."
+  ],
+  "run": {
+    "skill": "search-coverage-gap-analysis",
+    "python": "3.14.6",
+    "work_dir": "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-0467f5db/work/_selfcheck/work",
+    "outputs_dir": "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-0467f5db/work/_selfcheck/outputs",
+    "template_used": "none"
+  }
+}

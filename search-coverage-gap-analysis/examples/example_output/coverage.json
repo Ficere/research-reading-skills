@@ -1,0 +1,249 @@
+{
+  "schema": "coverage/v1",
+  "case_id": "SYNTH-SEARCH-01",
+  "generated_at": "2026-12-18T23:28:48Z",
+  "reference_set": {
+    "set_id": "REF-12ce18a6fd94",
+    "sha256": "a996b4406dcc8d9b6cf7f2481bfb3e18203dad8de74f85595b16a4b13b66cbe9",
+    "eligible": 10,
+    "unavailable": 1,
+    "included_total": 11,
+    "excluded": 0
+  },
+  "research_question": "Which known-relevant studies on thermostable enzyme assays are retrieved by the supplied queries, which are missed, and why?",
+  "matching_rules": [
+    "identifier: exact match on normalised DOI / PMID / PMCID / arXiv / OpenAlex / S2",
+    "title_exact: identical normalised title with compatible year (+/-1)",
+    "title_fuzzy: SequenceMatcher >= 0.92 or (token Jaccard >= 0.8 and ratio >= 0.65), same year, compatible first-author surname",
+    "adjudicated: manual decision in work/adjudications.json with a reason"
+  ],
+  "adjudications_applied": 1,
+  "states": [
+    {
+      "state_id": "state-1",
+      "label": "initial organizer import (2 queries, 2 sources)",
+      "order": 1,
+      "description": "",
+      "records_available": 18,
+      "records_added": 18,
+      "queries_available": [
+        "Q1",
+        "Q2"
+      ],
+      "queries_new": [
+        "Q1",
+        "Q2"
+      ],
+      "hits": 6,
+      "misses": 4,
+      "eligible": 10,
+      "coverage": 0.6,
+      "coverage_percent": 60.0,
+      "new_hits": [
+        {
+          "ref_id": "R001",
+          "title": "Thermostability of engineered enzymes in aqueous buffers",
+          "record_ids": [
+            "D0001"
+          ],
+          "sources": [
+            "EuropePMC"
+          ],
+          "query_ids": [
+            "Q1"
+          ]
+        },
+        {
+          "ref_id": "R002",
+          "title": "Kinetic stability of industrial lipases",
+          "record_ids": [
+            "D0002"
+          ],
+          "sources": [
+            "EuropePMC"
+          ],
+          "query_ids": [
+            "Q1"
+          ]
+        },
+        {
+          "ref_id": "R003",
+          "title": "Residual activity assays for hydrolases",
+          "record_ids": [
+            "D0003"
+          ],
+          "sources": [
+            "Crossref"
+          ],
+          "query_ids": [
+            "Q2"
+          ]
+        },
+        {
+          "ref_id": "R005",
+          "title": "Solvent effects on enzyme half-life",
+          "record_ids": [
+            "D0004"
+          ],
+          "sources": [
+            "Crossref"
+          ],
+          "query_ids": [
+            "Q2"
+          ]
+        },
+        {
+          "ref_id": "R006",
+          "title": "A review of thermostable biocatalysts",
+          "record_ids": [
+            "D0005"
+          ],
+          "sources": [
+            "EuropePMC"
+          ],
+          "query_ids": [
+            "Q1"
+          ]
+        },
+        {
+          "ref_id": "R007",
+          "title": "Quenching protocols in colorimetric assays",
+          "record_ids": [
+            "D0006"
+          ],
+          "sources": [
+            "Crossref"
+          ],
+          "query_ids": [
+            "Q2"
+          ]
+        }
+      ]
+    },
+    {
+      "state_id": "state-2",
+      "label": "supplementary organizer import (2 new queries)",
+      "order": 2,
+      "description": "",
+      "records_available": 26,
+      "records_added": 8,
+      "queries_available": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4"
+      ],
+      "queries_new": [
+        "Q3",
+        "Q4"
+      ],
+      "hits": 8,
+      "misses": 2,
+      "eligible": 10,
+      "coverage": 0.8,
+      "coverage_percent": 80.0,
+      "new_hits": [
+        {
+          "ref_id": "R004",
+          "title": "High-temperature catalysis by thermophilic esterases",
+          "record_ids": [
+            "D0019"
+          ],
+          "sources": [
+            "EuropePMC"
+          ],
+          "query_ids": [
+            "Q3"
+          ]
+        },
+        {
+          "ref_id": "R008",
+          "title": "Buffer composition and enzyme stability",
+          "record_ids": [
+            "D0020"
+          ],
+          "sources": [
+            "Crossref"
+          ],
+          "query_ids": [
+            "Q4"
+          ]
+        }
+      ]
+    }
+  ],
+  "final_state": "state-2",
+  "final": {
+    "state_id": "state-2",
+    "label": "supplementary organizer import (2 new queries)",
+    "order": 2,
+    "description": "",
+    "records_available": 26,
+    "records_added": 8,
+    "queries_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "queries_new": [
+      "Q3",
+      "Q4"
+    ],
+    "hits": 8,
+    "misses": 2,
+    "eligible": 10,
+    "coverage": 0.8,
+    "coverage_percent": 80.0,
+    "new_hits": [
+      {
+        "ref_id": "R004",
+        "title": "High-temperature catalysis by thermophilic esterases",
+        "record_ids": [
+          "D0019"
+        ],
+        "sources": [
+          "EuropePMC"
+        ],
+        "query_ids": [
+          "Q3"
+        ]
+      },
+      {
+        "ref_id": "R008",
+        "title": "Buffer composition and enzyme stability",
+        "record_ids": [
+          "D0020"
+        ],
+        "sources": [
+          "Crossref"
+        ],
+        "query_ids": [
+          "Q4"
+        ]
+      }
+    ]
+  },
+  "first_hit_attribution": {
+    "by_source": {
+      "EuropePMC": 4,
+      "Crossref": 4
+    },
+    "by_query": {
+      "Q1": 3,
+      "Q2": 3,
+      "Q3": 1,
+      "Q4": 1
+    },
+    "unattributed_refs": [],
+    "note": "By source/query counts unique references whose FIRST hit came from a matched record from that source/query; a reference may be counted under several sources when it was found by more than one."
+  },
+  "unavailable": [
+    {
+      "ref_id": "R010",
+      "title": "Enzyme immobilization for reuse",
+      "reason": "retracted in 2022"
+    }
+  ],
+  "warnings": []
+}

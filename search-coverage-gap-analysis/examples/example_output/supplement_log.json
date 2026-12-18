@@ -1,0 +1,118 @@
+{
+  "schema": "supplement-log/v1",
+  "case_id": "SYNTH-SEARCH-01",
+  "generated_at": "2026-12-18T23:28:48Z",
+  "remote_search_performed": false,
+  "scope_note": "Only organizer-local import states supplied in /input were evaluated. No live Crossref/EuropePMC/publisher queries were executed; no global novelty or latest-publication claims are made. Proposed queries are plans, not results.",
+  "iterations": [
+    {
+      "from_state": "state-1",
+      "to_state": "state-2",
+      "new_queries": [
+        "Q3",
+        "Q4"
+      ],
+      "added_records": 8,
+      "added_hits": 2,
+      "new_hits_detail": [
+        {
+          "ref_id": "R004",
+          "title": "High-temperature catalysis by thermophilic esterases",
+          "record_ids": [
+            "D0019"
+          ],
+          "sources": [
+            "EuropePMC"
+          ],
+          "query_ids": [
+            "Q3"
+          ]
+        },
+        {
+          "ref_id": "R008",
+          "title": "Buffer composition and enzyme stability",
+          "record_ids": [
+            "D0020"
+          ],
+          "sources": [
+            "Crossref"
+          ],
+          "query_ids": [
+            "Q4"
+          ]
+        }
+      ],
+      "coverage_before": 0.6,
+      "coverage_before_percent": 60.0,
+      "coverage_after": 0.8,
+      "coverage_after_percent": 80.0,
+      "marginal_gain_refs": 2,
+      "marginal_hit_rate": 0.25,
+      "marginal_hits_per_new_query": 1.0,
+      "zero_new_records": false,
+      "zero_marginal_gain": false,
+      "note": "2 new reference hit(s) from 8 newly imported record(s)."
+    }
+  ],
+  "stop_criteria": [
+    "all eligible references in the frozen reference set are covered",
+    "a supplementary import state adds 0 new reference hits (zero marginal gain)",
+    "no further organizer-local import state is available (no live remote search)",
+    "remaining misses are not search-addressable (identifier anomaly / unavailable / manual review only)",
+    "query budget exhausted (if a budget is supplied)"
+  ],
+  "stop_decision": {
+    "code": "no_further_local_state",
+    "reason": "No further organizer-local import state is available after state-2; residual misses (2) are classified (record_identifier_anomaly, source_not_indexed). Targeted follow-up queries are listed as PROPOSED and NOT executed; no live remote search was performed.",
+    "residual_count": 2
+  },
+  "final": {
+    "state_id": "state-2",
+    "coverage": 0.8,
+    "coverage_percent": 80.0,
+    "hits": 8,
+    "misses": 2,
+    "eligible": 10,
+    "residual_misses": [
+      {
+        "ref_id": "R009",
+        "title": "Upper stability limits of synthetic enzymes",
+        "category": "record_identifier_anomaly",
+        "why": "Reference identifiers are abnormal (invalid: {'invalid_doi': 'not-a-doi'}, conflict flag=False, valid ids=none); the record cannot be aligned by identifier or title against the retrieved records of state state-2.",
+        "next_action": "Resolve the identifier (find the canonical DOI/PMID from the supplied review or publisher record), re-import/normalise the record, then re-run the match; record the decision."
+      },
+      {
+        "ref_id": "R011",
+        "title": "Chromatographic purification of thermostable enzymes",
+        "category": "source_not_indexed",
+        "why": "The reference metadata states it is indexed only in Scopus, while the executed queries Q1-Q4 only covered EuropePMC and Crossref; it could not be retrieved regardless of terms or fields.",
+        "next_action": "Run a query for the distinctive title terms on Scopus and record any added hits."
+      }
+    ]
+  },
+  "proposed_next_queries": [
+    {
+      "query_id": "Q5",
+      "expression": "chromatographic purification thermostable enzymes",
+      "source": "Scopus",
+      "fields": [
+        "title",
+        "abstract"
+      ],
+      "date_from": 2000,
+      "date_to": 2026,
+      "targets_misses": [
+        "R011"
+      ],
+      "category_targeted": "source_not_indexed",
+      "rationale": "R011 is indexed only in Scopus; query the missing source with its distinctive title terms.",
+      "status": "proposed_not_executed"
+    }
+  ],
+  "proposed_query_count": 1,
+  "executed_plan_queries": [],
+  "budget": {
+    "query_budget": null,
+    "queries_used": 4
+  }
+}
