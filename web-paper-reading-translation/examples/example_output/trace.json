@@ -2,13 +2,13 @@
   {
     "seq": 1,
     "event": "acquire",
-    "ts": "2026-12-19T00:54:16Z",
+    "ts": "2026-12-19T01:02:41Z",
     "source_id": "S1",
     "route": "snapshot-file",
     "requested_url": "https://example.org/articles/1234",
     "final_url": "https://example.org/articles/1234",
     "http_status": null,
-    "fetched_at": "2026-12-19T00:54:09Z",
+    "fetched_at": "2026-12-19T01:02:41Z",
     "html_sha256": "fbdc4b3e29bece41faee6d24554f8ad43c83fce52ab97c86bed6acee1e79f903",
     "html_bytes": 2843,
     "access_hints": {},
@@ -18,7 +18,7 @@
   {
     "seq": 2,
     "event": "extract",
-    "ts": "2026-12-19T00:54:16Z",
+    "ts": "2026-12-19T01:02:41Z",
     "source_id": "S1",
     "blocks": 15,
     "page_state": "complete",
@@ -67,7 +67,7 @@
   {
     "seq": 3,
     "event": "translate_block",
-    "ts": "2026-12-19T00:54:16Z",
+    "ts": "2026-12-19T01:02:41Z",
     "block_id": "S1-h001",
     "source_sha256": "8b7969c3992cc3fd3cff3ee55c66dc8cdae4650700f5da1141f64c1605816404",
     "translation_sha256": "322e182db1579c00a319a9a0568277c91148ce28cab3e904f849427e8500d603",
@@ -76,7 +76,7 @@
   {
     "seq": 4,
     "event": "translate_block",
-    "ts": "2026-12-19T00:54:16Z",
+    "ts": "2026-12-19T01:02:41Z",
     "block_id": "S1-h002",
     "source_sha256": "d21b4a64a2d8656a0fdf7ab2e89a49164ac504686cfa2a3d442e87c209286330",
     "translation_sha256": "21c04b2eeeb431f7722c4c144f95567e3bae94de9c743472072c84745d24367a",
@@ -85,7 +85,7 @@
   {
     "seq": 5,
     "event": "translate_block",
-    "ts": "2026-12-19T00:54:16Z",
+    "ts": "2026-12-19T01:02:41Z",
     "block_id": "S1-p001",
     "source_sha256": "c81ea25f50723ca802a7bf1576fae5f816109c8d7a039ea21964a49eaaf23fb1",
     "translation_sha256": "292b1adb546256f4d928200155dc22f088e1111bcd50902455039f5292bbe529",
@@ -94,7 +94,7 @@
   {
     "seq": 6,
     "event": "translate_block",
-    "ts": "2026-12-19T00:54:16Z",
+    "ts": "2026-12-19T01:02:41Z",
     "block_id": "S1-h003",
     "source_sha256": "b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
     "translation_sha256": "ef6fba91718f20ee18db5a1fea02f670e9781fb4534bf9f2b2409266e0316dfd",
@@ -103,7 +103,7 @@
   {
     "seq": 7,
     "event": "translate_block",
-    "ts": "2026-12-19T00:54:16Z",
+    "ts": "2026-12-19T01:02:41Z",
     "block_id": "S1-p002",
     "source_sha256": "2a5efd0b6dcc874ceb7be36f3415afe03efea44efa05e4b8cd19bb555abde567",
     "translation_sha256": "adcda054858566751c7930fcb8a1416a1f771207d8753bb1771e7e240adb1422",
@@ -112,7 +112,7 @@
   {
     "seq": 8,
     "event": "translate_block",
-    "ts": "2026-12-19T00:54:16Z",
+    "ts": "2026-12-19T01:02:41Z",
     "block_id": "S1-h004",
     "source_sha256": "8696622f344183c4f73993a175acb8daa6418a5cc29099e5d2d762cba2d6f7f2",
     "translation_sha256": "22b9f0b66212809c3ad296601fe4e83e2af02aaa81ce8382de2ec55a2576cd88",
@@ -121,7 +121,7 @@
   {
     "seq": 9,
     "event": "translate_block",
-    "ts": "2026-12-19T00:54:16Z",
+    "ts": "2026-12-19T01:02:41Z",
     "block_id": "S1-p003",
     "source_sha256": "a9544799009d51c9444c19398dac4c0485bc137dca70535c48770e5cc13b9dea",
     "translation_sha256": "19a9e0b7e2af1e143e11b98e86d52054fd67863d681286a388a4f7402ecf9c0c",
@@ -130,7 +130,7 @@
   {
     "seq": 10,
     "event": "translate_block",
-    "ts": "2026-12-19T00:54:16Z",
+    "ts": "2026-12-19T01:02:41Z",
     "block_id": "S1-fig001",
     "source_sha256": "b1b781708dd3e4c5717cd7c081ca0c85c9641e8a06b4cae08ce0f08ee4f10c8c",
     "translation_sha256": "08e93c98474bf4d62596cb93e3012976e3260e0263a33137795abfaeb1916e01",
@@ -139,7 +139,7 @@
   {
     "seq": 11,
     "event": "translate_block",
-    "ts": "2026-12-19T00:54:16Z",
+    "ts": "2026-12-19T01:02:41Z",
     "block_id": "S1-tab001",
     "source_sha256": "d6364a38e5131d1e72f3202956d3c7deb9ba06fcfabfe5009a077eb643f4d0bf",
     "translation_sha256": "eb50561169cfb8fc630186939df6cc9c2386aa622343c1ef44a606728f7a7557",
@@ -148,7 +148,7 @@
   {
     "seq": 12,
     "event": "translate_block",
-    "ts": "2026-12-19T00:54:16Z",
+    "ts": "2026-12-19T01:02:41Z",
     "block_id": "S1-h005",
     "source_sha256": "219c4a6c86a716e99d5dc9611b61e584deb11b57e972d87d4b773387ebc3cadd",
     "translation_sha256": "bb7ef73495dd8a74eead9a021f2739832271393fe393708fe5c50f995749649f",
@@ -157,7 +157,7 @@
   {
     "seq": 13,
     "event": "translate_block",
-    "ts": "2026-12-19T00:54:16Z",
+    "ts": "2026-12-19T01:02:41Z",
     "block_id": "S1-p004",
     "source_sha256": "6a83c2bef8e24f0cd98a39c935effb09bba471ce3b3170270978613ff9e3a3d0",
     "translation_sha256": "616c3778b82a451f86af4ce2d4c8b844eacd98fcd1388675778f81a2257152c7",
@@ -166,7 +166,7 @@
   {
     "seq": 14,
     "event": "validate",
-    "ts": "2026-12-19T00:54:16Z",
+    "ts": "2026-12-19T01:02:41Z",
     "errors": 0,
     "warnings": 0,
     "checks": [
@@ -180,7 +180,7 @@
   {
     "seq": 15,
     "event": "operation",
-    "ts": "2026-12-19T00:54:09Z",
+    "ts": "2026-12-19T01:02:41Z",
     "step": "acquire",
     "action": "start",
     "target": "1 source(s)",
@@ -190,7 +190,7 @@
   {
     "seq": 16,
     "event": "operation",
-    "ts": "2026-12-19T00:54:09Z",
+    "ts": "2026-12-19T01:02:41Z",
     "step": "acquire",
     "action": "source",
     "target": "S1",
@@ -200,7 +200,7 @@
   {
     "seq": 17,
     "event": "operation",
-    "ts": "2026-12-19T00:54:09Z",
+    "ts": "2026-12-19T01:02:41Z",
     "step": "extract",
     "action": "source",
     "target": "S1",
@@ -210,7 +210,7 @@
   {
     "seq": 18,
     "event": "operation",
-    "ts": "2026-12-19T00:54:09Z",
+    "ts": "2026-12-19T01:02:41Z",
     "step": "extract",
     "action": "finish",
     "target": "document",
@@ -218,19 +218,9 @@
     "detail": "blocks=15 translatable=11 page_state=complete"
   },
   {
-    "seq": 19,
-    "event": "operation",
-    "ts": "2026-12-19T00:54:09Z",
-    "step": "compose",
-    "action": "assemble_outputs",
-    "target": "outputs/examples/example_output",
-    "status": "ok",
-    "detail": "status=partial blocks=15 translated=11/11 issues=1 contract=7"
-  },
-  {
     "seq": 15,
     "event": "compose",
-    "ts": "2026-12-19T00:54:16Z",
+    "ts": "2026-12-19T01:02:41Z",
     "outputs": [
       "clean_article.md",
       "translation.md",

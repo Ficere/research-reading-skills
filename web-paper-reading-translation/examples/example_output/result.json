@@ -1,7 +1,7 @@
 {
   "case_id": "EXAMPLE-aac59bef",
   "status": "ok",
-  "generated_at": "2026-12-19T00:54:16Z",
+  "generated_at": "2026-12-19T01:02:41Z",
   "summary": {
     "page_state": "complete",
     "metadata_title": "Metformin boosts recovery in a pilot trial",
@@ -34,7 +34,7 @@
     "trace": "trace.json",
     "report": "reading_report.md"
   },
-  "source": {
+  "source_info": {
     "page_state": "complete",
     "page_state_reason": "ok",
     "sources": [
@@ -44,13 +44,13 @@
         "final_url": "https://example.org/articles/1234",
         "route": "snapshot-file",
         "http_status": null,
-        "fetched_at": "2026-12-19T00:54:09Z",
+        "fetched_at": "2026-12-19T01:02:41Z",
         "html_sha256": "fbdc4b3e29bece41faee6d24554f8ad43c83fce52ab97c86bed6acee1e79f903",
         "access_hints": {}
       }
     ]
   },
-  "metadata": {
+  "metadata_info": {
     "title": "Metformin boosts recovery in a pilot trial",
     "authors": [
       "Alice Smith",
@@ -90,7 +90,7 @@
     }
   },
   "metadata_conflicts": [],
-  "counts": {
+  "counts_info": {
     "blocks": 15,
     "translatable": 11,
     "headings": 5,
@@ -104,9 +104,19 @@
     "references": 3,
     "quotes": 0
   },
-  "translation": "translation.md",
-  "terminology": "terminology.json",
-  "issues": [],
+  "translation_summary": {
+    "target_language": "zh-CN",
+    "translated": 11,
+    "translatable": 11,
+    "errors": 0,
+    "warnings": 0
+  },
+  "terminology_summary": {
+    "entries": 2,
+    "required": 2,
+    "inconsistent": 0
+  },
+  "issue_items": [],
   "limitations": [
     "Translation is produced by the agent (LLM) from the extracted source blocks; automatic checks verify coverage, protected tokens (math/numbers/citations/URLs), terminology and length, not semantic nuance.",
     "Source anchors are DOM locators (dom_path/id/class + source HTML sha256) because HTML has no page numbers; if a PDF/print version is provided separately, use pdf-text-tool and the same block protocol."
@@ -120,7 +130,7 @@
     "skill": "web-paper-reading-translation",
     "skill_version": "1.0.0",
     "work_dir": "/tmp/exaac",
-    "generated_at": "2026-12-19T00:54:16Z",
+    "generated_at": "2026-12-19T01:02:41Z",
     "python": "3.14.6",
     "validation": [
       "blocks: 15 total / 11 translatable / 11 translated",
@@ -131,7 +141,9 @@
     ]
   },
   "clean_article": "clean_article.md",
+  "translation": "translation.md",
   "bilingual": "bilingual.md",
+  "terminology": "terminology.json",
   "blocks": "article_structure.json",
   "trace": "trace.json",
   "report": "reading_report.md"

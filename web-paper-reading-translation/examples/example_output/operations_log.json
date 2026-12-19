@@ -1,10 +1,10 @@
 {
   "case_id": "EXAMPLE-aac59bef",
-  "generated_at": "2026-12-19T00:54:16Z",
-  "count": 5,
+  "generated_at": "2026-12-19T01:02:41Z",
+  "count": 4,
   "operations": [
     {
-      "ts": "2026-12-19T00:54:09Z",
+      "ts": "2026-12-19T01:02:41Z",
       "step": "acquire",
       "action": "start",
       "target": "1 source(s)",
@@ -12,7 +12,7 @@
       "detail": "snapshot_only=False browser_route=chrome-binary"
     },
     {
-      "ts": "2026-12-19T00:54:09Z",
+      "ts": "2026-12-19T01:02:41Z",
       "step": "acquire",
       "action": "source",
       "target": "S1",
@@ -20,7 +20,7 @@
       "detail": "route=snapshot-file status=None bytes=2843 hints={} errors=[]"
     },
     {
-      "ts": "2026-12-19T00:54:09Z",
+      "ts": "2026-12-19T01:02:41Z",
       "step": "extract",
       "action": "source",
       "target": "S1",
@@ -28,20 +28,12 @@
       "detail": "blocks=15 translatable=11 html_sha=fbdc4b3e29be page_state=complete"
     },
     {
-      "ts": "2026-12-19T00:54:09Z",
+      "ts": "2026-12-19T01:02:41Z",
       "step": "extract",
       "action": "finish",
       "target": "document",
       "status": "ok",
       "detail": "blocks=15 translatable=11 page_state=complete"
-    },
-    {
-      "ts": "2026-12-19T00:54:09Z",
-      "step": "compose",
-      "action": "assemble_outputs",
-      "target": "outputs/examples/example_output",
-      "status": "ok",
-      "detail": "status=partial blocks=15 translated=11/11 issues=1 contract=7"
     }
   ]
 }

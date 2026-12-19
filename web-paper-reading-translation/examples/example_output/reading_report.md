@@ -2,7 +2,7 @@
 
 - **case_id**: `EXAMPLE-aac59bef`
 - **status**: `ok`
-- **generated_at (UTC)**: 2026-12-19T00:54:16Z
+- **generated_at (UTC)**: 2026-12-19T01:02:41Z
 - **目标语言**: `zh-CN`
 - **页面状态 (page_state)**: `complete`（ok）
 
@@ -23,7 +23,7 @@
 
 | source | route | requested_url | final_url | HTTP | fetched_at | sha256(16) | bytes | access_hints |
 |---|---|---|---|---|---|---|---|---|
-| S1 | snapshot-file | https://example.org/articles/1234 | https://example.org/articles/1234 | — | 2026-12-19T00:54:09Z | fbdc4b3e29bece41 | 2843 | {} |
+| S1 | snapshot-file | https://example.org/articles/1234 | https://example.org/articles/1234 | — | 2026-12-19T01:02:41Z | fbdc4b3e29bece41 | 2843 | {} |
 
 - 快照（本地 HTML）按字节读取、未修改（sha256 见上）；实时页面走 Playwright/Chromium（若可用）否则 urllib；`snapshot_unchanged`、`route`、`http_status`、`fetched_at` 均写入 `capture_meta.json`。
 
@@ -94,7 +94,7 @@
 
 ## 7. 操作轨迹（可复核）
 
-- `trace.jsonl` 事件数 20；`capture_meta.json` 记录来源 URL/最终 URL/HTTP/抓取时间/哈希/访问提示；`article_structure.json` 给出每块 locator 与源 HTML 哈希；`bilingual.md` 逐段给出原文+译文+锚点。
+- `trace.jsonl` 事件数 19；`capture_meta.json` 记录来源 URL/最终 URL/HTTP/抓取时间/哈希/访问提示；`article_structure.json` 给出每块 locator 与源 HTML 哈希；`bilingual.md` 逐段给出原文+译文+锚点。
 
 复现：`python3 scripts/acquire.py --work /app/work`（有快照则不联网）→ `extract_article.py --work /app/work` → 写 `translations.jsonl` 与 `terminology.json` → `validate_translation.py --work /app/work` → `compose_outputs.py --work /app/work --output /app/output`。
 

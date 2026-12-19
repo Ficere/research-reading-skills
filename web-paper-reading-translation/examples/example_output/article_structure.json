@@ -1,6 +1,6 @@
 {
   "case_id": "EXAMPLE-aac59bef",
-  "generated_at": "2026-12-19T00:54:16Z",
+  "generated_at": "2026-12-19T01:02:41Z",
   "target_language": "zh-CN",
   "title": "Metformin boosts recovery in a pilot trial",
   "metadata": {
@@ -54,7 +54,7 @@
         "final_url": "https://example.org/articles/1234",
         "route": "snapshot-file",
         "http_status": null,
-        "fetched_at": "2026-12-19T00:54:09Z",
+        "fetched_at": "2026-12-19T01:02:41Z",
         "html_file": "/tmp/exaac/sources/S1.html",
         "html_sha256": "fbdc4b3e29bece41faee6d24554f8ad43c83fce52ab97c86bed6acee1e79f903",
         "html_bytes": 2843,

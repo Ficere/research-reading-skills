@@ -304,8 +304,8 @@ def main():
     run([str(scripts / "validate_translation.py"), "--work", str(pay_work)])
     p = run([str(scripts / "compose_outputs.py"), "--work", str(pay_work), "--output", str(pay_work / "output")])
     prj = json.loads((pay_work / "output" / "result.json").read_text(encoding="utf-8"))
-    check("paywall: result partial + honest issues", prj["status"] == "partial" and any("page_state" in (i["type"] or "") for i in prj["issues"])
-          and any(i["type"].startswith("access_hint") for i in prj["issues"]), (prj["status"], [i["type"] for i in prj["issues"]][:6]))
+    check("paywall: result partial + honest issues", prj["status"] == "partial" and any("page_state" in (i["type"] or "") for i in prj["issue_items"])
+          and any(i["type"].startswith("access_hint") for i in prj["issue_items"]), (prj["status"], [i["type"] for i in prj["issue_items"]][:6]))
     check("paywall: RESULT PASS (available abstract delivered)", "RESULT: PASS" in p.stdout, p.stdout.strip().splitlines()[-1])
 
     # ---------------- live HTTP fetch (stdlib) ----------------
