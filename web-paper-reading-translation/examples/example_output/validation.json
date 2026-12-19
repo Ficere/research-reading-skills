@@ -1,0 +1,28 @@
+{
+  "errors": [],
+  "warnings": [],
+  "checks": [
+    "blocks: 15 total / 11 translatable / 11 translated",
+    "terminology: 2 entries (2 required with target), 7 occurrences checked, 0 violations",
+    "protected tokens: math 0, numbers 0, citations 0, URLs/DOIs 0 mismatches",
+    "target_language: zh-CN (cjk_target=True)",
+    "page_state: complete"
+  ],
+  "blocks_total": 15,
+  "translatable": 11,
+  "translated": 11,
+  "page_state": "complete",
+  "target_language": "zh-CN",
+  "terminology_entries": 2,
+  "counts": {
+    "math": 0,
+    "numbers": 0,
+    "citations": 0,
+    "urls": 0,
+    "terms_required": 2,
+    "terms_missing_target": 0,
+    "term_occurrences": 7,
+    "term_violations": 0
+  },
+  "source_file": "/tmp/exaac/translations.jsonl"
+}

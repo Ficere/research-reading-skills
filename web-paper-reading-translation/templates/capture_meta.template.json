@@ -1,0 +1,25 @@
+{
+  "_about": "capture_meta.template.json — shape of /app/work/capture_meta.json written by acquire.py; compose copies it to /app/output/capture_meta.json. Routes: snapshot-file | runtime-tool-snapshot | playwright-chromium | urllib-http | failed.",
+  "case_id": "CASE-ID",
+  "generated_at": "2026-01-01T00:00:00Z",
+  "sources": [
+    {
+      "source_id": "S1",
+      "requested_url": "https://example.org/articles/1234",
+      "final_url": "file:///input/article.html",
+      "route": "snapshot-file",
+      "http_status": null,
+      "fetched_at": "2026-01-01T00:00:00Z",
+      "html_file": "/app/work/sources/S1.html",
+      "html_sha256": "…",
+      "html_bytes": 0,
+      "title": "…",
+      "access_hints": {},
+      "snapshot": "/input/article.html",
+      "snapshot_unchanged": true,
+      "errors": [],
+      "notes": [],
+      "browser": null
+    }
+  ]
+}

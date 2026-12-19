@@ -1,0 +1,11 @@
+{
+  "_about": "terminology.template.json — copy <work>/terminology_candidates.json to <work>/terminology.json, then fill targets. required=true entries whose source/aliases occur in a block MUST appear in that block's translation.",
+  "case_id": "CASE-ID",
+  "target_language": "zh-CN",
+  "entries": [
+    {"source": "Metformin", "target": "二甲双胍", "required": true, "aliases": [], "category": "term", "first_block": "S1-h001"},
+    {"source": "MF", "target": "MF", "required": true, "aliases": ["metformin"], "category": "abbreviation", "first_block": "S1-p001"},
+    {"source": "ROS", "target": "活性氧（ROS）", "required": true, "aliases": ["reactive oxygen species"], "forbidden": ["活性氧自由基"], "category": "abbreviation"},
+    {"source": "p value", "target": "p 值", "required": false, "aliases": [], "category": "term", "targets": ["p 值", "p值"]}
+  ]
+}

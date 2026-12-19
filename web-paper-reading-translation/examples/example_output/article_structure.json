@@ -1,0 +1,434 @@
+{
+  "case_id": "EXAMPLE-aac59bef",
+  "generated_at": "2026-12-19T00:54:16Z",
+  "target_language": "zh-CN",
+  "title": "Metformin boosts recovery in a pilot trial",
+  "metadata": {
+    "title": "Metformin boosts recovery in a pilot trial",
+    "authors": [
+      "Alice Smith",
+      "Bob Lee"
+    ],
+    "journal": "Journal of Tests",
+    "year": "2024",
+    "doi": "10.1234/jot.2024.001",
+    "volume": "",
+    "pages": "",
+    "license": "",
+    "url": "https://example.org/articles/1234",
+    "abstract": "Metformin (MF) improved recovery by 25% after treatment for 24 h at 37 C^{1}^. We observed a significant increase in the recovery rate (p < 0.05) [1].",
+    "published_date": "2024/05/01",
+    "raw": {
+      "title": "Metformin boosts recovery in a pilot trial",
+      "authors": [
+        "Alice Smith",
+        "Bob Lee"
+      ],
+      "journal": "Journal of Tests",
+      "year": "2024",
+      "published_date": "2024/05/01",
+      "doi": "10.1234/jot.2024.001",
+      "url": "https://example.org/articles/1234",
+      "title_ld": "Metformin boosts recovery in a pilot trial",
+      "authors_ld": [
+        "Alice Smith",
+        "Bob Lee"
+      ],
+      "year_ld": "2024",
+      "journal_ld": "Journal of Tests",
+      "doi_ld": "10.1234/jot.2024.001",
+      "h1": "Metformin boosts recovery in a pilot trial",
+      "title_tag": "Metformin boosts recovery in a pilot trial | Journal of Tests",
+      "abstract": "Metformin (MF) improved recovery by 25% after treatment for 24 h at 37 C^{1}^. We observed a significant increase in the recovery rate (p < 0.05) [1]."
+    }
+  },
+  "metadata_conflicts": [],
+  "page_state": "complete",
+  "page_state_reason": "ok",
+  "sources": [
+    {
+      "source_id": "S1",
+      "capture": {
+        "source_id": "S1",
+        "requested_url": "https://example.org/articles/1234",
+        "final_url": "https://example.org/articles/1234",
+        "route": "snapshot-file",
+        "http_status": null,
+        "fetched_at": "2026-12-19T00:54:09Z",
+        "html_file": "/tmp/exaac/sources/S1.html",
+        "html_sha256": "fbdc4b3e29bece41faee6d24554f8ad43c83fce52ab97c86bed6acee1e79f903",
+        "html_bytes": 2843,
+        "title": "Metformin boosts recovery in a pilot trial | Journal of Tests",
+        "access_hints": {},
+        "snapshot": "outputs/examples/synthetic_case/input/article.html",
+        "snapshot_unchanged": true,
+        "errors": [],
+        "notes": [],
+        "browser": null
+      },
+      "status": "extracted",
+      "blocks": 15,
+      "page_state": "complete",
+      "page_state_reason": "ok",
+      "metadata": {
+        "title": "Metformin boosts recovery in a pilot trial",
+        "authors": [
+          "Alice Smith",
+          "Bob Lee"
+        ],
+        "journal": "Journal of Tests",
+        "year": "2024",
+        "doi": "10.1234/jot.2024.001",
+        "volume": "",
+        "pages": "",
+        "license": "",
+        "url": "https://example.org/articles/1234",
+        "abstract": "Metformin (MF) improved recovery by 25% after treatment for 24 h at 37 C^{1}^. We observed a significant increase in the recovery rate (p < 0.05) [1].",
+        "published_date": "2024/05/01",
+        "raw": {
+          "title": "Metformin boosts recovery in a pilot trial",
+          "authors": [
+            "Alice Smith",
+            "Bob Lee"
+          ],
+          "journal": "Journal of Tests",
+          "year": "2024",
+          "published_date": "2024/05/01",
+          "doi": "10.1234/jot.2024.001",
+          "url": "https://example.org/articles/1234",
+          "title_ld": "Metformin boosts recovery in a pilot trial",
+          "authors_ld": [
+            "Alice Smith",
+            "Bob Lee"
+          ],
+          "year_ld": "2024",
+          "journal_ld": "Journal of Tests",
+          "doi_ld": "10.1234/jot.2024.001",
+          "h1": "Metformin boosts recovery in a pilot trial",
+          "title_tag": "Metformin boosts recovery in a pilot trial | Journal of Tests",
+          "abstract": "Metformin (MF) improved recovery by 25% after treatment for 24 h at 37 C^{1}^. We observed a significant increase in the recovery rate (p < 0.05) [1]."
+        }
+      },
+      "html_sha256": "fbdc4b3e29bece41faee6d24554f8ad43c83fce52ab97c86bed6acee1e79f903",
+      "is_xml": false
+    }
+  ],
+  "counts": {
+    "blocks": 15,
+    "translatable": 11,
+    "headings": 5,
+    "paragraphs": 4,
+    "figure_captions": 1,
+    "table_captions": 1,
+    "tables": 1,
+    "equations": 0,
+    "list_items": 0,
+    "footnotes": 0,
+    "references": 3,
+    "quotes": 0
+  },
+  "blocks": [
+    {
+      "block_id": "S1-h001",
+      "source_id": "S1",
+      "order": 1,
+      "kind": "heading",
+      "text": "Metformin boosts recovery in a pilot trial",
+      "section": "Metformin boosts recovery in a pilot trial",
+      "translatable": true,
+      "level": 1,
+      "text_sha256": "8b7969c3992cc3fd3cff3ee55c66dc8cdae4650700f5da1141f64c1605816404",
+      "locator": {
+        "dom_path": "article > h1[1]",
+        "tag": "h1",
+        "element_id": "",
+        "element_class": "",
+        "html_sha256": "fbdc4b3e29bece41faee6d24554f8ad43c83fce52ab97c86bed6acee1e79f903"
+      },
+      "translation": "二甲双胍促进试点试验中的恢复",
+      "translation_sha256": "322e182db1579c00a319a9a0568277c91148ce28cab3e904f849427e8500d603"
+    },
+    {
+      "block_id": "S1-h002",
+      "source_id": "S1",
+      "order": 2,
+      "kind": "heading",
+      "text": "Abstract",
+      "section": "Metformin boosts recovery in a pilot trial > Abstract",
+      "translatable": true,
+      "level": 2,
+      "text_sha256": "d21b4a64a2d8656a0fdf7ab2e89a49164ac504686cfa2a3d442e87c209286330",
+      "locator": {
+        "dom_path": "article > section[1] > h2[1]",
+        "tag": "h2",
+        "element_id": "",
+        "element_class": "",
+        "html_sha256": "fbdc4b3e29bece41faee6d24554f8ad43c83fce52ab97c86bed6acee1e79f903"
+      },
+      "translation": "摘要",
+      "translation_sha256": "21c04b2eeeb431f7722c4c144f95567e3bae94de9c743472072c84745d24367a"
+    },
+    {
+      "block_id": "S1-p001",
+      "source_id": "S1",
+      "order": 3,
+      "kind": "paragraph",
+      "text": "Metformin (MF) improved recovery by 25% after treatment for 24 h at 37 C^{1}^. We observed a significant increase in the recovery rate (p < 0.05) [1].",
+      "section": "Metformin boosts recovery in a pilot trial > Abstract",
+      "translatable": true,
+      "level": null,
+      "text_sha256": "c81ea25f50723ca802a7bf1576fae5f816109c8d7a039ea21964a49eaaf23fb1",
+      "locator": {
+        "dom_path": "article > section[1] > p[1]",
+        "tag": "p",
+        "element_id": "",
+        "element_class": "",
+        "html_sha256": "fbdc4b3e29bece41faee6d24554f8ad43c83fce52ab97c86bed6acee1e79f903"
+      },
+      "translation": "二甲双胍（metformin, MF）在 37 C 下处理 24 h 后将恢复率提高了 25%^{1}^。我们观察到恢复率显著升高（p < 0.05）[1]。",
+      "translation_sha256": "292b1adb546256f4d928200155dc22f088e1111bcd50902455039f5292bbe529"
+    },
+    {
+      "block_id": "S1-h003",
+      "source_id": "S1",
+      "order": 4,
+      "kind": "heading",
+      "text": "Introduction",
+      "section": "Metformin boosts recovery in a pilot trial > Introduction",
+      "translatable": true,
+      "level": 2,
+      "text_sha256": "b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
+      "locator": {
+        "dom_path": "article > section[2] > h2[1]",
+        "tag": "h2",
+        "element_id": "",
+        "element_class": "",
+        "html_sha256": "fbdc4b3e29bece41faee6d24554f8ad43c83fce52ab97c86bed6acee1e79f903"
+      },
+      "translation": "引言",
+      "translation_sha256": "ef6fba91718f20ee18db5a1fea02f670e9781fb4534bf9f2b2409266e0316dfd"
+    },
+    {
+      "block_id": "S1-p002",
+      "source_id": "S1",
+      "order": 5,
+      "kind": "paragraph",
+      "text": "Prior work showed that H~{2}~O~{2}~ stress reduces cell survival [2]. The concentration ranged from 5 mM to 10 mM and the half-life was 2.5 h.",
+      "section": "Metformin boosts recovery in a pilot trial > Introduction",
+      "translatable": true,
+      "level": null,
+      "text_sha256": "2a5efd0b6dcc874ceb7be36f3415afe03efea44efa05e4b8cd19bb555abde567",
+      "locator": {
+        "dom_path": "article > section[2] > p[1]",
+        "tag": "p",
+        "element_id": "",
+        "element_class": "",
+        "html_sha256": "fbdc4b3e29bece41faee6d24554f8ad43c83fce52ab97c86bed6acee1e79f903"
+      },
+      "translation": "先前研究表明，H~{2}~O~{2}~ 应激会降低细胞存活率 [2]。浓度范围为 5 mM 至 10 mM，半衰期为 2.5 h。",
+      "translation_sha256": "adcda054858566751c7930fcb8a1416a1f771207d8753bb1771e7e240adb1422"
+    },
+    {
+      "block_id": "S1-h004",
+      "source_id": "S1",
+      "order": 6,
+      "kind": "heading",
+      "text": "Methods",
+      "section": "Metformin boosts recovery in a pilot trial > Methods",
+      "translatable": true,
+      "level": 2,
+      "text_sha256": "8696622f344183c4f73993a175acb8daa6418a5cc29099e5d2d762cba2d6f7f2",
+      "locator": {
+        "dom_path": "article > section[3] > h2[1]",
+        "tag": "h2",
+        "element_id": "",
+        "element_class": "",
+        "html_sha256": "fbdc4b3e29bece41faee6d24554f8ad43c83fce52ab97c86bed6acee1e79f903"
+      },
+      "translation": "方法",
+      "translation_sha256": "22b9f0b66212809c3ad296601fe4e83e2af02aaa81ce8382de2ec55a2576cd88"
+    },
+    {
+      "block_id": "S1-p003",
+      "source_id": "S1",
+      "order": 7,
+      "kind": "paragraph",
+      "text": "Cells were treated with $C_6H_{12}O_6$ at 37 C in 5% CO~{2}~. The rate constant $k = \\frac{1}{t}$ was fitted for n = 3 replicates (Fig. 1).",
+      "section": "Metformin boosts recovery in a pilot trial > Methods",
+      "translatable": true,
+      "level": null,
+      "text_sha256": "a9544799009d51c9444c19398dac4c0485bc137dca70535c48770e5cc13b9dea",
+      "locator": {
+        "dom_path": "article > section[3] > p[1]",
+        "tag": "p",
+        "element_id": "",
+        "element_class": "",
+        "html_sha256": "fbdc4b3e29bece41faee6d24554f8ad43c83fce52ab97c86bed6acee1e79f903"
+      },
+      "translation": "细胞在 5% CO~{2}~ 条件下、37 C 用 $C_6H_{12}O_6$ 处理。对 n = 3 次重复拟合了速率常数 $k = \\frac{1}{t}$（图 1）。",
+      "translation_sha256": "19a9e0b7e2af1e143e11b98e86d52054fd67863d681286a388a4f7402ecf9c0c"
+    },
+    {
+      "block_id": "S1-fig001",
+      "source_id": "S1",
+      "order": 8,
+      "kind": "figure_caption",
+      "text": "Figure 1. Recovery rate over time after metformin (MF) treatment.",
+      "section": "Metformin boosts recovery in a pilot trial > Methods",
+      "translatable": true,
+      "level": null,
+      "text_sha256": "b1b781708dd3e4c5717cd7c081ca0c85c9641e8a06b4cae08ce0f08ee4f10c8c",
+      "locator": {
+        "dom_path": "article > section[3] > figure[1] > figcaption[1]",
+        "tag": "figcaption",
+        "element_id": "",
+        "element_class": "",
+        "html_sha256": "fbdc4b3e29bece41faee6d24554f8ad43c83fce52ab97c86bed6acee1e79f903"
+      },
+      "translation": "图 1. 二甲双胍（MF）处理后恢复率随时间的变化。",
+      "translation_sha256": "08e93c98474bf4d62596cb93e3012976e3260e0263a33137795abfaeb1916e01"
+    },
+    {
+      "block_id": "S1-tab001",
+      "source_id": "S1",
+      "order": 9,
+      "kind": "table_caption",
+      "text": "Table 1. Baseline characteristics of participants.",
+      "section": "Metformin boosts recovery in a pilot trial > Methods",
+      "translatable": true,
+      "level": null,
+      "text_sha256": "d6364a38e5131d1e72f3202956d3c7deb9ba06fcfabfe5009a077eb643f4d0bf",
+      "locator": {
+        "dom_path": "article > section[3] > table[1] > caption[1]",
+        "tag": "caption",
+        "element_id": "",
+        "element_class": "",
+        "html_sha256": "fbdc4b3e29bece41faee6d24554f8ad43c83fce52ab97c86bed6acee1e79f903"
+      },
+      "translation": "表 1. 参与者的基线特征。",
+      "translation_sha256": "eb50561169cfb8fc630186939df6cc9c2386aa622343c1ef44a606728f7a7557"
+    },
+    {
+      "block_id": "S1-tbl001",
+      "source_id": "S1",
+      "order": 10,
+      "kind": "table",
+      "text": "Group | n | Age\nControl | 30 | 45.2\nTreatment | 30 | 46.1",
+      "section": "Metformin boosts recovery in a pilot trial > Methods",
+      "translatable": false,
+      "level": null,
+      "text_sha256": "9841b4b10c7989073b81d94ba962a6bca497c8230eba66eaa51df77eb8461780",
+      "locator": {
+        "dom_path": "article > section[3] > table[1]",
+        "tag": "table",
+        "element_id": "",
+        "element_class": "",
+        "html_sha256": "fbdc4b3e29bece41faee6d24554f8ad43c83fce52ab97c86bed6acee1e79f903"
+      },
+      "rows": 3,
+      "translation": null,
+      "translation_sha256": null
+    },
+    {
+      "block_id": "S1-h005",
+      "source_id": "S1",
+      "order": 11,
+      "kind": "heading",
+      "text": "Results",
+      "section": "Metformin boosts recovery in a pilot trial > Results",
+      "translatable": true,
+      "level": 2,
+      "text_sha256": "219c4a6c86a716e99d5dc9611b61e584deb11b57e972d87d4b773387ebc3cadd",
+      "locator": {
+        "dom_path": "article > section[4] > h2[1]",
+        "tag": "h2",
+        "element_id": "",
+        "element_class": "",
+        "html_sha256": "fbdc4b3e29bece41faee6d24554f8ad43c83fce52ab97c86bed6acee1e79f903"
+      },
+      "translation": "结果",
+      "translation_sha256": "bb7ef73495dd8a74eead9a021f2739832271393fe393708fe5c50f995749649f"
+    },
+    {
+      "block_id": "S1-p004",
+      "source_id": "S1",
+      "order": 12,
+      "kind": "paragraph",
+      "text": "Recovery was 25% higher in the metformin (MF) group than in controls [1,2]. No adverse events were reported.",
+      "section": "Metformin boosts recovery in a pilot trial > Results",
+      "translatable": true,
+      "level": null,
+      "text_sha256": "6a83c2bef8e24f0cd98a39c935effb09bba471ce3b3170270978613ff9e3a3d0",
+      "locator": {
+        "dom_path": "article > section[4] > p[1]",
+        "tag": "p",
+        "element_id": "",
+        "element_class": "",
+        "html_sha256": "fbdc4b3e29bece41faee6d24554f8ad43c83fce52ab97c86bed6acee1e79f903"
+      },
+      "translation": "二甲双胍（MF）组的恢复率比对照组高 25% [1,2]。未报告不良事件。",
+      "translation_sha256": "616c3778b82a451f86af4ce2d4c8b844eacd98fcd1388675778f81a2257152c7"
+    },
+    {
+      "block_id": "S1-ref001",
+      "source_id": "S1",
+      "order": 13,
+      "kind": "reference",
+      "text": "References",
+      "section": "Metformin boosts recovery in a pilot trial > References",
+      "translatable": false,
+      "level": null,
+      "text_sha256": "69824d3b0e70ca6aaa0da1613b65fd914c442bf1f7ad1bb22bcdfbdfe1a05e39",
+      "locator": {
+        "dom_path": "article > section[5] > h2[1]",
+        "tag": "h2",
+        "element_id": "",
+        "element_class": "",
+        "html_sha256": "fbdc4b3e29bece41faee6d24554f8ad43c83fce52ab97c86bed6acee1e79f903"
+      },
+      "translation": null,
+      "translation_sha256": null
+    },
+    {
+      "block_id": "S1-ref002",
+      "source_id": "S1",
+      "order": 14,
+      "kind": "reference",
+      "text": "[1] Smith A. et al. Metformin study. J Test. 2020.",
+      "section": "Metformin boosts recovery in a pilot trial > References",
+      "translatable": false,
+      "level": null,
+      "text_sha256": "db89ecd84a03b3c4ce2d7f72cf3a060d5bd0c0a2818e9c78c4de0393668763b5",
+      "locator": {
+        "dom_path": "article > section[5] > ol[1] > li[1]",
+        "tag": "li",
+        "element_id": "",
+        "element_class": "",
+        "html_sha256": "fbdc4b3e29bece41faee6d24554f8ad43c83fce52ab97c86bed6acee1e79f903"
+      },
+      "translation": null,
+      "translation_sha256": null
+    },
+    {
+      "block_id": "S1-ref003",
+      "source_id": "S1",
+      "order": 15,
+      "kind": "reference",
+      "text": "[2] Lee B. et al. Oxidative stress. J Test. 2019.",
+      "section": "Metformin boosts recovery in a pilot trial > References",
+      "translatable": false,
+      "level": null,
+      "text_sha256": "a5ed77aae297ef9ba6099e484f3f3e281189b3ce131f201f762ae53b0b5542bd",
+      "locator": {
+        "dom_path": "article > section[5] > ol[1] > li[2]",
+        "tag": "li",
+        "element_id": "",
+        "element_class": "",
+        "html_sha256": "fbdc4b3e29bece41faee6d24554f8ad43c83fce52ab97c86bed6acee1e79f903"
+      },
+      "translation": null,
+      "translation_sha256": null
+    }
+  ],
+  "warnings": []
+}

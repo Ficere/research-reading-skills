@@ -1,0 +1,30 @@
+{
+ "case_id": "EXAMPLE-aac59bef",
+ "target_language": "zh-CN",
+ "entries": [
+  {
+   "source": "Metformin",
+   "target": "二甲双胍",
+   "required": true,
+   "aliases": [],
+   "category": "case-glossary",
+   "first_block": "S1-h001",
+   "definition_block": null,
+   "notes": null
+  },
+  {
+   "source": "MF",
+   "target": "MF",
+   "required": true,
+   "aliases": [
+    "metformin"
+   ],
+   "category": "case-glossary",
+   "first_block": "S1-p001",
+   "definition_block": null,
+   "notes": null
+  }
+ ],
+ "glossary_count": 2,
+ "note": "Copy to terminology.json, fill target translations, keep required flags. The validator enforces every required entry that appears in source blocks."
+}

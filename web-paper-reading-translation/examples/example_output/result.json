@@ -1,0 +1,138 @@
+{
+  "case_id": "EXAMPLE-aac59bef",
+  "status": "ok",
+  "generated_at": "2026-12-19T00:54:16Z",
+  "summary": {
+    "page_state": "complete",
+    "metadata_title": "Metformin boosts recovery in a pilot trial",
+    "authors": [
+      "Alice Smith",
+      "Bob Lee"
+    ],
+    "journal": "Journal of Tests",
+    "year": "2024",
+    "doi": "10.1234/jot.2024.001",
+    "blocks": 15,
+    "translatable": 11,
+    "translated": 11,
+    "headings": 5,
+    "paragraphs": 4,
+    "figure_captions": 1,
+    "table_captions": 1,
+    "references": 3,
+    "terminology_entries": 2,
+    "validation_errors": 0,
+    "validation_warnings": 0,
+    "issues": 0
+  },
+  "outputs": {
+    "clean_article": "clean_article.md",
+    "translation": "translation.md",
+    "bilingual": "bilingual.md",
+    "terminology": "terminology.json",
+    "blocks": "article_structure.json",
+    "trace": "trace.json",
+    "report": "reading_report.md"
+  },
+  "source": {
+    "page_state": "complete",
+    "page_state_reason": "ok",
+    "sources": [
+      {
+        "source_id": "S1",
+        "requested_url": "https://example.org/articles/1234",
+        "final_url": "https://example.org/articles/1234",
+        "route": "snapshot-file",
+        "http_status": null,
+        "fetched_at": "2026-12-19T00:54:09Z",
+        "html_sha256": "fbdc4b3e29bece41faee6d24554f8ad43c83fce52ab97c86bed6acee1e79f903",
+        "access_hints": {}
+      }
+    ]
+  },
+  "metadata": {
+    "title": "Metformin boosts recovery in a pilot trial",
+    "authors": [
+      "Alice Smith",
+      "Bob Lee"
+    ],
+    "journal": "Journal of Tests",
+    "year": "2024",
+    "doi": "10.1234/jot.2024.001",
+    "volume": "",
+    "pages": "",
+    "license": "",
+    "url": "https://example.org/articles/1234",
+    "abstract": "Metformin (MF) improved recovery by 25% after treatment for 24 h at 37 C^{1}^. We observed a significant increase in the recovery rate (p < 0.05) [1].",
+    "published_date": "2024/05/01",
+    "raw": {
+      "title": "Metformin boosts recovery in a pilot trial",
+      "authors": [
+        "Alice Smith",
+        "Bob Lee"
+      ],
+      "journal": "Journal of Tests",
+      "year": "2024",
+      "published_date": "2024/05/01",
+      "doi": "10.1234/jot.2024.001",
+      "url": "https://example.org/articles/1234",
+      "title_ld": "Metformin boosts recovery in a pilot trial",
+      "authors_ld": [
+        "Alice Smith",
+        "Bob Lee"
+      ],
+      "year_ld": "2024",
+      "journal_ld": "Journal of Tests",
+      "doi_ld": "10.1234/jot.2024.001",
+      "h1": "Metformin boosts recovery in a pilot trial",
+      "title_tag": "Metformin boosts recovery in a pilot trial | Journal of Tests",
+      "abstract": "Metformin (MF) improved recovery by 25% after treatment for 24 h at 37 C^{1}^. We observed a significant increase in the recovery rate (p < 0.05) [1]."
+    }
+  },
+  "metadata_conflicts": [],
+  "counts": {
+    "blocks": 15,
+    "translatable": 11,
+    "headings": 5,
+    "paragraphs": 4,
+    "figure_captions": 1,
+    "table_captions": 1,
+    "tables": 1,
+    "equations": 0,
+    "list_items": 0,
+    "footnotes": 0,
+    "references": 3,
+    "quotes": 0
+  },
+  "translation": "translation.md",
+  "terminology": "terminology.json",
+  "issues": [],
+  "limitations": [
+    "Translation is produced by the agent (LLM) from the extracted source blocks; automatic checks verify coverage, protected tokens (math/numbers/citations/URLs), terminology and length, not semantic nuance.",
+    "Source anchors are DOM locators (dom_path/id/class + source HTML sha256) because HTML has no page numbers; if a PDF/print version is provided separately, use pdf-text-tool and the same block protocol."
+  ],
+  "sources": {
+    "input_dir": "outputs/examples/synthetic_case/input",
+    "case_json": "outputs/examples/synthetic_case/input/case.json",
+    "task_md": "outputs/examples/synthetic_case/input/task.md"
+  },
+  "run": {
+    "skill": "web-paper-reading-translation",
+    "skill_version": "1.0.0",
+    "work_dir": "/tmp/exaac",
+    "generated_at": "2026-12-19T00:54:16Z",
+    "python": "3.14.6",
+    "validation": [
+      "blocks: 15 total / 11 translatable / 11 translated",
+      "terminology: 2 entries (2 required with target), 7 occurrences checked, 0 violations",
+      "protected tokens: math 0, numbers 0, citations 0, URLs/DOIs 0 mismatches",
+      "target_language: zh-CN (cjk_target=True)",
+      "page_state: complete"
+    ]
+  },
+  "clean_article": "clean_article.md",
+  "bilingual": "bilingual.md",
+  "blocks": "article_structure.json",
+  "trace": "trace.json",
+  "report": "reading_report.md"
+}

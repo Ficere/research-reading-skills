@@ -1,0 +1,54 @@
+{
+  "skill": "web-paper-reading-translation",
+  "skill_version": "1.0.0",
+  "case_id": "EXAMPLE-aac59bef",
+  "status": "ok",
+  "generated_at": "2026-12-19T00:54:16Z",
+  "python": "3.14.6",
+  "target_language": "zh-CN",
+  "page_state": "complete",
+  "sources": [
+    {
+      "source_id": "S1",
+      "route": "snapshot-file",
+      "http_status": null,
+      "html_sha256": "fbdc4b3e29bece41faee6d24554f8ad43c83fce52ab97c86bed6acee1e79f903",
+      "page_state": "complete"
+    }
+  ],
+  "translation_file": "/tmp/exaac/translations.jsonl",
+  "terminology_file": "/tmp/exaac/terminology.json",
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "checks": [
+      "blocks: 15 total / 11 translatable / 11 translated",
+      "terminology: 2 entries (2 required with target), 7 occurrences checked, 0 violations",
+      "protected tokens: math 0, numbers 0, citations 0, URLs/DOIs 0 mismatches",
+      "target_language: zh-CN (cjk_target=True)",
+      "page_state: complete"
+    ],
+    "blocks_total": 15,
+    "translatable": 11,
+    "translated": 11,
+    "page_state": "complete",
+    "target_language": "zh-CN",
+    "terminology_entries": 2,
+    "counts": {
+      "math": 0,
+      "numbers": 0,
+      "citations": 0,
+      "urls": 0,
+      "terms_required": 2,
+      "terms_missing_target": 0,
+      "term_occurrences": 7,
+      "term_violations": 0
+    },
+    "source_file": "/tmp/exaac/translations.jsonl"
+  },
+  "limitations": [
+    "Translation is produced by the agent (LLM) from the extracted source blocks; automatic checks verify coverage, protected tokens (math/numbers/citations/URLs), terminology and length, not semantic nuance.",
+    "Source anchors are DOM locators (dom_path/id/class + source HTML sha256) because HTML has no page numbers; if a PDF/print version is provided separately, use pdf-text-tool and the same block protocol."
+  ],
+  "trace_events": 20
+}

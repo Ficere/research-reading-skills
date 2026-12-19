@@ -1,0 +1,20 @@
+{
+  "case_id": "EXAMPLE-aac59bef",
+  "target_language": "zh-CN",
+  "glossary": [
+    {"source": "Metformin", "target": "二甲双胍", "required": true},
+    {"source": "MF", "target": "MF", "required": true, "aliases": ["metformin"]}
+  ],
+  "sources": [
+    {"id": "S1", "url": "https://example.org/articles/1234", "path": "article.html"}
+  ],
+  "output_contract": {
+    "clean_article": "clean_article.md",
+    "translation": "translation.md",
+    "bilingual": "bilingual.md",
+    "terminology": "terminology.json",
+    "blocks": "article_structure.json",
+    "trace": "trace.jsonl",
+    "report": "reading_report.md"
+  }
+}
