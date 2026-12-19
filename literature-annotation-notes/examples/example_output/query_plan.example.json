@@ -1,0 +1,8 @@
+{"questions": [
+  {"id": "Q1", "concepts": [{"name": "recovery result", "variants": ["recovery", "25%", "result"]},
+                             {"name": "metformin", "variants": ["metformin", "AMPK", "二甲双胍"]}],
+   "required_aspects": ["25%", "metformin"]},
+  {"id": "Q2", "concepts": [{"name": "protocol", "variants": ["protocol", "incubate", "30 minutes", "孵育"]}],
+   "required_aspects": ["incubation", "30 minutes"]},
+  {"id": "Q3", "concepts": [{"name": "anything", "variants": ["recovery", "protocol"]}]}
+]}

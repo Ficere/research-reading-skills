@@ -1,0 +1,643 @@
+{
+  "case_id": "EXAMPLE-c050aaed",
+  "generated_at": "2026-12-19T01:01:42Z",
+  "stats": {
+    "notes": 5,
+    "pairs_scored": 10,
+    "links": 2,
+    "candidate_links": 8,
+    "explicit_links": 1,
+    "auto_links": 1,
+    "by_signal_type": {
+      "shared_tag": 1,
+      "same_work": 2,
+      "shared_author": 2,
+      "same_project": 2
+    },
+    "unresolved_explicit_links": 0,
+    "tags_indexed": 12,
+    "entities_indexed": 5,
+    "authors_indexed": 2,
+    "projects_indexed": 1,
+    "links_blocked_as_candidates": 8
+  },
+  "policy": {
+    "min_condition": "specific combination: shared tag/entity/work plus a second signal; single shared term or same project alone is only a candidate",
+    "candidates_are_not_links": true
+  },
+  "links": [
+    {
+      "from": "N001",
+      "to": "N005",
+      "signals": [
+        {
+          "type": "shared_tag",
+          "values": [
+            "recovery"
+          ],
+          "weight": 0.35
+        },
+        {
+          "type": "same_work",
+          "values": [
+            "W002"
+          ],
+          "weight": 0.25
+        },
+        {
+          "type": "shared_author",
+          "values": [
+            "d. reader",
+            "reader"
+          ],
+          "weight": 0.15
+        },
+        {
+          "type": "same_project",
+          "values": [
+            "prj-ex"
+          ],
+          "weight": 0.1
+        }
+      ],
+      "signal_types": [
+        "shared_tag",
+        "same_work",
+        "shared_author",
+        "same_project"
+      ],
+      "weight": 0.85,
+      "explanation": "shared_tag=recovery; same_work=W002; shared_author=d. reader,reader; same_project=prj-ex",
+      "explicit": false,
+      "explicit_basis": [],
+      "explicit_types": [],
+      "strong_signals": 2,
+      "support_signals": 2,
+      "link_id": "L001"
+    },
+    {
+      "from": "N001",
+      "to": "N002",
+      "signals": [
+        {
+          "type": "same_work",
+          "values": [
+            "W002"
+          ],
+          "weight": 0.25
+        },
+        {
+          "type": "shared_author",
+          "values": [
+            "d. reader",
+            "reader"
+          ],
+          "weight": 0.15
+        },
+        {
+          "type": "same_project",
+          "values": [
+            "prj-ex"
+          ],
+          "weight": 0.1
+        }
+      ],
+      "signal_types": [
+        "same_work",
+        "shared_author",
+        "same_project"
+      ],
+      "weight": 0.5,
+      "explanation": "explicit[explicit_plan_link] basis=同一篇剪藏中的同一实验：结果与可复用方法相呼应; same_work=W002; shared_author=d. reader,reader; same_project=prj-ex",
+      "explicit": true,
+      "explicit_basis": [
+        "同一篇剪藏中的同一实验：结果与可复用方法相呼应"
+      ],
+      "explicit_types": [
+        "explicit_plan_link"
+      ],
+      "strong_signals": 1,
+      "support_signals": 2,
+      "link_id": "L002"
+    }
+  ],
+  "candidate_links": [
+    {
+      "from": "N001",
+      "to": "N003",
+      "signals": [
+        {
+          "type": "same_work",
+          "values": [
+            "W002"
+          ],
+          "weight": 0.25
+        },
+        {
+          "type": "shared_author",
+          "values": [
+            "d. reader",
+            "reader"
+          ],
+          "weight": 0.15
+        },
+        {
+          "type": "same_project",
+          "values": [
+            "prj-ex"
+          ],
+          "weight": 0.1
+        }
+      ],
+      "signal_types": [
+        "same_work",
+        "shared_author",
+        "same_project"
+      ],
+      "weight": 0.5,
+      "reason": "combination_below_link_rule",
+      "explanation": "same_work=W002; shared_author=d. reader,reader; same_project=prj-ex",
+      "candidate_id": "C001"
+    },
+    {
+      "from": "N001",
+      "to": "N004",
+      "signals": [
+        {
+          "type": "same_work",
+          "values": [
+            "W002"
+          ],
+          "weight": 0.25
+        },
+        {
+          "type": "shared_author",
+          "values": [
+            "d. reader",
+            "reader"
+          ],
+          "weight": 0.15
+        },
+        {
+          "type": "same_project",
+          "values": [
+            "prj-ex"
+          ],
+          "weight": 0.1
+        }
+      ],
+      "signal_types": [
+        "same_work",
+        "shared_author",
+        "same_project"
+      ],
+      "weight": 0.5,
+      "reason": "combination_below_link_rule",
+      "explanation": "same_work=W002; shared_author=d. reader,reader; same_project=prj-ex",
+      "candidate_id": "C002"
+    },
+    {
+      "from": "N002",
+      "to": "N003",
+      "signals": [
+        {
+          "type": "same_work",
+          "values": [
+            "W002"
+          ],
+          "weight": 0.25
+        },
+        {
+          "type": "shared_author",
+          "values": [
+            "d. reader",
+            "reader"
+          ],
+          "weight": 0.15
+        },
+        {
+          "type": "same_project",
+          "values": [
+            "prj-ex"
+          ],
+          "weight": 0.1
+        }
+      ],
+      "signal_types": [
+        "same_work",
+        "shared_author",
+        "same_project"
+      ],
+      "weight": 0.5,
+      "reason": "combination_below_link_rule",
+      "explanation": "same_work=W002; shared_author=d. reader,reader; same_project=prj-ex",
+      "candidate_id": "C003"
+    },
+    {
+      "from": "N002",
+      "to": "N004",
+      "signals": [
+        {
+          "type": "same_work",
+          "values": [
+            "W002"
+          ],
+          "weight": 0.25
+        },
+        {
+          "type": "shared_author",
+          "values": [
+            "d. reader",
+            "reader"
+          ],
+          "weight": 0.15
+        },
+        {
+          "type": "same_project",
+          "values": [
+            "prj-ex"
+          ],
+          "weight": 0.1
+        }
+      ],
+      "signal_types": [
+        "same_work",
+        "shared_author",
+        "same_project"
+      ],
+      "weight": 0.5,
+      "reason": "combination_below_link_rule",
+      "explanation": "same_work=W002; shared_author=d. reader,reader; same_project=prj-ex",
+      "candidate_id": "C004"
+    },
+    {
+      "from": "N002",
+      "to": "N005",
+      "signals": [
+        {
+          "type": "same_work",
+          "values": [
+            "W002"
+          ],
+          "weight": 0.25
+        },
+        {
+          "type": "shared_author",
+          "values": [
+            "d. reader",
+            "reader"
+          ],
+          "weight": 0.15
+        },
+        {
+          "type": "same_project",
+          "values": [
+            "prj-ex"
+          ],
+          "weight": 0.1
+        }
+      ],
+      "signal_types": [
+        "same_work",
+        "shared_author",
+        "same_project"
+      ],
+      "weight": 0.5,
+      "reason": "combination_below_link_rule",
+      "explanation": "same_work=W002; shared_author=d. reader,reader; same_project=prj-ex",
+      "candidate_id": "C005"
+    },
+    {
+      "from": "N003",
+      "to": "N004",
+      "signals": [
+        {
+          "type": "same_work",
+          "values": [
+            "W002"
+          ],
+          "weight": 0.25
+        },
+        {
+          "type": "shared_author",
+          "values": [
+            "d. reader",
+            "reader"
+          ],
+          "weight": 0.15
+        },
+        {
+          "type": "same_project",
+          "values": [
+            "prj-ex"
+          ],
+          "weight": 0.1
+        }
+      ],
+      "signal_types": [
+        "same_work",
+        "shared_author",
+        "same_project"
+      ],
+      "weight": 0.5,
+      "reason": "combination_below_link_rule",
+      "explanation": "same_work=W002; shared_author=d. reader,reader; same_project=prj-ex",
+      "candidate_id": "C006"
+    },
+    {
+      "from": "N003",
+      "to": "N005",
+      "signals": [
+        {
+          "type": "same_work",
+          "values": [
+            "W002"
+          ],
+          "weight": 0.25
+        },
+        {
+          "type": "shared_author",
+          "values": [
+            "d. reader",
+            "reader"
+          ],
+          "weight": 0.15
+        },
+        {
+          "type": "same_project",
+          "values": [
+            "prj-ex"
+          ],
+          "weight": 0.1
+        }
+      ],
+      "signal_types": [
+        "same_work",
+        "shared_author",
+        "same_project"
+      ],
+      "weight": 0.5,
+      "reason": "combination_below_link_rule",
+      "explanation": "same_work=W002; shared_author=d. reader,reader; same_project=prj-ex",
+      "candidate_id": "C007"
+    },
+    {
+      "from": "N004",
+      "to": "N005",
+      "signals": [
+        {
+          "type": "same_work",
+          "values": [
+            "W002"
+          ],
+          "weight": 0.25
+        },
+        {
+          "type": "shared_author",
+          "values": [
+            "d. reader",
+            "reader"
+          ],
+          "weight": 0.15
+        },
+        {
+          "type": "same_project",
+          "values": [
+            "prj-ex"
+          ],
+          "weight": 0.1
+        }
+      ],
+      "signal_types": [
+        "same_work",
+        "shared_author",
+        "same_project"
+      ],
+      "weight": 0.5,
+      "reason": "combination_below_link_rule",
+      "explanation": "same_work=W002; shared_author=d. reader,reader; same_project=prj-ex",
+      "candidate_id": "C008"
+    }
+  ],
+  "note_document_links": [
+    {
+      "note_id": "N001",
+      "doc_id": "D002",
+      "path": "clipping.html",
+      "work_id": "W002",
+      "canonical_doc_id": "D002",
+      "version": null,
+      "role": "canonical",
+      "independent": true,
+      "annotation_ids": [
+        "A001"
+      ],
+      "basis": [
+        "source_annotation",
+        "doc_id"
+      ],
+      "anchor": {
+        "block_id": "D002:b0002",
+        "section": "Lab blog: recovery pilot",
+        "page": null,
+        "char_start": 14,
+        "char_end": 55,
+        "match": "verbatim",
+        "overlap": null,
+        "rect": null
+      }
+    },
+    {
+      "note_id": "N002",
+      "doc_id": "D002",
+      "path": "clipping.html",
+      "work_id": "W002",
+      "canonical_doc_id": "D002",
+      "version": null,
+      "role": "canonical",
+      "independent": true,
+      "annotation_ids": [
+        "A003"
+      ],
+      "basis": [
+        "source_annotation",
+        "doc_id"
+      ],
+      "anchor": {
+        "block_id": "D002:b0004",
+        "section": "Lab blog: recovery pilot",
+        "page": null,
+        "char_start": 15,
+        "char_end": 49,
+        "match": "verbatim",
+        "overlap": null,
+        "rect": null
+      }
+    },
+    {
+      "note_id": "N003",
+      "doc_id": "D002",
+      "path": "clipping.html",
+      "work_id": "W002",
+      "canonical_doc_id": "D002",
+      "version": null,
+      "role": "canonical",
+      "independent": true,
+      "annotation_ids": [
+        "A002"
+      ],
+      "basis": [
+        "source_annotation",
+        "doc_id"
+      ],
+      "anchor": {
+        "block_id": "D002:b0003",
+        "section": "Lab blog: recovery pilot",
+        "page": null,
+        "char_start": 12,
+        "char_end": 52,
+        "match": "verbatim",
+        "overlap": null,
+        "rect": null
+      }
+    },
+    {
+      "note_id": "N004",
+      "doc_id": "D002",
+      "path": "clipping.html",
+      "work_id": "W002",
+      "canonical_doc_id": "D002",
+      "version": null,
+      "role": "canonical",
+      "independent": true,
+      "annotation_ids": [
+        "A004"
+      ],
+      "basis": [
+        "source_annotation",
+        "doc_id"
+      ],
+      "anchor": {
+        "block_id": "D002:b0002",
+        "section": "Lab blog: recovery pilot",
+        "page": null,
+        "char_start": 14,
+        "char_end": 55,
+        "match": "verbatim",
+        "overlap": null,
+        "rect": null
+      }
+    },
+    {
+      "note_id": "N005",
+      "doc_id": "D002",
+      "path": "clipping.html",
+      "work_id": "W002",
+      "canonical_doc_id": "D002",
+      "version": null,
+      "role": "canonical",
+      "independent": true,
+      "annotation_ids": [
+        "A005"
+      ],
+      "basis": [
+        "source_annotation",
+        "doc_id"
+      ],
+      "anchor": {
+        "block_id": "D002:b0005",
+        "section": "Lab blog: recovery pilot",
+        "page": null,
+        "char_start": 9,
+        "char_end": 61,
+        "match": "verbatim",
+        "overlap": null,
+        "rect": null
+      }
+    }
+  ],
+  "indexes": {
+    "tags": {
+      "recovery": [
+        "N001",
+        "N005"
+      ],
+      "result": [
+        "N001"
+      ],
+      "protocol": [
+        "N002"
+      ],
+      "incubation": [
+        "N002"
+      ],
+      "ampk": [
+        "N003"
+      ],
+      "metformin": [
+        "N003"
+      ],
+      "verify": [
+        "N004"
+      ],
+      "plate": [
+        "N005"
+      ],
+      "reader": [
+        "N005"
+      ],
+      "readout": [
+        "N005"
+      ],
+      "clipping": [
+        "N005"
+      ],
+      "example": [
+        "N005"
+      ]
+    },
+    "entities": {
+      "recovery": [
+        "N001"
+      ],
+      "incubation": [
+        "N002"
+      ],
+      "ampk": [
+        "N003"
+      ],
+      "metformin": [
+        "N003"
+      ],
+      "od450": [
+        "N005"
+      ]
+    },
+    "authors": {
+      "d. reader": [
+        "N001",
+        "N002",
+        "N003",
+        "N004",
+        "N005"
+      ],
+      "reader": [
+        "N001",
+        "N002",
+        "N003",
+        "N004",
+        "N005"
+      ]
+    },
+    "projects": {
+      "PRJ-EX": [
+        "N001",
+        "N002",
+        "N003",
+        "N004",
+        "N005"
+      ]
+    }
+  },
+  "unresolved_explicit_links": []
+}

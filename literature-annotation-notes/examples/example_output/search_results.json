@@ -1,0 +1,747 @@
+{
+  "case_id": "EXAMPLE-c050aaed",
+  "generated_at": "2026-12-19T01:01:49Z",
+  "status": "ok",
+  "questions": [
+    {
+      "id": "Q1",
+      "question": "Which annotations discuss the recovery result or metformin?",
+      "status": "answered",
+      "reason": "hits_found",
+      "answer": "关于恢复结果：批注 N001 记录恢复率提高 25%；N003 提供背景（metformin 激活肝细胞 AMPK）。",
+      "claims": [
+        {
+          "text": "Recovery improved by 25% after treatment.",
+          "hit_ids": [
+            "Q1-H2"
+          ],
+          "auto": false
+        },
+        {
+          "text": "Metformin activates AMPK in liver cells.",
+          "hit_ids": [
+            "Q1-H1"
+          ],
+          "auto": false
+        }
+      ],
+      "auto_generated": false,
+      "filters": {},
+      "filter_audit": {
+        "filters": {},
+        "total_candidates": 5,
+        "passed": 5,
+        "excluded_count": 0,
+        "excluded": [],
+        "excluded_by_reason": {}
+      },
+      "filter_blockers": {},
+      "coverage": {
+        "concepts_total": 2,
+        "concepts_matched_in_hits": [
+          "metformin",
+          "recovery result"
+        ],
+        "required_aspects": [
+          {
+            "aspect": "25%",
+            "covered_ratio": 1.0,
+            "matched_terms": [
+              "25"
+            ],
+            "evidence_hits": [
+              "Q1-H2",
+              "Q1-H3"
+            ]
+          },
+          {
+            "aspect": "metformin",
+            "covered_ratio": 1.0,
+            "matched_terms": [
+              "metformin"
+            ],
+            "evidence_hits": [
+              "Q1-H1"
+            ]
+          }
+        ],
+        "missing_aspects": []
+      },
+      "independent_evidence": {
+        "distinct_works": [
+          "W002"
+        ],
+        "count": 1,
+        "documents": [
+          "D002"
+        ]
+      },
+      "recall": {
+        "notes_passed_filters": 5,
+        "notes_with_annotations": 5,
+        "documents_without_annotations": [
+          {
+            "doc_id": "D001",
+            "path": "annotations_export.json",
+            "status": "indexed",
+            "reason": "no_annotations_extracted"
+          }
+        ],
+        "low_confidence_hits": 0,
+        "ocr_derived_hits": 0
+      },
+      "hits": [
+        {
+          "hit_id": "Q1-H1",
+          "rank": 1,
+          "note_id": "N003",
+          "note_type": "context",
+          "summary": "背景：metformin 在肝细胞中激活 AMPK。",
+          "claims": [
+            {
+              "text": "Metformin activates AMPK in liver cells.",
+              "annotation_ids": [
+                "A002"
+              ]
+            }
+          ],
+          "excerpt": "Metformin activates AMPK in liver cells.",
+          "excerpt_source": "annotation_quote",
+          "annotation_ids": [
+            "A002"
+          ],
+          "annotations": [
+            {
+              "annotation_id": "A002",
+              "page": null,
+              "block_id": "D002:b0003",
+              "section": "Lab blog: recovery pilot",
+              "char_start": 12,
+              "char_end": 52,
+              "match": "verbatim",
+              "rect": null,
+              "type": "highlight",
+              "color": "pink",
+              "color_meaning": "important context",
+              "quote": "Metformin activates AMPK in liver cells.",
+              "comment": "background context",
+              "ocr_derived": false
+            }
+          ],
+          "tags": [
+            "AMPK",
+            "metformin"
+          ],
+          "entities": [
+            "AMPK",
+            "Metformin"
+          ],
+          "doc_id": "D002",
+          "path": "clipping.html",
+          "title": "Web clipping example",
+          "sha256": "f01cb741c620853e0ac08fa9bb15428d2d1398ddfcd8ddab60383222c59ea681",
+          "work_id": "W002",
+          "canonical_doc_id": "D002",
+          "version": null,
+          "role": "canonical",
+          "independent": true,
+          "evidence_group": "W002",
+          "page": null,
+          "sections": [
+            "Lab blog: recovery pilot"
+          ],
+          "block_ids": [
+            "D002:b0003"
+          ],
+          "quote": "Metformin activates AMPK in liver cells.",
+          "comment": "background context",
+          "color": "pink",
+          "color_meaning": "important context",
+          "confidence": "medium",
+          "ocr_derived": false,
+          "also_in": [],
+          "score": 8.548,
+          "score_breakdown": {
+            "bm25": 5.368,
+            "coverage": 0.5,
+            "phrase_bonus": 1.4,
+            "candidate": false
+          },
+          "concept_matches": [
+            "metformin"
+          ],
+          "matched_variants": [
+            "AMPK",
+            "metformin"
+          ]
+        },
+        {
+          "hit_id": "Q1-H2",
+          "rank": 2,
+          "note_id": "N001",
+          "note_type": "finding",
+          "summary": "关键结果：处理后恢复率提高 25%。",
+          "claims": [
+            {
+              "text": "Recovery improved by 25% after treatment.",
+              "annotation_ids": [
+                "A001"
+              ]
+            }
+          ],
+          "excerpt": "Recovery improved by 25% after treatment.",
+          "excerpt_source": "annotation_quote",
+          "annotation_ids": [
+            "A001"
+          ],
+          "annotations": [
+            {
+              "annotation_id": "A001",
+              "page": null,
+              "block_id": "D002:b0002",
+              "section": "Lab blog: recovery pilot",
+              "char_start": 14,
+              "char_end": 55,
+              "match": "verbatim",
+              "rect": null,
+              "type": "highlight",
+              "color": "yellow",
+              "color_meaning": "key result or claim",
+              "quote": "Recovery improved by 25% after treatment.",
+              "comment": "key result for our assay",
+              "ocr_derived": false
+            }
+          ],
+          "tags": [
+            "recovery",
+            "result"
+          ],
+          "entities": [
+            "Recovery"
+          ],
+          "doc_id": "D002",
+          "path": "clipping.html",
+          "title": "Web clipping example",
+          "sha256": "f01cb741c620853e0ac08fa9bb15428d2d1398ddfcd8ddab60383222c59ea681",
+          "work_id": "W002",
+          "canonical_doc_id": "D002",
+          "version": null,
+          "role": "canonical",
+          "independent": true,
+          "evidence_group": "W002",
+          "page": null,
+          "sections": [
+            "Lab blog: recovery pilot"
+          ],
+          "block_ids": [
+            "D002:b0002"
+          ],
+          "quote": "Recovery improved by 25% after treatment.",
+          "comment": "key result for our assay",
+          "color": "yellow",
+          "color_meaning": "key result or claim",
+          "confidence": "high",
+          "ocr_derived": false,
+          "also_in": [],
+          "score": 7.709,
+          "score_breakdown": {
+            "bm25": 4.529,
+            "coverage": 0.5,
+            "phrase_bonus": 1.4,
+            "candidate": false
+          },
+          "concept_matches": [
+            "recovery result"
+          ],
+          "matched_variants": [
+            "25%",
+            "recovery",
+            "recovery result",
+            "result"
+          ]
+        },
+        {
+          "hit_id": "Q1-H3",
+          "rank": 3,
+          "note_id": "N004",
+          "note_type": "question",
+          "summary": "待核对：25% 这个数字是否可靠？",
+          "claims": [
+            {
+              "text": "Recovery improved by 25% after treatment.",
+              "annotation_ids": [
+                "A004"
+              ]
+            }
+          ],
+          "excerpt": "Recovery improved by 25% after treatment.",
+          "excerpt_source": "annotation_quote",
+          "annotation_ids": [
+            "A004"
+          ],
+          "annotations": [
+            {
+              "annotation_id": "A004",
+              "page": null,
+              "block_id": "D002:b0002",
+              "section": "Lab blog: recovery pilot",
+              "char_start": 14,
+              "char_end": 55,
+              "match": "verbatim",
+              "rect": null,
+              "type": "underline",
+              "color": "blue",
+              "color_meaning": "questions / verify",
+              "quote": "Recovery improved by 25% after treatment.",
+              "comment": "verify the 25% number",
+              "ocr_derived": false
+            }
+          ],
+          "tags": [
+            "verify"
+          ],
+          "entities": [],
+          "doc_id": "D002",
+          "path": "clipping.html",
+          "title": "Web clipping example",
+          "sha256": "f01cb741c620853e0ac08fa9bb15428d2d1398ddfcd8ddab60383222c59ea681",
+          "work_id": "W002",
+          "canonical_doc_id": "D002",
+          "version": null,
+          "role": "canonical",
+          "independent": true,
+          "evidence_group": "W002",
+          "page": null,
+          "sections": [
+            "Lab blog: recovery pilot"
+          ],
+          "block_ids": [
+            "D002:b0002"
+          ],
+          "quote": "Recovery improved by 25% after treatment.",
+          "comment": "verify the 25% number",
+          "color": "blue",
+          "color_meaning": "questions / verify",
+          "confidence": "medium",
+          "ocr_derived": false,
+          "also_in": [],
+          "score": 5.322,
+          "score_breakdown": {
+            "bm25": 2.622,
+            "coverage": 0.5,
+            "phrase_bonus": 1.0,
+            "candidate": false
+          },
+          "concept_matches": [
+            "recovery result"
+          ],
+          "matched_variants": [
+            "25%",
+            "recovery",
+            "recovery result"
+          ]
+        }
+      ],
+      "relaxation_preview": null
+    },
+    {
+      "id": "Q2",
+      "question": "What protocol details are annotated?",
+      "status": "answered",
+      "reason": "hits_found",
+      "answer": "方法批注 N002：孵育 30 分钟。",
+      "claims": [
+        {
+          "text": "Protocol: incubate for 30 minutes.",
+          "hit_ids": [
+            "Q2-H1"
+          ],
+          "auto": false
+        }
+      ],
+      "auto_generated": false,
+      "filters": {
+        "tags": "protocol"
+      },
+      "filter_audit": {
+        "filters": {
+          "tags": "protocol"
+        },
+        "total_candidates": 5,
+        "passed": 1,
+        "excluded_count": 4,
+        "excluded": [
+          {
+            "note_id": "N001",
+            "doc_id": "D002",
+            "fails": [
+              {
+                "filter": "tags",
+                "required": "protocol",
+                "doc_value": [
+                  "recovery",
+                  "result"
+                ],
+                "reason": ""
+              }
+            ]
+          },
+          {
+            "note_id": "N003",
+            "doc_id": "D002",
+            "fails": [
+              {
+                "filter": "tags",
+                "required": "protocol",
+                "doc_value": [
+                  "AMPK",
+                  "metformin"
+                ],
+                "reason": ""
+              }
+            ]
+          },
+          {
+            "note_id": "N004",
+            "doc_id": "D002",
+            "fails": [
+              {
+                "filter": "tags",
+                "required": "protocol",
+                "doc_value": [
+                  "verify"
+                ],
+                "reason": ""
+              }
+            ]
+          },
+          {
+            "note_id": "N005",
+            "doc_id": "D002",
+            "fails": [
+              {
+                "filter": "tags",
+                "required": "protocol",
+                "doc_value": [
+                  "recovery",
+                  "plate",
+                  "reader",
+                  "readout",
+                  "clipping",
+                  "example"
+                ],
+                "reason": ""
+              }
+            ]
+          }
+        ],
+        "excluded_by_reason": {
+          "tags:": 4
+        }
+      },
+      "filter_blockers": {},
+      "coverage": {
+        "concepts_total": 1,
+        "concepts_matched_in_hits": [
+          "protocol"
+        ],
+        "required_aspects": [
+          {
+            "aspect": "incubation",
+            "covered_ratio": 1.0,
+            "matched_terms": [
+              "incubation"
+            ],
+            "evidence_hits": []
+          },
+          {
+            "aspect": "30 minutes",
+            "covered_ratio": 1.0,
+            "matched_terms": [
+              "30",
+              "minute",
+              "minutes"
+            ],
+            "evidence_hits": [
+              "Q2-H1"
+            ]
+          }
+        ],
+        "missing_aspects": []
+      },
+      "independent_evidence": {
+        "distinct_works": [
+          "W002"
+        ],
+        "count": 1,
+        "documents": [
+          "D002"
+        ]
+      },
+      "recall": {
+        "notes_passed_filters": 1,
+        "notes_with_annotations": 1,
+        "documents_without_annotations": [
+          {
+            "doc_id": "D001",
+            "path": "annotations_export.json",
+            "status": "indexed",
+            "reason": "no_annotations_extracted"
+          }
+        ],
+        "low_confidence_hits": 0,
+        "ocr_derived_hits": 0
+      },
+      "hits": [
+        {
+          "hit_id": "Q2-H1",
+          "rank": 1,
+          "note_id": "N002",
+          "note_type": "method",
+          "summary": "可复用方法：孵育 30 分钟。",
+          "claims": [
+            {
+              "text": "Protocol: incubate for 30 minutes.",
+              "annotation_ids": [
+                "A003"
+              ]
+            }
+          ],
+          "excerpt": "Protocol: incubate for 30 minutes.",
+          "excerpt_source": "annotation_quote",
+          "annotation_ids": [
+            "A003"
+          ],
+          "annotations": [
+            {
+              "annotation_id": "A003",
+              "page": null,
+              "block_id": "D002:b0004",
+              "section": "Lab blog: recovery pilot",
+              "char_start": 15,
+              "char_end": 49,
+              "match": "verbatim",
+              "rect": null,
+              "type": "marginal_note",
+              "color": "",
+              "color_meaning": "",
+              "quote": "Protocol: incubate for 30 minutes.",
+              "comment": "reuse this protocol",
+              "ocr_derived": false
+            }
+          ],
+          "tags": [
+            "protocol",
+            "incubation"
+          ],
+          "entities": [
+            "incubation"
+          ],
+          "doc_id": "D002",
+          "path": "clipping.html",
+          "title": "Web clipping example",
+          "sha256": "f01cb741c620853e0ac08fa9bb15428d2d1398ddfcd8ddab60383222c59ea681",
+          "work_id": "W002",
+          "canonical_doc_id": "D002",
+          "version": null,
+          "role": "canonical",
+          "independent": true,
+          "evidence_group": "W002",
+          "page": null,
+          "sections": [
+            "Lab blog: recovery pilot"
+          ],
+          "block_ids": [
+            "D002:b0004"
+          ],
+          "quote": "Protocol: incubate for 30 minutes.",
+          "comment": "reuse this protocol",
+          "color": "",
+          "color_meaning": "",
+          "confidence": "medium",
+          "ocr_derived": false,
+          "also_in": [],
+          "score": 8.046,
+          "score_breakdown": {
+            "bm25": 3.366,
+            "coverage": 1.0,
+            "phrase_bonus": 1.4,
+            "candidate": false
+          },
+          "concept_matches": [
+            "protocol"
+          ],
+          "matched_variants": [
+            "30 minutes",
+            "incubate",
+            "protocol",
+            "孵育"
+          ]
+        }
+      ],
+      "relaxation_preview": null
+    },
+    {
+      "id": "Q3",
+      "question": "Find annotations from 2024",
+      "status": "not_found",
+      "reason": "filters_excluded_all_notes",
+      "answer": "没有 2024 年的文档：年份过滤排除了全部笔记，未放宽条件。",
+      "claims": [],
+      "auto_generated": false,
+      "filters": {
+        "year": 2024
+      },
+      "filter_audit": {
+        "filters": {
+          "year": 2024
+        },
+        "total_candidates": 5,
+        "passed": 0,
+        "excluded_count": 5,
+        "excluded": [
+          {
+            "note_id": "N001",
+            "doc_id": "D002",
+            "fails": [
+              {
+                "filter": "year",
+                "required": 2024,
+                "doc_value": 2023,
+                "reason": "value_mismatch"
+              }
+            ]
+          },
+          {
+            "note_id": "N002",
+            "doc_id": "D002",
+            "fails": [
+              {
+                "filter": "year",
+                "required": 2024,
+                "doc_value": 2023,
+                "reason": "value_mismatch"
+              }
+            ]
+          },
+          {
+            "note_id": "N003",
+            "doc_id": "D002",
+            "fails": [
+              {
+                "filter": "year",
+                "required": 2024,
+                "doc_value": 2023,
+                "reason": "value_mismatch"
+              }
+            ]
+          },
+          {
+            "note_id": "N004",
+            "doc_id": "D002",
+            "fails": [
+              {
+                "filter": "year",
+                "required": 2024,
+                "doc_value": 2023,
+                "reason": "value_mismatch"
+              }
+            ]
+          },
+          {
+            "note_id": "N005",
+            "doc_id": "D002",
+            "fails": [
+              {
+                "filter": "year",
+                "required": 2024,
+                "doc_value": 2023,
+                "reason": "value_mismatch"
+              }
+            ]
+          }
+        ],
+        "excluded_by_reason": {
+          "year:value_mismatch": 5
+        }
+      },
+      "filter_blockers": {
+        "year:value_mismatch": 5
+      },
+      "coverage": {
+        "concepts_total": 1,
+        "concepts_matched_in_hits": [],
+        "required_aspects": [],
+        "missing_aspects": []
+      },
+      "independent_evidence": {
+        "distinct_works": [],
+        "count": 0,
+        "documents": []
+      },
+      "recall": {
+        "notes_passed_filters": 0,
+        "notes_with_annotations": 0,
+        "documents_without_annotations": [
+          {
+            "doc_id": "D001",
+            "path": "annotations_export.json",
+            "status": "indexed",
+            "reason": "no_annotations_extracted"
+          }
+        ],
+        "low_confidence_hits": 0,
+        "ocr_derived_hits": 0
+      },
+      "hits": [],
+      "relaxation_preview": {
+        "used_as_answer": false,
+        "warning": "Filters ignored for diagnosis only; these notes do NOT satisfy the hard filters and must not be cited as answers.",
+        "candidates": [
+          {
+            "note_id": "N002",
+            "doc_id": "D002",
+            "summary": "可复用方法：孵育 30 分钟。",
+            "excerpt": "Protocol: incubate for 30 minutes.",
+            "violated_filters": [
+              {
+                "filter": "year",
+                "required": 2024,
+                "doc_value": 2023,
+                "reason": "value_mismatch"
+              }
+            ]
+          },
+          {
+            "note_id": "N001",
+            "doc_id": "D002",
+            "summary": "关键结果：处理后恢复率提高 25%。",
+            "excerpt": "Recovery improved by 25% after treatment.",
+            "violated_filters": [
+              {
+                "filter": "year",
+                "required": 2024,
+                "doc_value": 2023,
+                "reason": "value_mismatch"
+              }
+            ]
+          },
+          {
+            "note_id": "N005",
+            "doc_id": "D002",
+            "summary": "OD450 readout",
+            "excerpt": "Recovery was measured at 450 nm in the plate reader.",
+            "violated_filters": [
+              {
+                "filter": "year",
+                "required": 2024,
+                "doc_value": 2023,
+                "reason": "value_mismatch"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

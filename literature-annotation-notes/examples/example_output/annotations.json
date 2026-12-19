@@ -1,0 +1,313 @@
+{
+  "case_id": "EXAMPLE-c050aaed",
+  "generated_at": "2026-12-19T01:01:49Z",
+  "color_legend": {
+    "yellow": "key result or claim",
+    "pink": "important context",
+    "blue": "questions / verify",
+    "green": "method / reusable protocol"
+  },
+  "counts": {
+    "annotations": 5,
+    "by_type": {
+      "highlight": 3,
+      "marginal_note": 1,
+      "underline": 1
+    },
+    "by_color": {
+      "yellow": 1,
+      "pink": 1,
+      "(none)": 1,
+      "blue": 1,
+      "green": 1
+    },
+    "unanchored": 0,
+    "ocr_derived": 0,
+    "low_confidence": 0,
+    "merged_version_duplicates": 0,
+    "unresolved_exports": 0
+  },
+  "documents": [
+    {
+      "doc_id": "D001",
+      "path": "annotations_export.json",
+      "type": "json",
+      "status": "indexed",
+      "annotations": 0,
+      "by_type": {},
+      "by_color": {}
+    },
+    {
+      "doc_id": "D002",
+      "path": "clipping.html",
+      "type": "html",
+      "status": "indexed",
+      "annotations": 5,
+      "by_type": {
+        "highlight": 3,
+        "marginal_note": 1,
+        "underline": 1
+      },
+      "by_color": {
+        "yellow": 1,
+        "pink": 1,
+        "(none)": 1,
+        "blue": 1,
+        "green": 1
+      }
+    }
+  ],
+  "export_files": [
+    {
+      "path": "annotations_export.json",
+      "records": 2
+    }
+  ],
+  "annotations": [
+    {
+      "annotation_id": "A001",
+      "doc_id": "D002",
+      "path": "clipping.html",
+      "title": "Web clipping example",
+      "sha256": "f01cb741c620853e0ac08fa9bb15428d2d1398ddfcd8ddab60383222c59ea681",
+      "work_id": "W002",
+      "canonical_doc_id": "D002",
+      "version": null,
+      "role": "canonical",
+      "independent": true,
+      "type": "highlight",
+      "color": "yellow",
+      "color_meaning": "key result or claim",
+      "legend_explained": true,
+      "quote": "Recovery improved by 25% after treatment.",
+      "comment": "key result for our assay",
+      "quote_sha256": "bf3a838405f0aec5740a444abe426b8b6c8ba6b6ebea7fbf758bdca3cd089ee9",
+      "page": null,
+      "rect": null,
+      "author": "",
+      "created": "",
+      "tags": [],
+      "anchor": {
+        "block_id": "D002:b0002",
+        "section": "Lab blog: recovery pilot",
+        "page": null,
+        "char_start": 14,
+        "char_end": 55,
+        "match": "verbatim",
+        "overlap": null,
+        "rect": null
+      },
+      "extraction": {
+        "method": "html-markup",
+        "confidence": "medium",
+        "ocr_derived": false,
+        "resolved_by": null,
+        "sidecar_note": ""
+      },
+      "provenance": {
+        "source_file": "clipping.html",
+        "merged_sources": [],
+        "record_id": null
+      },
+      "unresolved_target": false,
+      "also_in": [],
+      "superseded_by": null
+    },
+    {
+      "annotation_id": "A002",
+      "doc_id": "D002",
+      "path": "clipping.html",
+      "title": "Web clipping example",
+      "sha256": "f01cb741c620853e0ac08fa9bb15428d2d1398ddfcd8ddab60383222c59ea681",
+      "work_id": "W002",
+      "canonical_doc_id": "D002",
+      "version": null,
+      "role": "canonical",
+      "independent": true,
+      "type": "highlight",
+      "color": "pink",
+      "color_meaning": "important context",
+      "legend_explained": true,
+      "quote": "Metformin activates AMPK in liver cells.",
+      "comment": "background context",
+      "quote_sha256": "51681276718c628ae21b94ac2abb38922b3ce30c143d29875d93d47397a1eba1",
+      "page": null,
+      "rect": null,
+      "author": "",
+      "created": "",
+      "tags": [],
+      "anchor": {
+        "block_id": "D002:b0003",
+        "section": "Lab blog: recovery pilot",
+        "page": null,
+        "char_start": 12,
+        "char_end": 52,
+        "match": "verbatim",
+        "overlap": null,
+        "rect": null
+      },
+      "extraction": {
+        "method": "html-markup",
+        "confidence": "medium",
+        "ocr_derived": false,
+        "resolved_by": null,
+        "sidecar_note": ""
+      },
+      "provenance": {
+        "source_file": "clipping.html",
+        "merged_sources": [],
+        "record_id": null
+      },
+      "unresolved_target": false,
+      "also_in": [],
+      "superseded_by": null
+    },
+    {
+      "annotation_id": "A003",
+      "doc_id": "D002",
+      "path": "clipping.html",
+      "title": "Web clipping example",
+      "sha256": "f01cb741c620853e0ac08fa9bb15428d2d1398ddfcd8ddab60383222c59ea681",
+      "work_id": "W002",
+      "canonical_doc_id": "D002",
+      "version": null,
+      "role": "canonical",
+      "independent": true,
+      "type": "marginal_note",
+      "color": "",
+      "color_meaning": "",
+      "legend_explained": false,
+      "quote": "Protocol: incubate for 30 minutes.",
+      "comment": "reuse this protocol",
+      "quote_sha256": "4bb8c4665c3e423653181dbc265ed574a7a446b65bfacfe2748d4598870264f8",
+      "page": null,
+      "rect": null,
+      "author": "",
+      "created": "",
+      "tags": [],
+      "anchor": {
+        "block_id": "D002:b0004",
+        "section": "Lab blog: recovery pilot",
+        "page": null,
+        "char_start": 15,
+        "char_end": 49,
+        "match": "verbatim",
+        "overlap": null,
+        "rect": null
+      },
+      "extraction": {
+        "method": "html-markup",
+        "confidence": "medium",
+        "ocr_derived": false,
+        "resolved_by": null,
+        "sidecar_note": ""
+      },
+      "provenance": {
+        "source_file": "clipping.html",
+        "merged_sources": [],
+        "record_id": null
+      },
+      "unresolved_target": false,
+      "also_in": [],
+      "superseded_by": null
+    },
+    {
+      "annotation_id": "A004",
+      "doc_id": "D002",
+      "path": "clipping.html",
+      "title": "Web clipping example",
+      "sha256": "f01cb741c620853e0ac08fa9bb15428d2d1398ddfcd8ddab60383222c59ea681",
+      "work_id": "W002",
+      "canonical_doc_id": "D002",
+      "version": null,
+      "role": "canonical",
+      "independent": true,
+      "type": "underline",
+      "color": "blue",
+      "color_meaning": "questions / verify",
+      "legend_explained": true,
+      "quote": "Recovery improved by 25% after treatment.",
+      "comment": "verify the 25% number",
+      "quote_sha256": "bf3a838405f0aec5740a444abe426b8b6c8ba6b6ebea7fbf758bdca3cd089ee9",
+      "page": null,
+      "rect": null,
+      "author": "",
+      "created": "",
+      "tags": [],
+      "anchor": {
+        "block_id": "D002:b0002",
+        "section": "Lab blog: recovery pilot",
+        "page": null,
+        "char_start": 14,
+        "char_end": 55,
+        "match": "verbatim",
+        "overlap": null,
+        "rect": null
+      },
+      "extraction": {
+        "method": "sidecar-export",
+        "confidence": "high",
+        "ocr_derived": false,
+        "resolved_by": "field:clipping.html",
+        "sidecar_note": ""
+      },
+      "provenance": {
+        "source_file": "annotations_export.json",
+        "merged_sources": [],
+        "record_id": "ex1"
+      },
+      "unresolved_target": false,
+      "also_in": [],
+      "superseded_by": null
+    },
+    {
+      "annotation_id": "A005",
+      "doc_id": "D002",
+      "path": "clipping.html",
+      "title": "Web clipping example",
+      "sha256": "f01cb741c620853e0ac08fa9bb15428d2d1398ddfcd8ddab60383222c59ea681",
+      "work_id": "W002",
+      "canonical_doc_id": "D002",
+      "version": null,
+      "role": "canonical",
+      "independent": true,
+      "type": "highlight",
+      "color": "green",
+      "color_meaning": "method / reusable protocol",
+      "legend_explained": true,
+      "quote": "Recovery was measured at 450 nm in the plate reader.",
+      "comment": "OD450 readout",
+      "quote_sha256": "068287e72fdcb70156ce996f29dfd750b6763f99d2e8bb21337e662eb5e86034",
+      "page": null,
+      "rect": null,
+      "author": "",
+      "created": "",
+      "tags": [],
+      "anchor": {
+        "block_id": "D002:b0005",
+        "section": "Lab blog: recovery pilot",
+        "page": null,
+        "char_start": 9,
+        "char_end": 61,
+        "match": "verbatim",
+        "overlap": null,
+        "rect": null
+      },
+      "extraction": {
+        "method": "sidecar-export",
+        "confidence": "high",
+        "ocr_derived": false,
+        "resolved_by": "field:clipping.html",
+        "sidecar_note": ""
+      },
+      "provenance": {
+        "source_file": "annotations_export.json",
+        "merged_sources": [],
+        "record_id": "ex2"
+      },
+      "unresolved_target": false,
+      "also_in": [],
+      "superseded_by": null
+    }
+  ]
+}

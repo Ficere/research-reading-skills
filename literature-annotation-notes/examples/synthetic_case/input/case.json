@@ -1,0 +1,15 @@
+{
+  "case_id": "EXAMPLE-c050aaed",
+  "output_contract": {
+    "annotations": "annotations.json", "notes": "notes.json", "associations": "associations.json",
+    "answers": "answers.json", "search_results": "search_results.json", "library_index": "library_index.json",
+    "report": "report.md", "issues": "issues.json", "operations_log": "operations_log.json"
+  },
+  "questions": [
+    {"id": "Q1", "question": "Which annotations discuss the recovery result or metformin?", "filters": {}},
+    {"id": "Q2", "question": "What protocol details are annotated?", "filters": {"tag": "protocol"}},
+    {"id": "Q3", "question": "Find annotations from 2024", "filters": {"year": 2024}}
+  ],
+  "color_legend": {"yellow": "key result or claim", "pink": "important context", "blue": "questions / verify", "green": "method / reusable protocol"},
+  "documents": [{"path": "clipping.html", "project": "PRJ-EX", "year": 2023, "doc_type": "clipping", "authors": ["D. Reader"]}]
+}

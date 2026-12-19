@@ -1,0 +1,295 @@
+{
+  "case_id": "EXAMPLE-c050aaed",
+  "generated_at": "2026-12-19T01:01:49Z",
+  "count": 36,
+  "operations": [
+    {
+      "ts": "2026-12-19T01:01:29Z",
+      "step": "extract",
+      "action": "start",
+      "target": "2 files",
+      "status": "ok",
+      "detail": "input=outputs/examples/synthetic_case/input prefer_sidecar=False"
+    },
+    {
+      "ts": "2026-12-19T01:01:29Z",
+      "step": "extract",
+      "action": "index_document",
+      "target": "annotations_export.json",
+      "status": "ok",
+      "detail": "doc_id=D001 type=json status=indexed blocks=2 chars=302 route=stdlib-json"
+    },
+    {
+      "ts": "2026-12-19T01:01:29Z",
+      "step": "extract",
+      "action": "index_document",
+      "target": "clipping.html",
+      "status": "ok",
+      "detail": "doc_id=D002 type=html status=indexed blocks=5 chars=241 route=stdlib-html"
+    },
+    {
+      "ts": "2026-12-19T01:01:29Z",
+      "step": "extract",
+      "action": "finish",
+      "target": "library",
+      "status": "ok",
+      "detail": "{\"files\": 2, \"indexed\": 2, \"needs_ocr\": 0, \"inaccessible\": 0, \"parse_failed\": 0, \"empty_text\": 0, \"unsupported\": 0, \"blocks\": 7, \"text_chars\": 543, \"by_type\": {\"json\": 1, \"html\": 1}}"
+    },
+    {
+      "ts": "2026-12-19T01:01:29Z",
+      "step": "organize",
+      "action": "work_group",
+      "target": "W001",
+      "status": "ok",
+      "detail": "canonical=D001 members=[D001=canonical]"
+    },
+    {
+      "ts": "2026-12-19T01:01:29Z",
+      "step": "organize",
+      "action": "work_group",
+      "target": "W002",
+      "status": "ok",
+      "detail": "canonical=D002 members=[D002=canonical]"
+    },
+    {
+      "ts": "2026-12-19T01:01:29Z",
+      "step": "annotate",
+      "action": "exports",
+      "target": "sidecar-exports",
+      "status": "ok",
+      "detail": "files=1 records=2"
+    },
+    {
+      "ts": "2026-12-19T01:01:29Z",
+      "step": "annotate",
+      "action": "document",
+      "target": "annotations_export.json",
+      "status": "no_annotations",
+      "detail": "annotations=0 by_type={} by_color={}"
+    },
+    {
+      "ts": "2026-12-19T01:01:29Z",
+      "step": "annotate",
+      "action": "document",
+      "target": "clipping.html",
+      "status": "ok",
+      "detail": "annotations=5 by_type={\"highlight\": 3, \"marginal_note\": 1, \"underline\": 1} by_color={\"yellow\": 1, \"pink\": 1, \"(none)\": 1, \"blue\": 1, \"green\": 1}"
+    },
+    {
+      "ts": "2026-12-19T01:01:29Z",
+      "step": "annotate",
+      "action": "finish",
+      "target": "annotations",
+      "status": "ok",
+      "detail": "{\"annotations\": 5, \"by_type\": {\"highlight\": 3, \"marginal_note\": 1, \"underline\": 1}, \"by_color\": {\"yellow\": 1, \"pink\": 1, \"(none)\": 1, \"blue\": 1, \"green\": 1}, \"unanchored\": 0, \"ocr_derived\": 0, \"low_confidence\": 0, \"merged_version_duplicates\": 0, \"unresolved_exports\": 0}"
+    },
+    {
+      "ts": "2026-12-19T01:01:33Z",
+      "step": "notes",
+      "action": "note",
+      "target": "N001",
+      "status": "ok",
+      "detail": "type=finding annotations=A001 from=note_plan anchor=D002:b0002"
+    },
+    {
+      "ts": "2026-12-19T01:01:33Z",
+      "step": "notes",
+      "action": "note",
+      "target": "N002",
+      "status": "ok",
+      "detail": "type=method annotations=A003 from=note_plan anchor=D002:b0004"
+    },
+    {
+      "ts": "2026-12-19T01:01:33Z",
+      "step": "notes",
+      "action": "note",
+      "target": "N003",
+      "status": "ok",
+      "detail": "type=context annotations=A002 from=note_plan anchor=D002:b0003"
+    },
+    {
+      "ts": "2026-12-19T01:01:33Z",
+      "step": "notes",
+      "action": "note",
+      "target": "N004",
+      "status": "ok",
+      "detail": "type=question annotations=A004 from=note_plan anchor=D002:b0002"
+    },
+    {
+      "ts": "2026-12-19T01:01:33Z",
+      "step": "notes",
+      "action": "note",
+      "target": "N005",
+      "status": "ok",
+      "detail": "type=reusable annotations=A005 from=heuristic anchor=D002:b0005"
+    },
+    {
+      "ts": "2026-12-19T01:01:33Z",
+      "step": "link",
+      "action": "link",
+      "target": "N001<->N005",
+      "status": "ok",
+      "detail": "weight=0.85 explicit=False signals=shared_tag,same_work,shared_author,same_project"
+    },
+    {
+      "ts": "2026-12-19T01:01:33Z",
+      "step": "link",
+      "action": "link",
+      "target": "N001<->N002",
+      "status": "ok",
+      "detail": "weight=0.50 explicit=True signals=same_work,shared_author,same_project"
+    },
+    {
+      "ts": "2026-12-19T01:01:33Z",
+      "step": "link",
+      "action": "link",
+      "target": "N001<->N003",
+      "status": "ok",
+      "detail": "weight=0.50 explicit=False signals=same_work,shared_author,same_project"
+    },
+    {
+      "ts": "2026-12-19T01:01:33Z",
+      "step": "link",
+      "action": "link",
+      "target": "N001<->N004",
+      "status": "ok",
+      "detail": "weight=0.50 explicit=False signals=same_work,shared_author,same_project"
+    },
+    {
+      "ts": "2026-12-19T01:01:33Z",
+      "step": "link",
+      "action": "link",
+      "target": "N002<->N003",
+      "status": "ok",
+      "detail": "weight=0.50 explicit=False signals=same_work,shared_author,same_project"
+    },
+    {
+      "ts": "2026-12-19T01:01:33Z",
+      "step": "link",
+      "action": "link",
+      "target": "N002<->N004",
+      "status": "ok",
+      "detail": "weight=0.50 explicit=False signals=same_work,shared_author,same_project"
+    },
+    {
+      "ts": "2026-12-19T01:01:33Z",
+      "step": "link",
+      "action": "link",
+      "target": "N002<->N005",
+      "status": "ok",
+      "detail": "weight=0.50 explicit=False signals=same_work,shared_author,same_project"
+    },
+    {
+      "ts": "2026-12-19T01:01:33Z",
+      "step": "link",
+      "action": "link",
+      "target": "N003<->N004",
+      "status": "ok",
+      "detail": "weight=0.50 explicit=False signals=same_work,shared_author,same_project"
+    },
+    {
+      "ts": "2026-12-19T01:01:33Z",
+      "step": "link",
+      "action": "link",
+      "target": "N003<->N005",
+      "status": "ok",
+      "detail": "weight=0.50 explicit=False signals=same_work,shared_author,same_project"
+    },
+    {
+      "ts": "2026-12-19T01:01:33Z",
+      "step": "link",
+      "action": "link",
+      "target": "N004<->N005",
+      "status": "ok",
+      "detail": "weight=0.50 explicit=False signals=same_work,shared_author,same_project"
+    },
+    {
+      "ts": "2026-12-19T01:01:33Z",
+      "step": "link",
+      "action": "associations",
+      "target": "notes",
+      "status": "ok",
+      "detail": "{\"notes\": 5, \"pairs_scored\": 10, \"links\": 10, \"candidate_links\": 0, \"explicit_links\": 1, \"auto_links\": 9, \"by_signal_type\": {\"shared_tag\": 1, \"same_work\": 10, \"shared_author\": 10, \"same_project\": 10}, \"unresolved_explicit_links\": 0, \"tags_indexed\": 12, \"entities_indexed\": 5, \"authors_indexed\": 2, \"projects_indexed\": 1, \"links_blocked_as_candidates\": 0}"
+    },
+    {
+      "ts": "2026-12-19T01:01:33Z",
+      "step": "search",
+      "action": "question",
+      "target": "Q1",
+      "status": "answered",
+      "detail": "filters={} passed=5 hits=3 distinct_works=1"
+    },
+    {
+      "ts": "2026-12-19T01:01:33Z",
+      "step": "search",
+      "action": "question",
+      "target": "Q2",
+      "status": "answered",
+      "detail": "filters={\"tags\": \"protocol\"} passed=1 hits=1 distinct_works=1"
+    },
+    {
+      "ts": "2026-12-19T01:01:33Z",
+      "step": "search",
+      "action": "question",
+      "target": "Q3",
+      "status": "not_found",
+      "detail": "filters={\"year\": 2024} passed=0 hits=0 distinct_works=0"
+    },
+    {
+      "ts": "2026-12-19T01:01:42Z",
+      "step": "link",
+      "action": "link",
+      "target": "N001<->N005",
+      "status": "ok",
+      "detail": "weight=0.85 explicit=False signals=shared_tag,same_work,shared_author,same_project"
+    },
+    {
+      "ts": "2026-12-19T01:01:42Z",
+      "step": "link",
+      "action": "link",
+      "target": "N001<->N002",
+      "status": "ok",
+      "detail": "weight=0.50 explicit=True signals=same_work,shared_author,same_project"
+    },
+    {
+      "ts": "2026-12-19T01:01:42Z",
+      "step": "link",
+      "action": "associations",
+      "target": "notes",
+      "status": "ok",
+      "detail": "{\"notes\": 5, \"pairs_scored\": 10, \"links\": 2, \"candidate_links\": 8, \"explicit_links\": 1, \"auto_links\": 1, \"by_signal_type\": {\"shared_tag\": 1, \"same_work\": 2, \"shared_author\": 2, \"same_project\": 2}, \"unresolved_explicit_links\": 0, \"tags_indexed\": 12, \"entities_indexed\": 5, \"authors_indexed\": 2, \"projects_indexed\": 1, \"links_blocked_as_candidates\": 8}"
+    },
+    {
+      "ts": "2026-12-19T01:01:42Z",
+      "step": "search",
+      "action": "question",
+      "target": "Q1",
+      "status": "answered",
+      "detail": "filters={} passed=5 hits=3 distinct_works=1"
+    },
+    {
+      "ts": "2026-12-19T01:01:42Z",
+      "step": "search",
+      "action": "question",
+      "target": "Q2",
+      "status": "answered",
+      "detail": "filters={\"tags\": \"protocol\"} passed=1 hits=1 distinct_works=1"
+    },
+    {
+      "ts": "2026-12-19T01:01:42Z",
+      "step": "search",
+      "action": "question",
+      "target": "Q3",
+      "status": "not_found",
+      "detail": "filters={\"year\": 2024} passed=0 hits=0 distinct_works=0"
+    },
+    {
+      "ts": "2026-12-19T01:01:45Z",
+      "step": "compose",
+      "action": "assemble_outputs",
+      "target": "outputs/examples/example_output",
+      "status": "ok",
+      "detail": "status=partial answers=3 hits=4 issues=2 contract=9"
+    }
+  ]
+}

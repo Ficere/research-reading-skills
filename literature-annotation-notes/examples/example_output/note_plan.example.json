@@ -1,0 +1,87 @@
+{
+ "notes": [
+  {
+   "note_id": "N001",
+   "type": "finding",
+   "annotation_ids": [
+    "A001"
+   ],
+   "summary": "关键结果：处理后恢复率提高 25%。",
+   "claim": "Recovery improved by 25% after treatment.",
+   "tags": [
+    "recovery",
+    "result"
+   ],
+   "entities": [
+    "Recovery"
+   ],
+   "question_ids": [
+    "Q1"
+   ],
+   "confidence": "high"
+  },
+  {
+   "note_id": "N002",
+   "type": "method",
+   "annotation_ids": [
+    "A003"
+   ],
+   "summary": "可复用方法：孵育 30 分钟。",
+   "claim": "Protocol: incubate for 30 minutes.",
+   "tags": [
+    "protocol",
+    "incubation"
+   ],
+   "entities": [
+    "incubation"
+   ],
+   "question_ids": [
+    "Q2"
+   ]
+  },
+  {
+   "note_id": "N003",
+   "type": "context",
+   "annotation_ids": [
+    "A002"
+   ],
+   "summary": "背景：metformin 在肝细胞中激活 AMPK。",
+   "claim": "Metformin activates AMPK in liver cells.",
+   "tags": [
+    "AMPK",
+    "metformin"
+   ],
+   "entities": [
+    "AMPK",
+    "Metformin"
+   ],
+   "question_ids": [
+    "Q1"
+   ]
+  },
+  {
+   "note_id": "N004",
+   "type": "question",
+   "annotation_ids": [
+    "A004"
+   ],
+   "summary": "待核对：25% 这个数字是否可靠？",
+   "claim": "Recovery improved by 25% after treatment.",
+   "tags": [
+    "verify"
+   ],
+   "entities": [],
+   "question_ids": [
+    "Q1"
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "links": [
+  [
+   "N001",
+   "N002",
+   "同一篇剪藏中的同一实验：结果与可复用方法相呼应"
+  ]
+ ]
+}

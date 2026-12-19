@@ -1,0 +1,19 @@
+{
+  "_about": "answer_plan.template.json — write one entry per question after reading search_results.json. Every claim cites hit_ids (or note_ids) from THIS question's hits; numbers in a claim must appear in the cited quote/comment/summary/section/title (or in the question/filters).",
+  "answers": [
+    {"id": "Q1", "status": "answered",
+     "answer": "关于缓冲液配方：N001 批注 Tris 10 mM + NaCl 150 mM、pH 7.5；方法批注 N002：细胞用 5 mM metformin 处理 24 h。",
+     "claims": [
+       {"text": "The buffer recipe uses Tris 10 mM and NaCl 150 mM at pH 7.5.", "hit_ids": ["Q1-H1"]},
+       {"text": "Cells were treated with 5 mM metformin for 24 h.", "hit_ids": ["Q1-H2"]}]},
+    {"id": "Q2", "status": "answered", "answer": "方法批注 N005：孵育 30 分钟。",
+     "claims": [{"text": "Protocol: incubate for 30 minutes", "hit_ids": ["Q2-H1"]}]},
+    {"id": "Q3", "status": "answered",
+     "answer": "旧版（v1）批注：HEPES 20 mM + KCl 100 mM、pH 7.0；旧版本不标为独立证据（canonical 为 v2）。",
+     "claims": [{"text": "The buffer recipe uses HEPES 20 mM and KCl 100 mM at pH 7.0.", "hit_ids": ["Q3-H1"]}]},
+    {"id": "Q4", "status": "not_found",
+     "answer": "资料库中没有 2024 年的文档：年份过滤排除了全部笔记，未放宽条件。", "claims": []},
+    {"id": "Q5", "status": "answered", "answer": "黄色（图例：key result or claim）批注 N001 指向缓冲液配方这一关键结果。",
+     "claims": [{"text": "The buffer recipe uses Tris 10 mM and NaCl 150 mM at pH 7.5.", "hit_ids": ["Q5-H1"]}]}
+  ]
+}

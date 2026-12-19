@@ -1,0 +1,28 @@
+{
+  "_about": "query_plan.template.json — copy to /app/work/query_plan.json. Concepts = 2-6 per question with 2-8 variants each; filters are HARD constraints (missing field = not satisfying). required_aspects use concrete words that actually appear.",
+  "questions": [
+    {"id": "Q1", "question": "Which annotations discuss metformin treatment or the buffer recipe?",
+     "concepts": [
+       {"name": "metformin treatment", "variants": ["metformin", "metformin treatment", "treated with metformin", "二甲双胍"]},
+       {"name": "buffer recipe", "variants": ["buffer recipe", "Tris", "NaCl", "HEPES", "缓冲液配方"]}],
+     "filters": {"project": "PRJ-A"},
+     "required_aspects": ["Tris", "NaCl", "metformin"],
+     "must_include_all": [], "must_include_any": [],
+     "candidate_notes": [], "candidate_annotations": []},
+    {"id": "Q2", "question": "What protocol details are annotated?",
+     "concepts": [{"name": "protocol", "variants": ["protocol", "incubate", "incubation", "30 minutes", "方法", "孵育"]}],
+     "filters": {"tag": "protocol"},
+     "required_aspects": ["incubation", "30 minutes"]},
+    {"id": "Q3", "question": "Any annotation from the old version about HEPES?",
+     "concepts": [{"name": "HEPES in old version", "variants": ["HEPES", "old version", "earlier", "KCl", "旧版"]}],
+     "filters": {"version": "old"},
+     "required_aspects": ["HEPES", "KCl"]},
+    {"id": "Q4", "question": "Find annotations about recovery or metformin in 2024",
+     "concepts": [{"name": "recovery or metformin", "variants": ["recovery", "metformin", "treated", "25%"]}],
+     "filters": {"year": 2024}},
+    {"id": "Q5", "question": "Which yellow annotations mark key results?",
+     "concepts": [{"name": "yellow key result", "variants": ["yellow", "key result", "recovery", "25%", "关键结果"]}],
+     "filters": {"color": "yellow"},
+     "required_aspects": ["key result"]}
+  ]
+}

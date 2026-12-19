@@ -1,0 +1,20 @@
+{
+  "_about": "note_plan.template.json — copy to /app/work/note_plan.json after extract_annotations.py; replace annotation ids with ids from /app/work/annotations.json. Every annotation not listed gets a heuristic single-annotation note. 'excerpt' must be verbatim from a source annotation/block (omit to auto-use the primary quote).",
+  "notes": [
+    {"note_id": "N001", "type": "finding", "annotation_ids": ["A004"],
+     "summary": "当前（v2）缓冲液配方：Tris 10 mM + NaCl 150 mM、pH 7.5。",
+     "claim": "The buffer recipe uses Tris 10 mM and NaCl 150 mM at pH 7.5.",
+     "tags": ["buffer", "recipe"], "entities": ["Tris", "NaCl"], "question_ids": ["Q1"], "confidence": "high"},
+    {"note_id": "N002", "type": "method", "annotation_ids": ["A006"],
+     "summary": "方法批注：细胞用 5 mM metformin 处理 24 h；需核对浓度。",
+     "claim": "Cells were treated with 5 mM metformin for 24 h.",
+     "tags": ["metformin", "treatment"], "entities": ["Metformin"], "question_ids": ["Q1", "Q2"]},
+    {"note_id": "N003", "type": "question", "annotation_ids": ["A007"],
+     "summary": "旧版（v1）配方是否仍适用？",
+     "claim": "The buffer recipe uses HEPES 20 mM and KCl 100 mM at pH 7.0.",
+     "tags": ["HEPES", "old-version"], "entities": ["HEPES", "KCl"], "question_ids": ["Q3"], "confidence": "medium"}
+  ],
+  "links": [
+    ["N001", "N002", "同一方法段/实验：配方与 metformin 处理一起被批注（请写真实依据）"]
+  ]
+}

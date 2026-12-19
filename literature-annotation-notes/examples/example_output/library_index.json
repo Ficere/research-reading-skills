@@ -1,0 +1,273 @@
+{
+  "case_id": "EXAMPLE-c050aaed",
+  "generated_at": "2026-12-19T01:01:49Z",
+  "input_dir": "outputs/examples/synthetic_case/input",
+  "summary": {
+    "files": 2,
+    "indexed": 2,
+    "needs_ocr": 0,
+    "inaccessible": 0,
+    "parse_failed": 0,
+    "empty_text": 0,
+    "unsupported": 0,
+    "blocks": 7,
+    "text_chars": 543,
+    "by_type": {
+      "json": 1,
+      "html": 1
+    }
+  },
+  "documents": [
+    {
+      "doc_id": "D001",
+      "path": "annotations_export.json",
+      "name": "annotations_export.json",
+      "ext": ".json",
+      "type": "json",
+      "size": 378,
+      "sha256": "055ae116377cf77b2ea173905ee32ba6a67202af9a28b43e337cbc3faeb085c5",
+      "readable": true,
+      "mode": "0o644",
+      "status": "indexed",
+      "blocks": 2,
+      "pages": null,
+      "text_chars": 302,
+      "title": "annotations_export",
+      "metadata": {
+        "title": "annotations_export",
+        "doc_type": "json"
+      },
+      "metadata_provenance": {
+        "title": "filename",
+        "doc_type": "extension"
+      },
+      "extraction_route": "stdlib-json",
+      "errors": []
+    },
+    {
+      "doc_id": "D002",
+      "path": "clipping.html",
+      "name": "clipping.html",
+      "ext": ".html",
+      "type": "html",
+      "size": 575,
+      "sha256": "f01cb741c620853e0ac08fa9bb15428d2d1398ddfcd8ddab60383222c59ea681",
+      "readable": true,
+      "mode": "0o644",
+      "status": "indexed",
+      "blocks": 5,
+      "pages": null,
+      "text_chars": 241,
+      "title": "Web clipping example",
+      "metadata": {
+        "title": "Web clipping example",
+        "project": "PRJ-EX",
+        "year": 2023,
+        "doc_type": "clipping",
+        "authors": [
+          "D. Reader"
+        ]
+      },
+      "metadata_provenance": {
+        "title": "embedded",
+        "project": "case.json",
+        "year": "case.json",
+        "doc_type": "case.json",
+        "authors": "case.json"
+      },
+      "extraction_route": "stdlib-html",
+      "errors": []
+    }
+  ],
+  "works": [
+    {
+      "work_id": "W001",
+      "title": "annotations_export",
+      "canonical_doc_id": "D001",
+      "latest_doc_id": "D001",
+      "members": [
+        {
+          "doc_id": "D001",
+          "path": "annotations_export.json",
+          "sha256": "055ae116377cf77b2ea173905ee32ba6a67202af9a28b43e337cbc3faeb085c5",
+          "version": null,
+          "work_id": "W001",
+          "canonical_doc_id": "D001",
+          "version_key": null,
+          "role": "canonical",
+          "status": "indexed",
+          "readable": true,
+          "independent": true,
+          "supersedes": null,
+          "superseded_by": null,
+          "content_copy_of": null
+        }
+      ],
+      "version_order": [
+        "D001"
+      ],
+      "duplicates": [],
+      "conflicts": [],
+      "explicit_notes": [],
+      "sim_pairs": []
+    },
+    {
+      "work_id": "W002",
+      "title": "Web clipping example",
+      "canonical_doc_id": "D002",
+      "latest_doc_id": "D002",
+      "members": [
+        {
+          "doc_id": "D002",
+          "path": "clipping.html",
+          "sha256": "f01cb741c620853e0ac08fa9bb15428d2d1398ddfcd8ddab60383222c59ea681",
+          "version": null,
+          "work_id": "W002",
+          "canonical_doc_id": "D002",
+          "version_key": null,
+          "role": "canonical",
+          "status": "indexed",
+          "readable": true,
+          "independent": true,
+          "supersedes": null,
+          "superseded_by": null,
+          "content_copy_of": null
+        }
+      ],
+      "version_order": [
+        "D002"
+      ],
+      "duplicates": [],
+      "conflicts": [],
+      "explicit_notes": [],
+      "sim_pairs": []
+    }
+  ],
+  "duplicates": [],
+  "aliases": [],
+  "version_note_directives": [],
+  "unresolved_version_notes": [],
+  "doc_membership": {
+    "D001": {
+      "doc_id": "D001",
+      "path": "annotations_export.json",
+      "sha256": "055ae116377cf77b2ea173905ee32ba6a67202af9a28b43e337cbc3faeb085c5",
+      "version": null,
+      "work_id": "W001",
+      "canonical_doc_id": "D001",
+      "version_key": null,
+      "role": "canonical",
+      "status": "indexed",
+      "readable": true,
+      "independent": true,
+      "supersedes": null,
+      "superseded_by": null,
+      "content_copy_of": null
+    },
+    "D002": {
+      "doc_id": "D002",
+      "path": "clipping.html",
+      "sha256": "f01cb741c620853e0ac08fa9bb15428d2d1398ddfcd8ddab60383222c59ea681",
+      "version": null,
+      "work_id": "W002",
+      "canonical_doc_id": "D002",
+      "version_key": null,
+      "role": "canonical",
+      "status": "indexed",
+      "readable": true,
+      "independent": true,
+      "supersedes": null,
+      "superseded_by": null,
+      "content_copy_of": null
+    }
+  },
+  "color_legend": {
+    "yellow": "key result or claim",
+    "pink": "important context",
+    "blue": "questions / verify",
+    "green": "method / reusable protocol"
+  },
+  "permissions": [
+    {
+      "doc_id": "D001",
+      "path": "annotations_export.json",
+      "mode": "0o644",
+      "readable": true,
+      "permission": null
+    },
+    {
+      "doc_id": "D002",
+      "path": "clipping.html",
+      "mode": "0o644",
+      "readable": true,
+      "permission": null
+    }
+  ],
+  "annotation_summary": {
+    "counts": {
+      "annotations": 5,
+      "by_type": {
+        "highlight": 3,
+        "marginal_note": 1,
+        "underline": 1
+      },
+      "by_color": {
+        "yellow": 1,
+        "pink": 1,
+        "(none)": 1,
+        "blue": 1,
+        "green": 1
+      },
+      "unanchored": 0,
+      "ocr_derived": 0,
+      "low_confidence": 0,
+      "merged_version_duplicates": 0,
+      "unresolved_exports": 0
+    },
+    "by_doc": [
+      {
+        "doc_id": "D001",
+        "path": "annotations_export.json",
+        "type": "json",
+        "status": "indexed",
+        "annotations": 0,
+        "by_type": {},
+        "by_color": {}
+      },
+      {
+        "doc_id": "D002",
+        "path": "clipping.html",
+        "type": "html",
+        "status": "indexed",
+        "annotations": 5,
+        "by_type": {
+          "highlight": 3,
+          "marginal_note": 1,
+          "underline": 1
+        },
+        "by_color": {
+          "yellow": 1,
+          "pink": 1,
+          "(none)": 1,
+          "blue": 1,
+          "green": 1
+        }
+      }
+    ],
+    "export_files": [
+      {
+        "path": "annotations_export.json",
+        "records": 2
+      }
+    ]
+  },
+  "stats": {
+    "documents": 2,
+    "works": 2,
+    "canonical": 2,
+    "duplicates": 0,
+    "aliases": 0,
+    "versioned_works": 0,
+    "conflicts": 0
+  }
+}

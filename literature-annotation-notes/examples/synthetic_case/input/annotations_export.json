@@ -1,0 +1,6 @@
+{"annotations": [
+  {"id": "ex1", "document": "clipping.html", "type": "underline", "color": "blue",
+   "quote": "Recovery improved by 25% after treatment.", "comment": "verify the 25% number"},
+  {"id": "ex2", "document": "clipping.html", "type": "highlight", "color": "green",
+   "quote": "Recovery was measured at 450 nm in the plate reader.", "comment": "OD450 readout"}
+]}

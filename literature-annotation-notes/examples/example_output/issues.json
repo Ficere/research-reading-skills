@@ -1,0 +1,23 @@
+{
+  "case_id": "EXAMPLE-c050aaed",
+  "generated_at": "2026-12-19T01:01:49Z",
+  "count": 2,
+  "issues": [
+    {
+      "id": "IS001",
+      "severity": "low",
+      "type": "association_candidates_only",
+      "target": "associations",
+      "detail": "8 candidate pair(s) had only one/weak signal and were NOT linked",
+      "action": "review candidate_links; add explicit basis in note_plan.json if a link is justified"
+    },
+    {
+      "id": "IS002",
+      "severity": "low",
+      "type": "question_not_found",
+      "target": "Q3",
+      "detail": "status=not_found reason=filters_excluded_all_notes blockers={\"year:value_mismatch\": 5} docs_without_annotations=['annotations_export.json']",
+      "action": "inspect filters/query plan/notes extraction; never relax hard filters silently"
+    }
+  ]
+}

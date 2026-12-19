@@ -1,0 +1,42 @@
+{
+ "answers": [
+  {
+   "id": "Q1",
+   "status": "answered",
+   "answer": "关于恢复结果：批注 N001 记录恢复率提高 25%；N003 提供背景（metformin 激活肝细胞 AMPK）。",
+   "claims": [
+    {
+     "text": "Recovery improved by 25% after treatment.",
+     "hit_ids": [
+      "Q1-H2"
+     ]
+    },
+    {
+     "text": "Metformin activates AMPK in liver cells.",
+     "hit_ids": [
+      "Q1-H1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Q2",
+   "status": "answered",
+   "answer": "方法批注 N002：孵育 30 分钟。",
+   "claims": [
+    {
+     "text": "Protocol: incubate for 30 minutes.",
+     "hit_ids": [
+      "Q2-H1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Q3",
+   "status": "not_found",
+   "answer": "没有 2024 年的文档：年份过滤排除了全部笔记，未放宽条件。",
+   "claims": []
+  }
+ ]
+}

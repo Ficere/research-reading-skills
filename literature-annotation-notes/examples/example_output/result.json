@@ -1,0 +1,213 @@
+{
+  "case_id": "EXAMPLE-c050aaed",
+  "status": "ok",
+  "generated_at": "2026-12-19T01:01:49Z",
+  "summary": {
+    "documents": 2,
+    "indexed": 2,
+    "needs_ocr": 0,
+    "inaccessible": 0,
+    "unsupported": 0,
+    "works": 2,
+    "duplicates": 0,
+    "aliases": 0,
+    "annotations": 5,
+    "annotations_by_type": {
+      "highlight": 3,
+      "marginal_note": 1,
+      "underline": 1
+    },
+    "annotations_unanchored": 0,
+    "annotations_low_confidence": 0,
+    "annotations_ocr_derived": 0,
+    "annotations_merged_version_duplicates": 0,
+    "notes": 5,
+    "notes_by_type": {
+      "finding": 1,
+      "method": 1,
+      "context": 1,
+      "question": 1,
+      "reusable": 1
+    },
+    "notes_from_plan": 4,
+    "links": 2,
+    "candidate_links": 8,
+    "questions": 3,
+    "answered": 2,
+    "partial_answers": 0,
+    "not_found": 1,
+    "needs_review": 0,
+    "hits": 4,
+    "issues": 2,
+    "verification_errors": 0
+  },
+  "outputs": {
+    "annotations": "annotations.json",
+    "notes": "notes.json",
+    "associations": "associations.json",
+    "answers": "answers.json",
+    "search_results": "search_results.json",
+    "library_index": "library_index.json",
+    "report": "report.md",
+    "issues": "issues.json",
+    "operations_log": "operations_log.json"
+  },
+  "answer_status": {
+    "Q1": "answered",
+    "Q2": "answered",
+    "Q3": "not_found"
+  },
+  "library_summary": {
+    "documents": 2,
+    "works": 2,
+    "duplicates": 0,
+    "aliases": 0,
+    "summary": {
+      "files": 2,
+      "indexed": 2,
+      "needs_ocr": 0,
+      "inaccessible": 0,
+      "parse_failed": 0,
+      "empty_text": 0,
+      "unsupported": 0,
+      "blocks": 7,
+      "text_chars": 543,
+      "by_type": {
+        "json": 1,
+        "html": 1
+      }
+    }
+  },
+  "annotations_summary": {
+    "counts": {
+      "annotations": 5,
+      "by_type": {
+        "highlight": 3,
+        "marginal_note": 1,
+        "underline": 1
+      },
+      "by_color": {
+        "yellow": 1,
+        "pink": 1,
+        "(none)": 1,
+        "blue": 1,
+        "green": 1
+      },
+      "unanchored": 0,
+      "ocr_derived": 0,
+      "low_confidence": 0,
+      "merged_version_duplicates": 0,
+      "unresolved_exports": 0
+    },
+    "color_legend": {
+      "yellow": "key result or claim",
+      "pink": "important context",
+      "blue": "questions / verify",
+      "green": "method / reusable protocol"
+    }
+  },
+  "notes_summary": {
+    "stats": {
+      "annotations": 5,
+      "notes": 5,
+      "by_type": {
+        "finding": 1,
+        "method": 1,
+        "context": 1,
+        "question": 1,
+        "reusable": 1
+      },
+      "from_plan": 4,
+      "heuristic": 1,
+      "annotations_covered": 5,
+      "annotations_without_note": 0,
+      "annotations_in_multiple_notes": 0,
+      "plan_errors": 0,
+      "claims": 4,
+      "with_anchor": 5
+    }
+  },
+  "associations_summary": {
+    "stats": {
+      "notes": 5,
+      "pairs_scored": 10,
+      "links": 2,
+      "candidate_links": 8,
+      "explicit_links": 1,
+      "auto_links": 1,
+      "by_signal_type": {
+        "shared_tag": 1,
+        "same_work": 2,
+        "shared_author": 2,
+        "same_project": 2
+      },
+      "unresolved_explicit_links": 0,
+      "tags_indexed": 12,
+      "entities_indexed": 5,
+      "authors_indexed": 2,
+      "projects_indexed": 1,
+      "links_blocked_as_candidates": 8
+    }
+  },
+  "evidence_summary": {
+    "hits": 4,
+    "independent_sources": [
+      "W002"
+    ]
+  },
+  "issue_items": [
+    {
+      "id": "IS001",
+      "severity": "low",
+      "type": "association_candidates_only",
+      "target": "associations",
+      "detail": "8 candidate pair(s) had only one/weak signal and were NOT linked",
+      "action": "review candidate_links; add explicit basis in note_plan.json if a link is justified"
+    },
+    {
+      "id": "IS002",
+      "severity": "low",
+      "type": "question_not_found",
+      "target": "Q3",
+      "detail": "status=not_found reason=filters_excluded_all_notes blockers={\"year:value_mismatch\": 5} docs_without_annotations=['annotations_export.json']",
+      "action": "inspect filters/query plan/notes extraction; never relax hard filters silently"
+    }
+  ],
+  "limitations": [
+    "Annotation extraction relies on embedded PDF annotations, DOCX highlights/comments and HTML markup; handwritten/ink/scan marks need rendered-page reading and agent sidecars (marked ocr_derived/low confidence).",
+    "Associations are explainable multi-signal links (shared tag/entity, same work/author/project, lexical similarity); single shared terms are candidates only. Semantic links not backed by these signals are left to note_plan/case explicit links."
+  ],
+  "sources": {
+    "input_dir": "outputs/examples/synthetic_case/input",
+    "case_json": "outputs/examples/synthetic_case/input/case.json",
+    "task_md": "outputs/examples/synthetic_case/input/task.md",
+    "documents": [
+      {
+        "doc_id": "D001",
+        "path": "annotations_export.json",
+        "sha256": "055ae116377cf77b2ea173905ee32ba6a67202af9a28b43e337cbc3faeb085c5"
+      },
+      {
+        "doc_id": "D002",
+        "path": "clipping.html",
+        "sha256": "f01cb741c620853e0ac08fa9bb15428d2d1398ddfcd8ddab60383222c59ea681"
+      }
+    ]
+  },
+  "run": {
+    "skill": "literature-annotation-notes",
+    "skill_version": "1.0.0",
+    "work_dir": "/tmp/exc05",
+    "generated_at": "2026-12-19T01:01:49Z",
+    "python": "3.14.6"
+  },
+  "annotations": "annotations.json",
+  "notes": "notes.json",
+  "associations": "associations.json",
+  "answers": "answers.json",
+  "search_results": "search_results.json",
+  "library_index": "library_index.json",
+  "report": "report.md",
+  "issues": "issues.json",
+  "operations_log": "operations_log.json"
+}

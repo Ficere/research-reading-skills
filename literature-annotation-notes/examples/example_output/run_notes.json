@@ -1,0 +1,41 @@
+{
+  "skill": "literature-annotation-notes",
+  "skill_version": "1.0.0",
+  "case_id": "EXAMPLE-c050aaed",
+  "status": null,
+  "generated_at": "2026-12-19T01:01:49Z",
+  "python": "3.14.6",
+  "inputs": {
+    "input_dir": "outputs/examples/synthetic_case/input",
+    "case_json": "outputs/examples/synthetic_case/input/case.json",
+    "task_md": "outputs/examples/synthetic_case/input/task.md",
+    "documents": [
+      "annotations_export.json",
+      "clipping.html"
+    ]
+  },
+  "note_plan_used": true,
+  "answer_plan_present": true,
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "checks": [
+      "E1 questions/results: 3 case questions, 3 results",
+      "E2 annotations checked: 5 (of 5)",
+      "E3 notes checked: 5; claims checked: 5",
+      "E4 links checked: 2; candidates: 8",
+      "E5 hits checked: 4"
+    ],
+    "hits": 4,
+    "questions": 3,
+    "notes": 5,
+    "annotations": 5,
+    "links": 2,
+    "answer_plan_present": true
+  },
+  "limitations": [
+    "Annotation extraction relies on embedded PDF annotations, DOCX highlights/comments and HTML markup; handwritten/ink/scan marks need rendered-page reading and agent sidecars (marked ocr_derived/low confidence).",
+    "Associations are explainable multi-signal links (shared tag/entity, same work/author/project, lexical similarity); single shared terms are candidates only. Semantic links not backed by these signals are left to note_plan/case explicit links."
+  ],
+  "recovery_log_present": false
+}

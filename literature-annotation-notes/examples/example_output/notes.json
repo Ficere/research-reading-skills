@@ -1,0 +1,432 @@
+{
+  "case_id": "EXAMPLE-c050aaed",
+  "generated_at": "2026-12-19T01:01:49Z",
+  "note_plan_used": true,
+  "stats": {
+    "annotations": 5,
+    "notes": 5,
+    "by_type": {
+      "finding": 1,
+      "method": 1,
+      "context": 1,
+      "question": 1,
+      "reusable": 1
+    },
+    "from_plan": 4,
+    "heuristic": 1,
+    "annotations_covered": 5,
+    "annotations_without_note": 0,
+    "annotations_in_multiple_notes": 0,
+    "plan_errors": 0,
+    "claims": 4,
+    "with_anchor": 5
+  },
+  "plan_errors": [],
+  "annotation_to_notes": {
+    "A001": [
+      "N001"
+    ],
+    "A003": [
+      "N002"
+    ],
+    "A002": [
+      "N003"
+    ],
+    "A004": [
+      "N004"
+    ],
+    "A005": [
+      "N005"
+    ]
+  },
+  "notes": [
+    {
+      "note_id": "N001",
+      "type": "finding",
+      "summary": "关键结果：处理后恢复率提高 25%。",
+      "claims": [
+        {
+          "text": "Recovery improved by 25% after treatment.",
+          "annotation_ids": [
+            "A001"
+          ]
+        }
+      ],
+      "excerpt": "Recovery improved by 25% after treatment.",
+      "excerpt_source": "annotation_quote",
+      "excerpt_sha256": "bf3a838405f0aec5740a444abe426b8b6c8ba6b6ebea7fbf758bdca3cd089ee9",
+      "annotation_ids": [
+        "A001"
+      ],
+      "basis_annotation_ids": [
+        "A001"
+      ],
+      "question_ids": [
+        "Q1"
+      ],
+      "tags": [
+        "recovery",
+        "result"
+      ],
+      "entities": [
+        "Recovery"
+      ],
+      "notes": "",
+      "confidence": "high",
+      "doc_id": "D002",
+      "path": "clipping.html",
+      "title": "Web clipping example",
+      "work_id": "W002",
+      "canonical_doc_id": "D002",
+      "version": null,
+      "role": "canonical",
+      "independent": true,
+      "color": "yellow",
+      "color_meaning": "key result or claim",
+      "anchor": {
+        "block_id": "D002:b0002",
+        "section": "Lab blog: recovery pilot",
+        "page": null,
+        "char_start": 14,
+        "char_end": 55,
+        "match": "verbatim",
+        "overlap": null,
+        "rect": null
+      },
+      "source_annotations": [
+        {
+          "annotation_id": "A001",
+          "doc_id": "D002",
+          "page": null,
+          "quote": "Recovery improved by 25% after treatment.",
+          "comment": "key result for our assay",
+          "anchor": {
+            "block_id": "D002:b0002",
+            "section": "Lab blog: recovery pilot",
+            "page": null,
+            "char_start": 14,
+            "char_end": 55,
+            "match": "verbatim",
+            "overlap": null,
+            "rect": null
+          },
+          "independent": true
+        }
+      ],
+      "provenance": {
+        "generated_by": "note_plan",
+        "plan_note_id": "N001"
+      },
+      "created_at": "2026-12-19T01:01:33Z"
+    },
+    {
+      "note_id": "N002",
+      "type": "method",
+      "summary": "可复用方法：孵育 30 分钟。",
+      "claims": [
+        {
+          "text": "Protocol: incubate for 30 minutes.",
+          "annotation_ids": [
+            "A003"
+          ]
+        }
+      ],
+      "excerpt": "Protocol: incubate for 30 minutes.",
+      "excerpt_source": "annotation_quote",
+      "excerpt_sha256": "4bb8c4665c3e423653181dbc265ed574a7a446b65bfacfe2748d4598870264f8",
+      "annotation_ids": [
+        "A003"
+      ],
+      "basis_annotation_ids": [
+        "A003"
+      ],
+      "question_ids": [
+        "Q2"
+      ],
+      "tags": [
+        "protocol",
+        "incubation"
+      ],
+      "entities": [
+        "incubation"
+      ],
+      "notes": "",
+      "confidence": "medium",
+      "doc_id": "D002",
+      "path": "clipping.html",
+      "title": "Web clipping example",
+      "work_id": "W002",
+      "canonical_doc_id": "D002",
+      "version": null,
+      "role": "canonical",
+      "independent": true,
+      "color": "",
+      "color_meaning": "",
+      "anchor": {
+        "block_id": "D002:b0004",
+        "section": "Lab blog: recovery pilot",
+        "page": null,
+        "char_start": 15,
+        "char_end": 49,
+        "match": "verbatim",
+        "overlap": null,
+        "rect": null
+      },
+      "source_annotations": [
+        {
+          "annotation_id": "A003",
+          "doc_id": "D002",
+          "page": null,
+          "quote": "Protocol: incubate for 30 minutes.",
+          "comment": "reuse this protocol",
+          "anchor": {
+            "block_id": "D002:b0004",
+            "section": "Lab blog: recovery pilot",
+            "page": null,
+            "char_start": 15,
+            "char_end": 49,
+            "match": "verbatim",
+            "overlap": null,
+            "rect": null
+          },
+          "independent": true
+        }
+      ],
+      "provenance": {
+        "generated_by": "note_plan",
+        "plan_note_id": "N002"
+      },
+      "created_at": "2026-12-19T01:01:33Z"
+    },
+    {
+      "note_id": "N003",
+      "type": "context",
+      "summary": "背景：metformin 在肝细胞中激活 AMPK。",
+      "claims": [
+        {
+          "text": "Metformin activates AMPK in liver cells.",
+          "annotation_ids": [
+            "A002"
+          ]
+        }
+      ],
+      "excerpt": "Metformin activates AMPK in liver cells.",
+      "excerpt_source": "annotation_quote",
+      "excerpt_sha256": "51681276718c628ae21b94ac2abb38922b3ce30c143d29875d93d47397a1eba1",
+      "annotation_ids": [
+        "A002"
+      ],
+      "basis_annotation_ids": [
+        "A002"
+      ],
+      "question_ids": [
+        "Q1"
+      ],
+      "tags": [
+        "AMPK",
+        "metformin"
+      ],
+      "entities": [
+        "AMPK",
+        "Metformin"
+      ],
+      "notes": "",
+      "confidence": "medium",
+      "doc_id": "D002",
+      "path": "clipping.html",
+      "title": "Web clipping example",
+      "work_id": "W002",
+      "canonical_doc_id": "D002",
+      "version": null,
+      "role": "canonical",
+      "independent": true,
+      "color": "pink",
+      "color_meaning": "important context",
+      "anchor": {
+        "block_id": "D002:b0003",
+        "section": "Lab blog: recovery pilot",
+        "page": null,
+        "char_start": 12,
+        "char_end": 52,
+        "match": "verbatim",
+        "overlap": null,
+        "rect": null
+      },
+      "source_annotations": [
+        {
+          "annotation_id": "A002",
+          "doc_id": "D002",
+          "page": null,
+          "quote": "Metformin activates AMPK in liver cells.",
+          "comment": "background context",
+          "anchor": {
+            "block_id": "D002:b0003",
+            "section": "Lab blog: recovery pilot",
+            "page": null,
+            "char_start": 12,
+            "char_end": 52,
+            "match": "verbatim",
+            "overlap": null,
+            "rect": null
+          },
+          "independent": true
+        }
+      ],
+      "provenance": {
+        "generated_by": "note_plan",
+        "plan_note_id": "N003"
+      },
+      "created_at": "2026-12-19T01:01:33Z"
+    },
+    {
+      "note_id": "N004",
+      "type": "question",
+      "summary": "待核对：25% 这个数字是否可靠？",
+      "claims": [
+        {
+          "text": "Recovery improved by 25% after treatment.",
+          "annotation_ids": [
+            "A004"
+          ]
+        }
+      ],
+      "excerpt": "Recovery improved by 25% after treatment.",
+      "excerpt_source": "annotation_quote",
+      "excerpt_sha256": "bf3a838405f0aec5740a444abe426b8b6c8ba6b6ebea7fbf758bdca3cd089ee9",
+      "annotation_ids": [
+        "A004"
+      ],
+      "basis_annotation_ids": [
+        "A004"
+      ],
+      "question_ids": [
+        "Q1"
+      ],
+      "tags": [
+        "verify"
+      ],
+      "entities": [],
+      "notes": "",
+      "confidence": "medium",
+      "doc_id": "D002",
+      "path": "clipping.html",
+      "title": "Web clipping example",
+      "work_id": "W002",
+      "canonical_doc_id": "D002",
+      "version": null,
+      "role": "canonical",
+      "independent": true,
+      "color": "blue",
+      "color_meaning": "questions / verify",
+      "anchor": {
+        "block_id": "D002:b0002",
+        "section": "Lab blog: recovery pilot",
+        "page": null,
+        "char_start": 14,
+        "char_end": 55,
+        "match": "verbatim",
+        "overlap": null,
+        "rect": null
+      },
+      "source_annotations": [
+        {
+          "annotation_id": "A004",
+          "doc_id": "D002",
+          "page": null,
+          "quote": "Recovery improved by 25% after treatment.",
+          "comment": "verify the 25% number",
+          "anchor": {
+            "block_id": "D002:b0002",
+            "section": "Lab blog: recovery pilot",
+            "page": null,
+            "char_start": 14,
+            "char_end": 55,
+            "match": "verbatim",
+            "overlap": null,
+            "rect": null
+          },
+          "independent": true
+        }
+      ],
+      "provenance": {
+        "generated_by": "note_plan",
+        "plan_note_id": "N004"
+      },
+      "created_at": "2026-12-19T01:01:33Z"
+    },
+    {
+      "note_id": "N005",
+      "type": "reusable",
+      "summary": "OD450 readout",
+      "claims": [],
+      "excerpt": "Recovery was measured at 450 nm in the plate reader.",
+      "excerpt_source": "annotation_quote",
+      "excerpt_sha256": "068287e72fdcb70156ce996f29dfd750b6763f99d2e8bb21337e662eb5e86034",
+      "annotation_ids": [
+        "A005"
+      ],
+      "basis_annotation_ids": [
+        "A005"
+      ],
+      "question_ids": [],
+      "tags": [
+        "recovery",
+        "plate",
+        "reader",
+        "readout",
+        "clipping",
+        "example"
+      ],
+      "entities": [
+        "OD450"
+      ],
+      "notes": "",
+      "confidence": "high",
+      "doc_id": "D002",
+      "path": "clipping.html",
+      "title": "Web clipping example",
+      "work_id": "W002",
+      "canonical_doc_id": "D002",
+      "version": null,
+      "role": "canonical",
+      "independent": true,
+      "color": "green",
+      "color_meaning": "method / reusable protocol",
+      "anchor": {
+        "block_id": "D002:b0005",
+        "section": "Lab blog: recovery pilot",
+        "page": null,
+        "char_start": 9,
+        "char_end": 61,
+        "match": "verbatim",
+        "overlap": null,
+        "rect": null
+      },
+      "source_annotations": [
+        {
+          "annotation_id": "A005",
+          "doc_id": "D002",
+          "page": null,
+          "quote": "Recovery was measured at 450 nm in the plate reader.",
+          "comment": "OD450 readout",
+          "anchor": {
+            "block_id": "D002:b0005",
+            "section": "Lab blog: recovery pilot",
+            "page": null,
+            "char_start": 9,
+            "char_end": 61,
+            "match": "verbatim",
+            "overlap": null,
+            "rect": null
+          },
+          "independent": true
+        }
+      ],
+      "provenance": {
+        "generated_by": "heuristic",
+        "plan_note_id": null
+      },
+      "created_at": "2026-12-19T01:01:33Z"
+    }
+  ]
+}
