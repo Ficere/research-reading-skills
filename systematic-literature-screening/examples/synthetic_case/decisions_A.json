@@ -1,0 +1,158 @@
+{
+  "annotator": "A",
+  "criteria_version": "v1",
+  "decisions": [
+    {
+      "record_id": "R001",
+      "decision": "include",
+      "reason_code": "INC",
+      "criteria_met": [
+        "I1",
+        "I2",
+        "I3",
+        "I4"
+      ],
+      "evidence": [
+        {
+          "field": "title",
+          "quote": "a randomised controlled trial"
+        },
+        {
+          "field": "abstract",
+          "quote": "We randomised 120 critically ill adults admitted to the ICU to early mobilisation within 48 h of admission or standard care."
+        },
+        {
+          "field": "abstract",
+          "quote": "The primary outcome was ICU-acquired weakness"
+        }
+      ],
+      "note": "RCT in ICU adults with early mobilisation and ICU-AW outcome."
+    },
+    {
+      "record_id": "R002",
+      "decision": "include",
+      "reason_code": "INC",
+      "criteria_met": [
+        "I1",
+        "I2",
+        "I3",
+        "I4"
+      ],
+      "evidence": [
+        {
+          "field": "abstract",
+          "quote": "We enrolled 90 adults in the intensive care unit and randomly assigned them to early mobilisation or usual care."
+        },
+        {
+          "field": "abstract",
+          "quote": "Muscle strength was measured with the Medical Research Council sum score."
+        }
+      ],
+      "note": "Muscle strength is an eligible outcome."
+    },
+    {
+      "record_id": "R003",
+      "decision": "include",
+      "reason_code": "INC",
+      "criteria_met": [
+        "I1",
+        "I2",
+        "I3",
+        "I4"
+      ],
+      "evidence": [
+        {
+          "field": "abstract",
+          "quote": "200 critically ill adults were assigned to early mobilisation started within 24 h of ICU admission or standard care."
+        },
+        {
+          "field": "abstract",
+          "quote": "The primary outcome, ICU-acquired weakness at discharge"
+        }
+      ],
+      "note": "Published version of the joined preprint record; included once."
+    },
+    {
+      "record_id": "R004",
+      "decision": "exclude",
+      "reason_code": "E1",
+      "evidence": [
+        {
+          "field": "title",
+          "quote": "murine model of sepsis"
+        }
+      ],
+      "note": "Animal study."
+    },
+    {
+      "record_id": "R005",
+      "decision": "exclude",
+      "reason_code": "E3",
+      "evidence": [
+        {
+          "field": "abstract",
+          "quote": "No muscle strength or ICU-acquired weakness was measured."
+        }
+      ],
+      "note": "Only mortality reported."
+    },
+    {
+      "record_id": "R006",
+      "decision": "exclude",
+      "reason_code": "E4",
+      "evidence": [
+        {
+          "field": "abstract",
+          "quote": "As a systematic review, this article reports no new primary data."
+        }
+      ],
+      "note": "Secondary study."
+    },
+    {
+      "record_id": "R009",
+      "decision": "include",
+      "reason_code": "INC",
+      "criteria_met": [
+        "I1",
+        "I2",
+        "I3",
+        "I4"
+      ],
+      "evidence": [
+        {
+          "field": "abstract",
+          "quote": "We randomised 140 patients from general wards and the ICU to early mobilisation or standard care."
+        },
+        {
+          "field": "abstract",
+          "quote": "ICU-acquired weakness was measured at discharge."
+        }
+      ],
+      "note": "ICU-acquired weakness measured; includes critically ill adults."
+    },
+    {
+      "record_id": "R010",
+      "decision": "exclude",
+      "reason_code": "E2",
+      "evidence": [
+        {
+          "field": "abstract",
+          "quote": "the intervention was not early mobilisation"
+        }
+      ],
+      "note": "Passive limb movement only."
+    },
+    {
+      "record_id": "R011",
+      "decision": "exclude",
+      "reason_code": "E5",
+      "evidence": [
+        {
+          "field": "language",
+          "quote": "Chinese"
+        }
+      ],
+      "note": "Language limit."
+    }
+  ]
+}

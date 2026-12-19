@@ -1,0 +1,519 @@
+{
+  "generated_at": "2026-12-19T07:54:46+08:00",
+  "input_count": 11,
+  "unique_count": 9,
+  "duplicates_removed": 2,
+  "merged_group_count": 2,
+  "clusters": [
+    {
+      "cluster_id": "C01",
+      "primary_id": "R001",
+      "member_ids": [
+        "R001",
+        "R007"
+      ],
+      "rule_counts": {
+        "D1_same_doi": 1
+      },
+      "confidence": "high",
+      "evidence": [
+        {
+          "a": "R001",
+          "b": "R007",
+          "rule": "D1_same_doi",
+          "evidence": {
+            "title_similarity": 1.0,
+            "doi_a": "10.5555/selfscreen.001",
+            "doi_b": "10.5555/selfscreen.001",
+            "pmid_a": "90000001",
+            "pmid_b": null,
+            "arxiv_a": null,
+            "arxiv_b": null,
+            "shared_author_keys": [
+              "example",
+              "lena",
+              "lena synthetic",
+              "marcus",
+              "marcus example",
+              "synthetic"
+            ],
+            "author_overlap_count": 6,
+            "year_a": 2021,
+            "year_b": 2021,
+            "venue_a": "Journal of Critical Care (synthetic)",
+            "venue_b": "Journal of Critical Care (synthetic)",
+            "type_a": "journal",
+            "type_b": "journal"
+          }
+        }
+      ],
+      "title": "Early mobilisation within 48 hours of ICU admission and ICU-acquired weakness: a randomised controlled trial",
+      "source_exports": [
+        "Embase",
+        "PubMed"
+      ]
+    },
+    {
+      "cluster_id": "C03",
+      "primary_id": "R003",
+      "member_ids": [
+        "R003",
+        "R008"
+      ],
+      "rule_counts": {
+        "D4_preprint_published_version": 1
+      },
+      "confidence": "high",
+      "evidence": [
+        {
+          "a": "R003",
+          "b": "R008",
+          "rule": "D4_preprint_published_version",
+          "evidence": {
+            "title_similarity": 1.0,
+            "doi_a": "10.5555/selfscreen.003",
+            "doi_b": "10.5555/selfscreen.003.preprint",
+            "pmid_a": "90000003",
+            "pmid_b": null,
+            "arxiv_a": null,
+            "arxiv_b": null,
+            "shared_author_keys": [
+              "daniel",
+              "daniel example",
+              "example",
+              "sofia",
+              "sofia synthetic",
+              "synthetic"
+            ],
+            "author_overlap_count": 6,
+            "year_a": 2023,
+            "year_b": 2022,
+            "venue_a": "Intensive Care Medicine Synthetic",
+            "venue_b": "medRxiv",
+            "type_a": "journal",
+            "type_b": "preprint"
+          }
+        }
+      ],
+      "title": "Early mobilisation in the ICU and ICU-acquired weakness: the MOBILISE randomised trial",
+      "source_exports": [
+        "Embase",
+        "PubMed"
+      ]
+    }
+  ],
+  "record_to_cluster": {
+    "R001": "C01",
+    "R007": "C01",
+    "R002": "C02",
+    "R003": "C03",
+    "R008": "C03",
+    "R004": "C04",
+    "R005": "C05",
+    "R006": "C06",
+    "R009": "C07",
+    "R010": "C08",
+    "R011": "C09"
+  },
+  "possible_duplicates": [
+    {
+      "record_ids": [
+        "R005",
+        "R010"
+      ],
+      "rule": "P_title_similar_author_overlap",
+      "evidence": {
+        "title_similarity": 0.869,
+        "doi_a": "10.5555/selfscreen.005",
+        "doi_b": "10.5555/selfscreen.010",
+        "pmid_a": "90000005",
+        "pmid_b": null,
+        "arxiv_a": null,
+        "arxiv_b": null,
+        "shared_author_keys": [
+          "example",
+          "grace",
+          "grace synthetic",
+          "henry",
+          "henry example",
+          "synthetic"
+        ],
+        "author_overlap_count": 6,
+        "year_a": 2021,
+        "year_b": 2018,
+        "venue_a": "Journal of Critical Care (synthetic)",
+        "venue_b": "Critical Care Reports (synthetic)",
+        "type_a": "journal",
+        "type_b": "journal"
+      },
+      "action": "NOT merged; flagged for human duplicate check"
+    }
+  ],
+  "metadata_conflicts": [],
+  "rules": {
+    "D1_same_doi": "duplicate: DOI identical",
+    "D2_same_pmid": "duplicate: PMID identical",
+    "D2_same_arxiv": "duplicate: arXiv id identical",
+    "D3_same_title_author_year": "duplicate: title similarity >= .90, >=1 shared author, year compatible",
+    "D4_preprint_published_version": "version relation: same study preprint + published record",
+    "possible": "not merged, human check required"
+  },
+  "closure": {
+    "identified": 11,
+    "duplicates_removed": 2,
+    "unique": 9,
+    "closes": true
+  },
+  "case_id": "SELF-SCREEN-01",
+  "merged_records": [
+    {
+      "record_id": "R001",
+      "cluster_id": "C01",
+      "merged_from": [
+        {
+          "id": "R007",
+          "source_exports": [
+            "Embase"
+          ],
+          "source_refs": [
+            "case.json.exports[1].records"
+          ]
+        }
+      ],
+      "source_exports": [
+        "Embase",
+        "PubMed"
+      ],
+      "field_provenance": {
+        "title": [
+          "R001"
+        ],
+        "abstract": [
+          "R001"
+        ],
+        "authors": [
+          "R001"
+        ],
+        "year": [
+          "R001"
+        ],
+        "venue": [
+          "R001"
+        ],
+        "doi": [
+          "R001"
+        ],
+        "pmid": [
+          "R001"
+        ],
+        "language": [
+          "R001"
+        ],
+        "type": [
+          "R001"
+        ]
+      }
+    },
+    {
+      "record_id": "R002",
+      "cluster_id": "C02",
+      "merged_from": [],
+      "source_exports": [
+        "PubMed"
+      ],
+      "field_provenance": {
+        "title": [
+          "R002"
+        ],
+        "abstract": [
+          "R002"
+        ],
+        "authors": [
+          "R002"
+        ],
+        "year": [
+          "R002"
+        ],
+        "venue": [
+          "R002"
+        ],
+        "doi": [
+          "R002"
+        ],
+        "pmid": [
+          "R002"
+        ],
+        "language": [
+          "R002"
+        ],
+        "type": [
+          "R002"
+        ]
+      }
+    },
+    {
+      "record_id": "R003",
+      "cluster_id": "C03",
+      "merged_from": [
+        {
+          "id": "R008",
+          "source_exports": [
+            "Embase"
+          ],
+          "source_refs": [
+            "case.json.exports[1].records"
+          ]
+        }
+      ],
+      "source_exports": [
+        "Embase",
+        "PubMed"
+      ],
+      "field_provenance": {
+        "title": [
+          "R003"
+        ],
+        "abstract": [
+          "R003"
+        ],
+        "authors": [
+          "R003"
+        ],
+        "year": [
+          "R003"
+        ],
+        "venue": [
+          "R003"
+        ],
+        "doi": [
+          "R003"
+        ],
+        "pmid": [
+          "R003"
+        ],
+        "language": [
+          "R003"
+        ],
+        "type": [
+          "R003"
+        ]
+      }
+    },
+    {
+      "record_id": "R004",
+      "cluster_id": "C04",
+      "merged_from": [],
+      "source_exports": [
+        "PubMed"
+      ],
+      "field_provenance": {
+        "title": [
+          "R004"
+        ],
+        "abstract": [
+          "R004"
+        ],
+        "authors": [
+          "R004"
+        ],
+        "year": [
+          "R004"
+        ],
+        "venue": [
+          "R004"
+        ],
+        "doi": [
+          "R004"
+        ],
+        "pmid": [
+          "R004"
+        ],
+        "language": [
+          "R004"
+        ],
+        "type": [
+          "R004"
+        ]
+      }
+    },
+    {
+      "record_id": "R005",
+      "cluster_id": "C05",
+      "merged_from": [],
+      "source_exports": [
+        "PubMed"
+      ],
+      "field_provenance": {
+        "title": [
+          "R005"
+        ],
+        "abstract": [
+          "R005"
+        ],
+        "authors": [
+          "R005"
+        ],
+        "year": [
+          "R005"
+        ],
+        "venue": [
+          "R005"
+        ],
+        "doi": [
+          "R005"
+        ],
+        "pmid": [
+          "R005"
+        ],
+        "language": [
+          "R005"
+        ],
+        "type": [
+          "R005"
+        ]
+      }
+    },
+    {
+      "record_id": "R006",
+      "cluster_id": "C06",
+      "merged_from": [],
+      "source_exports": [
+        "PubMed"
+      ],
+      "field_provenance": {
+        "title": [
+          "R006"
+        ],
+        "abstract": [
+          "R006"
+        ],
+        "authors": [
+          "R006"
+        ],
+        "year": [
+          "R006"
+        ],
+        "venue": [
+          "R006"
+        ],
+        "doi": [
+          "R006"
+        ],
+        "pmid": [
+          "R006"
+        ],
+        "language": [
+          "R006"
+        ],
+        "type": [
+          "R006"
+        ]
+      }
+    },
+    {
+      "record_id": "R009",
+      "cluster_id": "C07",
+      "merged_from": [],
+      "source_exports": [
+        "Embase"
+      ],
+      "field_provenance": {
+        "title": [
+          "R009"
+        ],
+        "abstract": [
+          "R009"
+        ],
+        "authors": [
+          "R009"
+        ],
+        "year": [
+          "R009"
+        ],
+        "venue": [
+          "R009"
+        ],
+        "doi": [
+          "R009"
+        ],
+        "pmid": [
+          "R009"
+        ],
+        "language": [
+          "R009"
+        ],
+        "type": [
+          "R009"
+        ]
+      }
+    },
+    {
+      "record_id": "R010",
+      "cluster_id": "C08",
+      "merged_from": [],
+      "source_exports": [
+        "Embase"
+      ],
+      "field_provenance": {
+        "title": [
+          "R010"
+        ],
+        "abstract": [
+          "R010"
+        ],
+        "authors": [
+          "R010"
+        ],
+        "year": [
+          "R010"
+        ],
+        "venue": [
+          "R010"
+        ],
+        "doi": [
+          "R010"
+        ],
+        "language": [
+          "R010"
+        ],
+        "type": [
+          "R010"
+        ]
+      }
+    },
+    {
+      "record_id": "R011",
+      "cluster_id": "C09",
+      "merged_from": [],
+      "source_exports": [
+        "Embase"
+      ],
+      "field_provenance": {
+        "title": [
+          "R011"
+        ],
+        "abstract": [
+          "R011"
+        ],
+        "authors": [
+          "R011"
+        ],
+        "year": [
+          "R011"
+        ],
+        "venue": [
+          "R011"
+        ],
+        "doi": [
+          "R011"
+        ],
+        "language": [
+          "R011"
+        ],
+        "type": [
+          "R011"
+        ]
+      }
+    }
+  ]
+}

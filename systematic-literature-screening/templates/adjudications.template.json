@@ -1,0 +1,22 @@
+{
+  "adjudicator": "agent-adjudicator",
+  "adjudications": [
+    {
+      "conflict_id": "X001",
+      "status": "resolved",
+      "resolved_decision": "exclude",
+      "resolved_reason_code": "E4",
+      "rule_basis": "E4",
+      "criteria_met": [],
+      "evidence": [
+        {"field": "abstract", "quote": "verbatim fragment from the record"}
+      ],
+      "rationale": "Explain why criterion E4 governs, and why the other annotator's criterion does not (no majority, no preference without a rule)."
+    },
+    {
+      "conflict_id": "X002",
+      "status": "escalated",
+      "rationale": "Explain the unresolved point and what a human needs (e.g. full text, subgroup denominator). No fabricated information."
+    }
+  ]
+}

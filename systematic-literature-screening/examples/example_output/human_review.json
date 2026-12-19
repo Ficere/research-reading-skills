@@ -1,0 +1,102 @@
+{
+  "generated_at": "2026-12-19T07:54:46+08:00",
+  "case_id": "SELF-SCREEN-01",
+  "policy": [
+    "All include decisions are provisional until a human researcher confirms the final inclusion list against the protocol.",
+    "All refer decisions (and escalated disagreements) require a human adjudicator; the skill never forces inclusion/exclusion on unresolved conflicts.",
+    "Possible duplicates that were NOT merged require a human duplicate check.",
+    "Where the abstract is missing, any title-only judgement is provisional.",
+    "Supplied conflicting opinions are inputs to arbitrate, not ground truth."
+  ],
+  "included_requiring_confirmation": [
+    "R001",
+    "R002",
+    "R003"
+  ],
+  "refer_requiring_adjudication": [
+    "R009"
+  ],
+  "items": [
+    {
+      "record_id": "R009",
+      "reason": "unresolved annotator disagreement",
+      "conflict_id": "X002",
+      "type": "decision_conflict",
+      "a": {
+        "record_id": "R009",
+        "decision": "include",
+        "reason_code": "INC",
+        "criteria_met": [
+          "I1",
+          "I2",
+          "I3",
+          "I4"
+        ],
+        "evidence": [
+          {
+            "field": "abstract",
+            "quote": "We randomised 140 patients from general wards and the ICU to early mobilisation or standard care.",
+            "match": "exact"
+          },
+          {
+            "field": "abstract",
+            "quote": "ICU-acquired weakness was measured at discharge.",
+            "match": "exact"
+          }
+        ],
+        "note": "ICU-acquired weakness measured; includes critically ill adults."
+      },
+      "b": {
+        "record_id": "R009",
+        "decision": "exclude",
+        "reason_code": "E1",
+        "criteria_met": [],
+        "evidence": [
+          {
+            "field": "abstract",
+            "quote": "the proportion of ICU patients and the ICU subgroup result were not reported",
+            "match": "exact"
+          }
+        ],
+        "note": "Mixed ward/ICU cohort: cannot restrict to critically ill adults."
+      },
+      "status": "escalated"
+    }
+  ],
+  "possible_duplicates": [
+    {
+      "record_ids": [
+        "R005",
+        "R010"
+      ],
+      "rule": "P_title_similar_author_overlap",
+      "evidence": {
+        "title_similarity": 0.869,
+        "doi_a": "10.5555/selfscreen.005",
+        "doi_b": "10.5555/selfscreen.010",
+        "pmid_a": "90000005",
+        "pmid_b": null,
+        "arxiv_a": null,
+        "arxiv_b": null,
+        "shared_author_keys": [
+          "example",
+          "grace",
+          "grace synthetic",
+          "henry",
+          "henry example",
+          "synthetic"
+        ],
+        "author_overlap_count": 6,
+        "year_a": 2021,
+        "year_b": 2018,
+        "venue_a": "Journal of Critical Care (synthetic)",
+        "venue_b": "Critical Care Reports (synthetic)",
+        "type_a": "journal",
+        "type_b": "journal"
+      },
+      "action": "NOT merged; flagged for human duplicate check"
+    }
+  ],
+  "metadata_conflicts": [],
+  "missing_metadata": []
+}

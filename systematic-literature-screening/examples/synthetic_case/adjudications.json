@@ -1,0 +1,24 @@
+{
+  "adjudicator": "selfcheck-adjudicator",
+  "adjudications": [
+    {
+      "conflict_id": "X001",
+      "status": "resolved",
+      "resolved_decision": "exclude",
+      "resolved_reason_code": "E4",
+      "rule_basis": "E4",
+      "evidence": [
+        {
+          "field": "abstract",
+          "quote": "As a systematic review, this article reports no new primary data."
+        }
+      ],
+      "rationale": "Both annotators exclude. The governing criterion is E4 (not a primary study): the record is a systematic review and reports no new primary data. E3 is not the best fit because the review does report the outcome of interest."
+    },
+    {
+      "conflict_id": "X002",
+      "status": "escalated",
+      "rationale": "A included because ICU-acquired weakness was measured; B excluded because the cohort mixes ward and ICU patients and the ICU subgroup proportion/result is not reported. Inclusion cannot be justified from the title/abstract alone; a human must obtain the full text to determine eligibility."
+    }
+  ]
+}

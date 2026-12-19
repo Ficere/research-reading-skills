@@ -1,0 +1,455 @@
+{
+  "generated_at": "2026-12-19T07:54:46+08:00",
+  "case_id": "SELF-SCREEN-01",
+  "criteria_version": "v1",
+  "criteria_hash": "7fe6496d1ea5445275e5cc102d6b0402e7df8dece29df1397dc17789c06c12c5",
+  "counts": {
+    "records": 9,
+    "include": 3,
+    "exclude": 5,
+    "refer": 1
+  },
+  "excluded_by_reason": {
+    "E1": 1,
+    "E3": 1,
+    "E4": 1,
+    "E2": 1,
+    "E5": 1
+  },
+  "provenance_counts": {
+    "adjudicated": 1,
+    "agreement": 7,
+    "escalated": 1
+  },
+  "records": [
+    {
+      "record_id": "R001",
+      "decision": "include",
+      "reason_code": "INC",
+      "reason_text": "meets listed inclusion criteria",
+      "criteria_met": [
+        "I1",
+        "I2",
+        "I3",
+        "I4"
+      ],
+      "title": "Early mobilisation within 48 hours of ICU admission and ICU-acquired weakness: a randomised controlled trial",
+      "year": 2021,
+      "venue": "Journal of Critical Care (synthetic)",
+      "doi": "10.5555/selfscreen.001",
+      "pmid": "90000001",
+      "arxiv": "",
+      "language": "English",
+      "source_exports": [
+        "Embase",
+        "PubMed"
+      ],
+      "source_refs": [
+        "case.json.exports[0].records",
+        "case.json.exports[1].records"
+      ],
+      "merged_from": [
+        "R007"
+      ],
+      "evidence": [
+        {
+          "field": "title",
+          "quote": "a randomised controlled trial",
+          "match": "exact"
+        },
+        {
+          "field": "abstract",
+          "quote": "We randomised 120 critically ill adults admitted to the ICU to early mobilisation within 48 h of admission or standard care.",
+          "match": "exact"
+        },
+        {
+          "field": "abstract",
+          "quote": "The primary outcome was ICU-acquired weakness",
+          "match": "exact"
+        }
+      ],
+      "evidence_text": "[title] a randomised controlled trial | [abstract] We randomised 120 critically ill adults admitted to the ICU to early mobilisation within 48 h of admission or standard care. | [abstract] The primary outcome was ICU-acquired weakness",
+      "note": "RCT in ICU adults with early mobilisation and ICU-AW outcome.",
+      "provenance": "agreement",
+      "conflict_id": null,
+      "record_source_ref": "case.json.exports[0].records"
+    },
+    {
+      "record_id": "R002",
+      "decision": "include",
+      "reason_code": "INC",
+      "reason_text": "meets listed inclusion criteria",
+      "criteria_met": [
+        "I1",
+        "I2",
+        "I3",
+        "I4"
+      ],
+      "title": "Early mobilisation and muscle strength in critically ill adults: a randomised trial",
+      "year": 2022,
+      "venue": "Critical Care Synthetic",
+      "doi": "10.5555/selfscreen.002",
+      "pmid": "90000002",
+      "arxiv": "",
+      "language": "English",
+      "source_exports": [
+        "PubMed"
+      ],
+      "source_refs": [
+        "case.json.exports[0].records"
+      ],
+      "merged_from": [],
+      "evidence": [
+        {
+          "field": "abstract",
+          "quote": "We enrolled 90 adults in the intensive care unit and randomly assigned them to early mobilisation or usual care.",
+          "match": "exact"
+        },
+        {
+          "field": "abstract",
+          "quote": "Muscle strength was measured with the Medical Research Council sum score.",
+          "match": "exact"
+        }
+      ],
+      "evidence_text": "[abstract] We enrolled 90 adults in the intensive care unit and randomly assigned them to early mobilisation or usual care. | [abstract] Muscle strength was measured with the Medical Research Council sum score.",
+      "note": "Muscle strength is an eligible outcome.",
+      "provenance": "agreement",
+      "conflict_id": null,
+      "record_source_ref": "case.json.exports[0].records"
+    },
+    {
+      "record_id": "R003",
+      "decision": "include",
+      "reason_code": "INC",
+      "reason_text": "meets listed inclusion criteria",
+      "criteria_met": [
+        "I1",
+        "I2",
+        "I3",
+        "I4"
+      ],
+      "title": "Early mobilisation in the ICU and ICU-acquired weakness: the MOBILISE randomised trial",
+      "year": 2023,
+      "venue": "Intensive Care Medicine Synthetic",
+      "doi": "10.5555/selfscreen.003",
+      "pmid": "90000003",
+      "arxiv": "",
+      "language": "English",
+      "source_exports": [
+        "Embase",
+        "PubMed"
+      ],
+      "source_refs": [
+        "case.json.exports[0].records",
+        "case.json.exports[1].records"
+      ],
+      "merged_from": [
+        "R008"
+      ],
+      "evidence": [
+        {
+          "field": "abstract",
+          "quote": "200 critically ill adults were assigned to early mobilisation started within 24 h of ICU admission or standard care.",
+          "match": "exact"
+        },
+        {
+          "field": "abstract",
+          "quote": "The primary outcome, ICU-acquired weakness at discharge",
+          "match": "exact"
+        }
+      ],
+      "evidence_text": "[abstract] 200 critically ill adults were assigned to early mobilisation started within 24 h of ICU admission or standard care. | [abstract] The primary outcome, ICU-acquired weakness at discharge",
+      "note": "Published version of the joined preprint record; included once.",
+      "provenance": "agreement",
+      "conflict_id": null,
+      "record_source_ref": "case.json.exports[0].records"
+    },
+    {
+      "record_id": "R004",
+      "decision": "exclude",
+      "reason_code": "E1",
+      "reason_text": "Non-human (animal or in-vitro) population, or the population cannot be restricted to critically ill adults.",
+      "criteria_met": [],
+      "title": "Early mobilisation in a murine model of sepsis improves muscle function",
+      "year": 2020,
+      "venue": "Animal Models Synthetic",
+      "doi": "10.5555/selfscreen.004",
+      "pmid": "90000004",
+      "arxiv": "",
+      "language": "English",
+      "source_exports": [
+        "PubMed"
+      ],
+      "source_refs": [
+        "case.json.exports[0].records"
+      ],
+      "merged_from": [],
+      "evidence": [
+        {
+          "field": "title",
+          "quote": "murine model of sepsis",
+          "match": "exact"
+        }
+      ],
+      "evidence_text": "[title] murine model of sepsis",
+      "note": "Animal study.",
+      "provenance": "agreement",
+      "conflict_id": null,
+      "record_source_ref": "case.json.exports[0].records"
+    },
+    {
+      "record_id": "R005",
+      "decision": "exclude",
+      "reason_code": "E3",
+      "reason_text": "No outcome of interest (ICU-acquired weakness or muscle strength) is reported.",
+      "criteria_met": [],
+      "title": "Early mobilisation in critically ill adults and 28-day mortality: a randomised trial",
+      "year": 2021,
+      "venue": "Journal of Critical Care (synthetic)",
+      "doi": "10.5555/selfscreen.005",
+      "pmid": "90000005",
+      "arxiv": "",
+      "language": "English",
+      "source_exports": [
+        "PubMed"
+      ],
+      "source_refs": [
+        "case.json.exports[0].records"
+      ],
+      "merged_from": [],
+      "evidence": [
+        {
+          "field": "abstract",
+          "quote": "No muscle strength or ICU-acquired weakness was measured.",
+          "match": "exact"
+        }
+      ],
+      "evidence_text": "[abstract] No muscle strength or ICU-acquired weakness was measured.",
+      "note": "Only mortality reported.",
+      "provenance": "agreement",
+      "conflict_id": null,
+      "record_source_ref": "case.json.exports[0].records"
+    },
+    {
+      "record_id": "R006",
+      "decision": "exclude",
+      "reason_code": "E4",
+      "reason_text": "Not a primary study: review, meta-analysis, editorial, commentary, or protocol without results.",
+      "criteria_met": [],
+      "title": "Early mobilisation for ICU-acquired weakness: a systematic review and meta-analysis",
+      "year": 2020,
+      "venue": "Evidence Synthesis Synthetic",
+      "doi": "10.5555/selfscreen.006",
+      "pmid": "90000006",
+      "arxiv": "",
+      "language": "English",
+      "source_exports": [
+        "PubMed"
+      ],
+      "source_refs": [
+        "case.json.exports[0].records"
+      ],
+      "merged_from": [],
+      "evidence": [
+        {
+          "field": "abstract",
+          "quote": "As a systematic review, this article reports no new primary data."
+        }
+      ],
+      "evidence_text": "[abstract] As a systematic review, this article reports no new primary data.",
+      "note": "Both annotators exclude. The governing criterion is E4 (not a primary study): the record is a systematic review and reports no new primary data. E3 is not the best fit because the review does report the outcome of interest.",
+      "provenance": "adjudicated",
+      "conflict_id": "X001",
+      "record_source_ref": "case.json.exports[0].records"
+    },
+    {
+      "record_id": "R009",
+      "decision": "refer",
+      "reason_code": "REFER",
+      "reason_text": "insufficient information / conflict; human review",
+      "criteria_met": [],
+      "title": "Early mobilisation for critically ill patients: a mixed-cohort randomised trial",
+      "year": 2019,
+      "venue": "Clinical Trials Synthetic",
+      "doi": "10.5555/selfscreen.009",
+      "pmid": "90000009",
+      "arxiv": "",
+      "language": "English",
+      "source_exports": [
+        "Embase"
+      ],
+      "source_refs": [
+        "case.json.exports[1].records"
+      ],
+      "merged_from": [],
+      "evidence": [
+        {
+          "field": "abstract",
+          "quote": "We randomised 140 patients from general wards and the ICU to early mobilisation or standard care.",
+          "match": "exact"
+        },
+        {
+          "field": "abstract",
+          "quote": "ICU-acquired weakness was measured at discharge.",
+          "match": "exact"
+        }
+      ],
+      "evidence_text": "[abstract] We randomised 140 patients from general wards and the ICU to early mobilisation or standard care. | [abstract] ICU-acquired weakness was measured at discharge.",
+      "note": "escalated to human adjudication: A included because ICU-acquired weakness was measured; B excluded because the cohort mixes ward and ICU patients and the ICU subgroup proportion/result is not reported. Inclusion cannot be justified from the title/abstract alone; a human must obtain the full text to determine eligibility.",
+      "provenance": "escalated",
+      "conflict_id": "X002",
+      "record_source_ref": "case.json.exports[1].records"
+    },
+    {
+      "record_id": "R010",
+      "decision": "exclude",
+      "reason_code": "E2",
+      "reason_text": "Intervention is not early mobilisation (e.g. passive range-of-motion only, late rehabilitation).",
+      "criteria_met": [],
+      "title": "Early mobilisation in critically ill adults and 28-day mortality: a randomised trial of passive limb movement",
+      "year": 2018,
+      "venue": "Critical Care Reports (synthetic)",
+      "doi": "10.5555/selfscreen.010",
+      "pmid": "",
+      "arxiv": "",
+      "language": "English",
+      "source_exports": [
+        "Embase"
+      ],
+      "source_refs": [
+        "case.json.exports[1].records"
+      ],
+      "merged_from": [],
+      "evidence": [
+        {
+          "field": "abstract",
+          "quote": "the intervention was not early mobilisation",
+          "match": "exact"
+        }
+      ],
+      "evidence_text": "[abstract] the intervention was not early mobilisation",
+      "note": "Passive limb movement only.",
+      "provenance": "agreement",
+      "conflict_id": null,
+      "record_source_ref": "case.json.exports[1].records"
+    },
+    {
+      "record_id": "R011",
+      "decision": "exclude",
+      "reason_code": "E5",
+      "reason_text": "Not written in English (protocol language limit: English).",
+      "criteria_met": [],
+      "title": "重症监护室早期活动对获得性衰弱的影响：随机对照试验",
+      "year": 2021,
+      "venue": "中华重症医学（合成）",
+      "doi": "10.5555/selfscreen.007",
+      "pmid": "",
+      "arxiv": "",
+      "language": "Chinese",
+      "source_exports": [
+        "Embase"
+      ],
+      "source_refs": [
+        "case.json.exports[1].records"
+      ],
+      "merged_from": [],
+      "evidence": [
+        {
+          "field": "language",
+          "quote": "Chinese",
+          "match": "exact"
+        }
+      ],
+      "evidence_text": "[language] Chinese",
+      "note": "Language limit.",
+      "provenance": "agreement",
+      "conflict_id": null,
+      "record_source_ref": "case.json.exports[1].records"
+    }
+  ],
+  "included_records": [
+    {
+      "record_id": "R001",
+      "title": "Early mobilisation within 48 hours of ICU admission and ICU-acquired weakness: a randomised controlled trial",
+      "doi": "10.5555/selfscreen.001",
+      "year": 2021,
+      "venue": "Journal of Critical Care (synthetic)",
+      "reason_code": "INC",
+      "criteria_met": [
+        "I1",
+        "I2",
+        "I3",
+        "I4"
+      ],
+      "evidence": [
+        {
+          "field": "title",
+          "quote": "a randomised controlled trial",
+          "match": "exact"
+        },
+        {
+          "field": "abstract",
+          "quote": "We randomised 120 critically ill adults admitted to the ICU to early mobilisation within 48 h of admission or standard care.",
+          "match": "exact"
+        },
+        {
+          "field": "abstract",
+          "quote": "The primary outcome was ICU-acquired weakness",
+          "match": "exact"
+        }
+      ]
+    },
+    {
+      "record_id": "R002",
+      "title": "Early mobilisation and muscle strength in critically ill adults: a randomised trial",
+      "doi": "10.5555/selfscreen.002",
+      "year": 2022,
+      "venue": "Critical Care Synthetic",
+      "reason_code": "INC",
+      "criteria_met": [
+        "I1",
+        "I2",
+        "I3",
+        "I4"
+      ],
+      "evidence": [
+        {
+          "field": "abstract",
+          "quote": "We enrolled 90 adults in the intensive care unit and randomly assigned them to early mobilisation or usual care.",
+          "match": "exact"
+        },
+        {
+          "field": "abstract",
+          "quote": "Muscle strength was measured with the Medical Research Council sum score.",
+          "match": "exact"
+        }
+      ]
+    },
+    {
+      "record_id": "R003",
+      "title": "Early mobilisation in the ICU and ICU-acquired weakness: the MOBILISE randomised trial",
+      "doi": "10.5555/selfscreen.003",
+      "year": 2023,
+      "venue": "Intensive Care Medicine Synthetic",
+      "reason_code": "INC",
+      "criteria_met": [
+        "I1",
+        "I2",
+        "I3",
+        "I4"
+      ],
+      "evidence": [
+        {
+          "field": "abstract",
+          "quote": "200 critically ill adults were assigned to early mobilisation started within 24 h of ICU admission or standard care.",
+          "match": "exact"
+        },
+        {
+          "field": "abstract",
+          "quote": "The primary outcome, ICU-acquired weakness at discharge",
+          "match": "exact"
+        }
+      ]
+    }
+  ]
+}

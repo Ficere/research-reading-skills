@@ -1,0 +1,37 @@
+{
+  "annotator": "A",
+  "criteria_version": "v1",
+  "decisions": [
+    {
+      "record_id": "R001",
+      "decision": "include",
+      "reason_code": "INC",
+      "criteria_met": ["I1", "I2", "I3"],
+      "evidence": [
+        {"field": "title", "quote": "verbatim fragment from the record title"},
+        {"field": "abstract", "quote": "verbatim fragment from the record abstract"}
+      ],
+      "note": "why this record meets the listed inclusion criteria"
+    },
+    {
+      "record_id": "R002",
+      "decision": "exclude",
+      "reason_code": "E1",
+      "criteria_met": [],
+      "evidence": [
+        {"field": "abstract", "quote": "verbatim fragment that triggers exclusion criterion E1"}
+      ],
+      "note": "optional cross-check note"
+    },
+    {
+      "record_id": "R003",
+      "decision": "refer",
+      "reason_code": "REFER",
+      "criteria_met": [],
+      "evidence": [
+        {"field": "abstract", "quote": "verbatim fragment showing the unresolved point"}
+      ],
+      "note": "what information is missing and why the record cannot be included or excluded"
+    }
+  ]
+}

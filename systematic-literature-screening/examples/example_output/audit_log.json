@@ -1,0 +1,95 @@
+{
+  "generated_at": "2026-12-19T07:54:46+08:00",
+  "case_id": "SELF-SCREEN-01",
+  "criteria_version": "v1",
+  "criteria_hash": "7fe6496d1ea5445275e5cc102d6b0402e7df8dece29df1397dc17789c06c12c5",
+  "counts": {
+    "identified": 11,
+    "duplicates_removed": 2,
+    "unique": 9,
+    "screened": 9,
+    "included": 3,
+    "excluded": 5,
+    "referred": 1,
+    "identified_equals_unique_plus_removed": true,
+    "dedup_and_unique_consistent": true,
+    "unique_equals_screened": true,
+    "screened_equals_included_excluded_referred": true,
+    "all_records_have_decision": true,
+    "closes": true
+  },
+  "version_audit": {
+    "current_criteria_version": "v1",
+    "criteria_hash": "7fe6496d1ea5445275e5cc102d6b0402e7df8dece29df1397dc17789c06c12c5",
+    "screen_A_version": "v1",
+    "screen_B_version": "v1",
+    "final_version": "v1",
+    "all_current": true,
+    "note": "Every decision must use the current criteria version; if criteria change, re-screen ALL records and keep the version history in change_records."
+  },
+  "stages": [
+    {
+      "stage": "input_discovery",
+      "timestamp": "2026-12-19T07:54:46+08:00",
+      "operator": "skill:discover_input",
+      "input_count": null,
+      "output_count": 11,
+      "removed": 0,
+      "basis_file": "input_map.json records_norm.json",
+      "notes": "2 record source(s); criteria version v1 from criteria.inclusion; criteria_fallback_defaults=False"
+    },
+    {
+      "stage": "dedup",
+      "timestamp": "2026-12-19T07:54:46+08:00",
+      "operator": "skill:dedup",
+      "input_count": 11,
+      "output_count": 9,
+      "removed": 2,
+      "basis_file": "dedup.json",
+      "notes": "merged groups=2; possible unmerged=1; metadata conflicts=0"
+    },
+    {
+      "stage": "screening_A",
+      "timestamp": "2026-12-19T07:54:46+08:00",
+      "operator": "annotator:A",
+      "input_count": 9,
+      "output_count": 9,
+      "removed": 0,
+      "basis_file": "screen_A.json",
+      "notes": "validation ok=True"
+    },
+    {
+      "stage": "screening_B",
+      "timestamp": "2026-12-19T07:54:46+08:00",
+      "operator": "annotator:B",
+      "input_count": 9,
+      "output_count": 9,
+      "removed": 0,
+      "basis_file": "screen_B.json",
+      "notes": "validation ok=True"
+    },
+    {
+      "stage": "conflict_adjudication",
+      "timestamp": "2026-12-19T07:54:46+08:00",
+      "operator": "agent:adjudication",
+      "input_count": 2,
+      "output_count": 3,
+      "removed": 0,
+      "basis_file": "conflicts.json adjudications",
+      "notes": "agreement_rate=0.7778; escalated/unresolved=1"
+    },
+    {
+      "stage": "screening_final",
+      "timestamp": "2026-12-19T07:54:46+08:00",
+      "operator": "skill:conflicts",
+      "input_count": 9,
+      "output_count": 9,
+      "removed": 0,
+      "basis_file": "decisions_final.json",
+      "notes": "include=3 exclude=5 refer=1"
+    }
+  ],
+  "quality_errors": [],
+  "unresolved_human_items": 1,
+  "closure_ok": true
+}

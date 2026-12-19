@@ -1,0 +1,144 @@
+{
+  "annotator": "B",
+  "criteria_version": "v1",
+  "decisions": [
+    {
+      "record_id": "R001",
+      "decision": "include",
+      "reason_code": "INC",
+      "criteria_met": [
+        "I1",
+        "I2",
+        "I3",
+        "I4"
+      ],
+      "evidence": [
+        {
+          "field": "abstract",
+          "quote": "We randomised 120 critically ill adults admitted to the ICU to early mobilisation within 48 h of admission or standard care."
+        },
+        {
+          "field": "abstract",
+          "quote": "Early mobilisation reduced the incidence of ICU-acquired weakness"
+        }
+      ],
+      "note": "Meets all criteria."
+    },
+    {
+      "record_id": "R002",
+      "decision": "include",
+      "reason_code": "INC",
+      "criteria_met": [
+        "I1",
+        "I2",
+        "I3",
+        "I4"
+      ],
+      "evidence": [
+        {
+          "field": "abstract",
+          "quote": "randomly assigned them to early mobilisation or usual care"
+        },
+        {
+          "field": "abstract",
+          "quote": "Muscle strength was measured with the Medical Research Council sum score."
+        }
+      ],
+      "note": "Meets all criteria."
+    },
+    {
+      "record_id": "R003",
+      "decision": "include",
+      "reason_code": "INC",
+      "criteria_met": [
+        "I1",
+        "I2",
+        "I3",
+        "I4"
+      ],
+      "evidence": [
+        {
+          "field": "abstract",
+          "quote": "In this multicentre randomised trial, 200 critically ill adults were assigned to early mobilisation started within 24 h of ICU admission or standard care."
+        },
+        {
+          "field": "abstract",
+          "quote": "ICU-acquired weakness at discharge"
+        }
+      ],
+      "note": "Meets all criteria."
+    },
+    {
+      "record_id": "R004",
+      "decision": "exclude",
+      "reason_code": "E1",
+      "evidence": [
+        {
+          "field": "abstract",
+          "quote": "In a murine model of sepsis"
+        }
+      ],
+      "note": "Animal study."
+    },
+    {
+      "record_id": "R005",
+      "decision": "exclude",
+      "reason_code": "E3",
+      "evidence": [
+        {
+          "field": "abstract",
+          "quote": "The only outcome was 28-day all-cause mortality"
+        }
+      ],
+      "note": "Outcome of interest absent."
+    },
+    {
+      "record_id": "R006",
+      "decision": "exclude",
+      "reason_code": "E3",
+      "evidence": [
+        {
+          "field": "abstract",
+          "quote": "this article reports no new primary data"
+        }
+      ],
+      "note": "No primary outcome data."
+    },
+    {
+      "record_id": "R009",
+      "decision": "exclude",
+      "reason_code": "E1",
+      "evidence": [
+        {
+          "field": "abstract",
+          "quote": "the proportion of ICU patients and the ICU subgroup result were not reported"
+        }
+      ],
+      "note": "Mixed ward/ICU cohort: cannot restrict to critically ill adults."
+    },
+    {
+      "record_id": "R010",
+      "decision": "exclude",
+      "reason_code": "E2",
+      "evidence": [
+        {
+          "field": "title",
+          "quote": "passive limb movement"
+        }
+      ],
+      "note": "Not early mobilisation."
+    },
+    {
+      "record_id": "R011",
+      "decision": "exclude",
+      "reason_code": "E5",
+      "evidence": [
+        {
+          "field": "language",
+          "quote": "Chinese"
+        }
+      ],
+      "note": "Language limit."
+    }
+  ]
+}

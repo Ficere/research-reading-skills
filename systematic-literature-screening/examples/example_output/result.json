@@ -1,0 +1,248 @@
+{
+  "case_id": "SELF-SCREEN-01",
+  "status": "ok",
+  "generated_at": "2026-12-19T07:54:46+08:00",
+  "task": "Systematic literature search protocol, evidence-preserving deduplication, title/abstract screening with reason codes, two-annotator conflict adjudication, and audit ledger.",
+  "research_question": "In critically ill adults, does early mobilisation started within 48 h of ICU admission reduce ICU-acquired weakness or improve muscle strength compared with standard care?",
+  "criteria_version": "v1",
+  "counts": {
+    "identified": 11,
+    "duplicates_removed": 2,
+    "unique": 9,
+    "screened": 9,
+    "included": 3,
+    "excluded": 5,
+    "referred": 1,
+    "identified_equals_unique_plus_removed": true,
+    "dedup_and_unique_consistent": true,
+    "unique_equals_screened": true,
+    "screened_equals_included_excluded_referred": true,
+    "all_records_have_decision": true,
+    "closes": true
+  },
+  "included_records": [
+    {
+      "record_id": "R001",
+      "title": "Early mobilisation within 48 hours of ICU admission and ICU-acquired weakness: a randomised controlled trial",
+      "doi": "10.5555/selfscreen.001",
+      "year": 2021,
+      "venue": "Journal of Critical Care (synthetic)",
+      "reason_code": "INC",
+      "criteria_met": [
+        "I1",
+        "I2",
+        "I3",
+        "I4"
+      ],
+      "evidence": [
+        {
+          "field": "title",
+          "quote": "a randomised controlled trial",
+          "match": "exact"
+        },
+        {
+          "field": "abstract",
+          "quote": "We randomised 120 critically ill adults admitted to the ICU to early mobilisation within 48 h of admission or standard care.",
+          "match": "exact"
+        },
+        {
+          "field": "abstract",
+          "quote": "The primary outcome was ICU-acquired weakness",
+          "match": "exact"
+        }
+      ]
+    },
+    {
+      "record_id": "R002",
+      "title": "Early mobilisation and muscle strength in critically ill adults: a randomised trial",
+      "doi": "10.5555/selfscreen.002",
+      "year": 2022,
+      "venue": "Critical Care Synthetic",
+      "reason_code": "INC",
+      "criteria_met": [
+        "I1",
+        "I2",
+        "I3",
+        "I4"
+      ],
+      "evidence": [
+        {
+          "field": "abstract",
+          "quote": "We enrolled 90 adults in the intensive care unit and randomly assigned them to early mobilisation or usual care.",
+          "match": "exact"
+        },
+        {
+          "field": "abstract",
+          "quote": "Muscle strength was measured with the Medical Research Council sum score.",
+          "match": "exact"
+        }
+      ]
+    },
+    {
+      "record_id": "R003",
+      "title": "Early mobilisation in the ICU and ICU-acquired weakness: the MOBILISE randomised trial",
+      "doi": "10.5555/selfscreen.003",
+      "year": 2023,
+      "venue": "Intensive Care Medicine Synthetic",
+      "reason_code": "INC",
+      "criteria_met": [
+        "I1",
+        "I2",
+        "I3",
+        "I4"
+      ],
+      "evidence": [
+        {
+          "field": "abstract",
+          "quote": "200 critically ill adults were assigned to early mobilisation started within 24 h of ICU admission or standard care.",
+          "match": "exact"
+        },
+        {
+          "field": "abstract",
+          "quote": "The primary outcome, ICU-acquired weakness at discharge",
+          "match": "exact"
+        }
+      ]
+    }
+  ],
+  "excluded_by_reason": {
+    "E1": 1,
+    "E3": 1,
+    "E4": 1,
+    "E2": 1,
+    "E5": 1
+  },
+  "conflicts": {
+    "total": 2,
+    "by_type": {
+      "decision_conflict": 1,
+      "reason_code_conflict": 1
+    },
+    "agreement_rate": 0.7778,
+    "escalated_or_unresolved": 1
+  },
+  "human_confirmation_required": {
+    "included": [
+      "R001",
+      "R002",
+      "R003"
+    ],
+    "refer": [
+      "R009"
+    ],
+    "other_items": 1
+  },
+  "closure_ok": true,
+  "sources": {
+    "record_sources": [
+      {
+        "label": "PubMed",
+        "path": "case.json.exports[0].records",
+        "count": 6
+      },
+      {
+        "label": "Embase",
+        "path": "case.json.exports[1].records",
+        "count": 5
+      }
+    ],
+    "queries": [
+      {
+        "id": "Q1",
+        "source": "PubMed",
+        "source_ref": "queries",
+        "query": "(\"critical illness\"[MeSH] OR \"intensive care\"[tiab]) AND \"early mobilisation\"[tiab] AND (\"ICU-acquired weakness\"[tiab] OR \"muscle strength\"[tiab])"
+      },
+      {
+        "id": "Q2",
+        "source": "Embase",
+        "source_ref": "queries",
+        "query": "('intensive care'/exp OR 'critically ill') AND ('early mobilisation' OR 'early mobilization') AND ('icu-acquired weakness' OR 'muscle strength')"
+      }
+    ],
+    "criteria": {
+      "version": "v1",
+      "source_ref": "criteria.inclusion",
+      "hash": "7fe6496d1ea5445275e5cc102d6b0402e7df8dece29df1397dc17789c06c12c5"
+    },
+    "files": {
+      "criteria": "criteria.json",
+      "search_protocol": "search_protocol.md",
+      "search_log": "search_log.json",
+      "dedup": "dedup_report.json",
+      "screening": "screening.json",
+      "conflicts": "conflicts_report.json",
+      "audit": "audit_log.json",
+      "evidence": "evidence.json"
+    }
+  },
+  "uncertainties": [
+    "1 escalated/unresolved annotator conflicts require human adjudication.",
+    "1 records are referred (not included or excluded) pending human review.",
+    "1 possible duplicate pairs were NOT merged for lack of decisive evidence."
+  ],
+  "missing_info": [],
+  "limitations": [
+    "Title/abstract screening only; full-text eligibility and risk of bias are out of scope.",
+    "Model decisions are provisional; final inclusion and all escalated conflicts require a human researcher.",
+    "Reason codes are limited to the criteria version listed in criteria.json."
+  ],
+  "change_records": [
+    {
+      "change": "criteria_version_recorded",
+      "criteria_version": "v1",
+      "hash": "7fe6496d1ea5445275e5cc102d6b0402e7df8dece29df1397dc17789c06c12c5",
+      "note": "All passes and the final decisions use this version; a criteria change requires re-screening ALL records."
+    },
+    {
+      "change": "screening_provenance",
+      "details": {
+        "adjudicated": 1,
+        "agreement": 7,
+        "escalated": 1
+      }
+    },
+    {
+      "change": "dedup_decisions",
+      "merged_groups": 2,
+      "possible_unmerged": 1,
+      "rule_counts": {
+        "C01": {
+          "D1_same_doi": 1
+        },
+        "C03": {
+          "D4_preprint_published_version": 1
+        }
+      }
+    }
+  ],
+  "outputs": {
+    "search_protocol.md": "search_protocol.md",
+    "search_log.json": "search_log.json",
+    "criteria.json": "criteria.json",
+    "dedup_report.json": "dedup_report.json",
+    "screening.json": "screening.json",
+    "screening.csv": "screening.csv",
+    "conflicts_report.json": "conflicts_report.json",
+    "conflicts_report.md": "conflicts_report.md",
+    "adjudication_report.json": "adjudication_report.json",
+    "audit_log.json": "audit_log.json",
+    "human_review.json": "human_review.json",
+    "omissions.json": "omissions.json",
+    "evidence.json": "evidence.json"
+  },
+  "stage_status": {
+    "discover_input": "ok",
+    "dedup": "ok",
+    "screen_A": true,
+    "screen_B": true,
+    "conflicts": true,
+    "audit": true
+  },
+  "run": {
+    "work_dir": "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-5b90f5e9/work/_selfcheck/work",
+    "output_dir": "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-5b90f5e9/work/_selfcheck/out",
+    "generated_at": "2026-12-19T07:54:46+08:00",
+    "tool": "skill:doc-screening"
+  }
+}

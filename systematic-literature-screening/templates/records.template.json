@@ -1,0 +1,27 @@
+{
+  "case_id": "CASE-ID",
+  "research_question": "state the question exactly as given",
+  "record_sources": [{"label": "PubMed", "path": "case.json#exports[0].records", "count": 1}],
+  "count": 1,
+  "records": [
+    {
+      "id": "R001",
+      "title": "verbatim title from input",
+      "abstract": "verbatim abstract from input (empty string if absent)",
+      "authors": ["Family Given"],
+      "year": 2021,
+      "venue": "journal or preprint server",
+      "doi": "10.xxxx/yyyy",
+      "pmid": "",
+      "arxiv": "",
+      "language": "English",
+      "type": "journal",
+      "url": "",
+      "tags": [],
+      "raw": {"original_field_name": "original value"},
+      "source_exports": ["PubMed"],
+      "source_refs": ["case.json#exports[0].records[0]"]
+    }
+  ],
+  "snapshot_note": "Finite snapshot supplied by the organizer; no live database search or global recall is claimed."
+}

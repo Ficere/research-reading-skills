@@ -1,0 +1,10 @@
+{
+  "research_question": "used only if the input does not state one",
+  "limitations": ["title/abstract screening only", "other honest limits"],
+  "uncertainties": ["criteria were inferred from task.md", "other open points"],
+  "missing_info": ["no search date supplied", "other missing inputs"],
+  "change_records": [
+    {"change": "criteria replaced from task.md", "from_version": "v1", "to_version": "v2", "reason": "structured criteria absent in case.json", "rescreened_all": true}
+  ],
+  "source_notes": "e.g. supplied conflicting opinions in input are labelled fixtures and were treated as annotator inputs, not ground truth"
+}
